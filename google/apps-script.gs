@@ -8,11 +8,13 @@
  */
 const SECRET = "CAMBIA-ESTO-POR-UNA-FRASE-LARGA";
 const SHEET = "RSVP";
+// ID de la hoja (está en su URL: /spreadsheets/d/ESTE-ID/edit)
+const SPREADSHEET_ID = "1Ai4yweJaW-2hsAdfZrDKWOULdI1MylW2sBMZ22j_rF4";
 
 function doPost(e) {
   const body = JSON.parse(e.postData.contents);
   if (body.secret !== SECRET) return ContentService.createTextOutput("forbidden");
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SPREADSHEET_ID);
   let sh = ss.getSheetByName(SHEET);
   if (!sh) { sh = ss.getSheets()[0]; sh.setName(SHEET); }
   sh.clearContents();
