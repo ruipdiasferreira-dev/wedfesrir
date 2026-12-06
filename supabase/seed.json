@@ -13,8 +13,8 @@
       },
       {
         "confirmed": true,
-        "description": "Bienvenida en la Hacienda de los Molinillos, a partir de las 19:00.",
-        "location": "Hacienda de los Molinillos",
+        "description": "Bienvenida en la Hacienda los Molinillos, a partir de las 19:00.",
+        "location": "Hacienda los Molinillos",
         "note": "",
         "published": true,
         "sort": 20,
@@ -26,7 +26,7 @@
         "description": "Empieza nuestra tarde.",
         "description_en": "Our evening begins.",
         "description_pt": "Começa a nossa tarde.",
-        "location": "Hacienda de los Molinillos",
+        "location": "Hacienda los Molinillos",
         "note": "",
         "published": true,
         "sort": 30,
@@ -103,9 +103,9 @@
         "sort": 20
       },
       {
-        "answer": "Cocktail y/o Formal. \nPara ellos: La corbata es opcional.",
-        "answer_en": "Cocktail and/or Formal\nFor gentleman: Ties are optional",
-        "answer_pt": "Cocktail e/ou Formal\nPara eles: A gravata é opcional.",
+        "answer": "Cocktail y/o Formal.",
+        "answer_en": "Cocktail and/or Formal.",
+        "answer_pt": "Cocktail e/ou Formal.",
         "published": true,
         "question": "¿Hay dress code?",
         "question_en": "Is there a dress code?",
@@ -113,7 +113,7 @@
         "sort": 30
       },
       {
-        "answer": "Sí. Habrá autobuses desde el punto de recogida en Sevilla con salida a las 18:30 hacia la Hacienda de los Molinillos.",
+        "answer": "Sí. Habrá autobuses desde el punto de recogida en Sevilla con salida a las 18:30 hacia la Hacienda los Molinillos.",
         "published": true,
         "question": "¿Hay transporte organizado?",
         "sort": 40
