@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inés &amp; Rui — Wedding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* VOICE: tender, elegant, few hues, lots of air — Apple precision with Andalusian warmth
+   IDEA: a printed wedding programme folded into a living website
+   PICTURE: Sevilla at dusk — tower, domes, river light — drawn as layered SVG
+   COLOUR and TYPE: warm white, ivory, charcoal, sand, olive; Inter + Instrument Serif italic ampersand
+   LAYOUT: full-bleed cinematic bands, one column on phones, private RSVP and admin views */
+:root{color-scheme:light;--warm:#FAF9F6;--ivory:#F1EEE7;--ink:#20211F;--sand:#D8CBB8;--olive:#747B61;--stone:#7d7a72;--line:#E4DFD5;--err:#9a4b3c;--e:cubic-bezier(.22,1,.36,1)}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--warm);color:var(--ink);font:16px/1.55 Inter,-apple-system,"SF Pro Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(72px,10vw,140px) 0}
+.ivory{background:var(--ivory)}.dark{background:var(--ink);color:var(--warm)}
+.lab{font-size:12px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--olive)}
+.dark .lab{color:var(--sand)}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.04em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(40px,6.4vw,76px);margin-top:16px}
+.lead{font-size:18px;color:var(--stone);max-width:560px;margin:20px 0 0}
+.dark .lead{color:#c9c5bb}
+.amp{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid transparent;font-size:15px;font-weight:500;text-decoration:none;cursor:pointer;transition:transform .4s var(--e),background .3s,border-color .3s}
+.btn:active{transform:scale(.97)}
+.b-dark{background:var(--ink);color:var(--warm)}.b-dark:hover{background:#000}
+.b-light{background:rgba(250,249,246,.94);color:var(--ink)}.b-light:hover{background:#fff}
+.b-ghost{border-color:var(--line);background:transparent}.b-ghost:hover{border-color:var(--ink)}
+.dark .b-ghost{border-color:#4a4a44}
+.btn:disabled{opacity:.55;cursor:default}
+.sm{min-height:38px;padding:0 16px;font-size:13px}
+:focus-visible{outline:2px solid var(--olive);outline-offset:3px;border-radius:8px}
+.pend{display:inline-flex;align-items:center;gap:8px;border:1px dashed var(--sand);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--stone)}
+.pend:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sand)}
+.dark .pend{color:#c9c5bb;border-color:#6a665c}
+.field{width:100%;min-height:50px;border:1px solid var(--line);border-radius:14px;background:#fff;padding:12px 15px;font-size:16px;transition:border-color .2s,box-shadow .2s}
+.field:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 4px rgba(116,123,97,.14)}
+label.f{display:block}label.f>span{display:block;font-size:14px;font-weight:500;margin-bottom:7px}
+.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,40px)}
+.grid{display:grid;gap:16px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1.1s var(--e),transform 1.1s var(--e)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.muted{color:var(--stone)}.small{font-size:14px}
+.hide{display:none!important}
+
+/* nav */
+nav.top{position:fixed;inset:0 0 auto;z-index:50;height:60px;transition:background .5s,color .5s,border-color .5s;border-bottom:1px solid transparent}
+nav.top.solid,body.inner nav.top{background:rgba(250,249,246,.82);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-color:rgba(0,0,0,.06)}
+nav.top:not(.solid){color:var(--warm)}body.inner nav.top{color:var(--ink)}
+nav.top .wrap{height:60px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:600;letter-spacing:-.02em;text-decoration:none;font-size:16px}
+.links{display:flex;gap:26px;flex-wrap:wrap}
+.links a{font-size:14px;text-decoration:none;opacity:.8}.links a:hover{opacity:1}
+.navr{display:flex;gap:8px;align-items:center}
+.pill{min-height:36px;padding:0 16px;font-size:13px}
+nav.top:not(.solid) .pill{background:rgba(250,249,246,.92);color:var(--ink)}
+body.inner nav.top .pill,nav.top.solid .pill{background:var(--ink);color:var(--warm)}
+@media(max-width:980px){.links{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#3b3a33;color:var(--warm)}
+.hero .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%;transform:scale(1.06);animation:drift 24s var(--e) infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translateY(-1.5%)}}
+@media (prefers-reduced-motion:reduce){.hero .art{animation:none}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,33,31,.45),rgba(32,33,31,.08) 40%,rgba(32,33,31,.78))}
+.hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(36px,6vh,64px)}
+.names{font-size:clamp(88px,22vw,232px);font-weight:600;letter-spacing:-.055em;line-height:.88;margin:14px 0 0}
+.names .amp{color:var(--sand);font-size:.84em;margin-right:.03em}
+.hero .meta{margin-top:30px;padding-top:28px;border-top:1px solid rgba(250,249,246,.22);display:grid;gap:34px;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.datel{font-size:13px;letter-spacing:.24em;font-weight:500}
+.tag{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(23px,2.4vw,29px);line-height:1.25;color:rgba(250,249,246,.88);max-width:470px;margin:14px 0 26px}
+.cd{display:flex;gap:clamp(16px,3vw,34px)}
+.cd div{text-align:center}.cd b{display:block;font-weight:300;font-size:clamp(34px,4.4vw,54px);letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.cd small{display:block;margin-top:9px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.6}
+@media(max-width:760px){.hero .meta{grid-template-columns:1fr}}
+
+.statement{font-size:clamp(30px,4.6vw,60px);font-weight:500;letter-spacing:-.035em;line-height:1.1;text-align:center;max-width:1000px;margin:0 auto;text-wrap:balance}
+.statement span{color:#a9a69d}
+
+.pic{position:relative;overflow:hidden;border-radius:30px;background:var(--ivory)}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-top:16px}
+.facts div{background:var(--warm);padding:26px}
+.facts p{margin:10px 0 0;font-size:19px;font-weight:500;letter-spacing:-.02em;line-height:1.3}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);margin-top:clamp(48px,7vw,90px)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.info h3{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);font-weight:500;margin:0 0 10px}
+.info>div+div{margin-top:36px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:clamp(40px,6vw,80px)}
+.tri>div{background:var(--warm);border-radius:22px;padding:26px}
+.tri b{display:block;font-size:17px;letter-spacing:-.02em}.tri p{margin:6px 0 0;font-size:14px;color:var(--stone)}
+@media(max-width:760px){.tri{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{position:relative;margin:clamp(48px,7vw,90px) 0 0;padding:0;list-style:none}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl li{position:relative;padding:0 0 38px 44px}
+.tl li:before{content:"";position:absolute;left:0;top:6px;width:15px;height:15px;border-radius:50%;border:2px solid var(--olive);background:var(--warm);transition:background .4s,transform .4s}
+.tl li.p:before{border-style:dashed;border-color:var(--sand)}
+.tl li.on:before{background:var(--olive);transform:scale(1.2)}
+.tl button{all:unset;cursor:pointer;display:block}
+.tl .t{font-size:15px;font-weight:600;color:var(--olive);font-variant-numeric:tabular-nums}
+.tl h3{font-size:clamp(24px,3vw,32px);margin-top:8px}
+.tl .d{max-height:0;overflow:hidden;opacity:0;transition:max-height .5s var(--e),opacity .5s;color:var(--stone)}
+.tl li.on .d{max-height:200px;opacity:1}
+.tl .d p{margin:10px 0 0}
+@media(min-width:860px){.tl:before{left:50%}.tl li{width:50%;padding:0 56px 46px 0;text-align:right}.tl li:before{left:auto;right:-8px}.tl li:nth-child(even){margin-left:50%;padding:0 0 46px 56px;text-align:left}.tl li:nth-child(even):before{right:auto;left:-8px}}
+
+/* transport */
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:clamp(48px,7vw,90px)}
+@media(max-width:860px){.tgrid{grid-template-columns:1fr}}
+.tcard{background:var(--warm);color:var(--ink);border-radius:30px;padding:clamp(26px,4vw,48px)}
+.big{font-size:clamp(52px,7vw,80px);font-weight:600;letter-spacing:-.05em;line-height:.95;margin:14px 0 4px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);margin-top:30px;padding-top:26px}
+.kv b{display:block;font-weight:300;font-size:42px;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.note{background:var(--ivory);border-radius:18px;padding:18px 20px;font-size:15px;margin:26px 0}
+.ocard{border:1px solid #47463f;border-radius:26px;padding:26px}
+.ocard p{margin:10px 0 0;color:#c9c5bb;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#3a3a34;border-radius:26px;overflow:hidden;margin-top:16px}
+.steps div{background:var(--ink);padding:28px}
+.steps b{display:block;font-size:24px;letter-spacing:-.03em;margin-top:12px}
+.steps p{margin:6px 0 0;color:#b9b5ab;font-size:14px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.mapbox{position:relative;min-height:260px;border-radius:30px;overflow:hidden;background:#2b2b27;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;text-align:center;padding:26px}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.mapbox>*:not(svg){position:relative}
+
+/* hotel */
+.hotel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:30px;overflow:hidden;background:#fff;margin-top:clamp(40px,6vw,80px)}
+.hotel .pic{border-radius:0;min-height:420px}
+.hotel .body{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column}
+.badge{display:inline-block;width:fit-content;background:var(--olive);color:var(--warm);border-radius:999px;padding:6px 13px;font-size:12px;font-weight:500}
+.hotel h3{font-size:clamp(42px,5vw,60px);margin-top:22px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:34px}
+@media(max-width:860px){.hotel{grid-template-columns:1fr}.hotel .pic{min-height:260px}}
+.more{border:1px dashed var(--sand);border-radius:24px;padding:24px;margin-top:16px;color:var(--stone)}
+
+/* seville */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:34px}
+.tab{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--warm);border-color:var(--ink)}
+.dark .tab{border-color:#4a4a44}.dark .tab[aria-selected=true]{background:var(--warm);color:var(--ink)}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 18px;margin-top:40px}
+@media(max-width:900px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.places{grid-template-columns:1fr}}
+.place .pic{aspect-ratio:4/3;border-radius:22px}
+.place .a{display:flex;gap:10px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.chip{background:var(--ivory);border-radius:999px;padding:4px 10px;font-size:12px;color:var(--stone)}
+.place h3{font-size:24px;margin-top:8px}.place p{margin:8px 0 0;color:var(--stone)}
+.lk{display:flex;gap:18px;margin-top:12px;font-size:14px;font-weight:500}
+.lk a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--sand)}
+.eat{margin-top:34px}.eat h4{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);font-weight:500;margin:36px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.eat .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.eat .r b{font-size:19px;letter-spacing:-.02em}
+.eat .r p{margin:0;color:var(--stone)}
+@media(max-width:760px){.eat .r{grid-template-columns:1fr}}
+.days{display:grid;gap:16px;margin-top:30px}
+.day{border:1px solid #47463f;border-radius:24px;padding:26px}
+.day ol{margin:16px 0 0;padding:0;list-style:none;counter-reset:s}
+.day li{counter-increment:s;display:flex;gap:14px;padding:6px 0;color:#dcd8cf}
+.day li:before{content:counter(s,decimal-leading-zero);font-size:12px;color:#8c887e;padding-top:3px;font-variant-numeric:tabular-nums}
+
+.gift{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(32px,6vw,90px);align-items:center}
+@media(max-width:860px){.gift{grid-template-columns:1fr}}
+.iban{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,34px)}
+.iban .num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(16px,1.9vw,20px);letter-spacing:.04em;margin:12px 0 0;overflow-wrap:anywhere}
+.iban .num.ibp{color:#b7b0a2}
+.iban .btn{margin-top:16px}
+.gpic{position:relative;margin:0;border-radius:30px;overflow:hidden;aspect-ratio:8/9;box-shadow:0 30px 60px -30px rgba(32,33,31,.35)}
+.gpic svg{display:block;width:100%;height:100%}
+.gpic figcaption{position:absolute;left:22px;bottom:18px;color:#FAF9F6;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.gpic figcaption span{opacity:.7;margin:0 6px}
+/* cta + faq */
+.cta{position:relative;overflow:hidden;background:#1b1c1a;color:var(--warm);text-align:center}
+.cta svg{position:absolute;inset:0;width:100%;height:100%}
+.cta .wrap{position:relative}
+.cta h2{font-size:clamp(64px,10vw,124px)}
+.faqg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(30px,6vw,90px)}
+@media(max-width:860px){.faqg{grid-template-columns:1fr}}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:19px;font-weight:500;letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-weight:300;font-size:24px;line-height:1;transition:transform .4s var(--e)}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin:0 0 24px;color:var(--stone);max-width:640px;white-space:pre-line}
+footer{background:var(--ink);color:var(--warm);padding:clamp(64px,9vw,120px) 0 48px}
+footer .n{font-size:clamp(56px,11vw,140px);font-weight:600;letter-spacing:-.055em;line-height:.9}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;border-top:1px solid #3d3d37;margin-top:36px;padding-top:26px;font-size:14px;color:#b9b5ab}
+footer .row a{text-decoration:none;margin-left:20px}
+
+/* rsvp */
+.view{min-height:100svh;padding:100px 0 70px}
+.rs{max-width:640px;margin:0 auto}
+.code{font-family:ui-monospace,Menlo,monospace;text-align:center;font-size:26px;letter-spacing:.35em;text-transform:uppercase}
+.prog{display:flex;gap:6px;margin-bottom:12px}.prog i{flex:1;height:4px;border-radius:9px;background:var(--line);overflow:hidden;position:relative}
+.prog i:after{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--e)}
+.prog i.on:after{transform:none}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+@media(max-width:520px){.choice{grid-template-columns:1fr}}
+.opt{text-align:left;border:1px solid var(--line);border-radius:22px;padding:22px;background:#fff;cursor:pointer;transition:all .3s}
+.opt b{display:block;font-size:18px;letter-spacing:-.02em}.opt small{color:var(--stone);font-size:14px}
+.opt[aria-pressed=true]{background:var(--ink);color:var(--warm);border-color:var(--ink)}.opt[aria-pressed=true] small{color:#b9b5ab}
+.diet{display:flex;flex-wrap:wrap;gap:8px}
+.dchip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.dchip[aria-checked=true]{background:var(--olive);color:var(--warm);border-color:var(--olive)}
+.sw{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;border:1px solid var(--line);border-radius:22px;padding:18px 20px;background:#fff;cursor:pointer;margin-top:10px}
+.sw i{flex:none;width:50px;height:30px;border-radius:99px;background:var(--line);position:relative;transition:background .3s}
+.sw i:after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .3s var(--e)}
+.sw[aria-checked=true] i{background:var(--olive)}.sw[aria-checked=true] i:after{left:23px}
+.err{color:var(--err);font-size:14px;margin-top:14px}
+.ok{color:var(--olive);font-size:14px}
+.navrow{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:34px;padding-top:22px}
+.link{all:unset;cursor:pointer;font-size:14px;color:var(--stone)}.link:hover{color:var(--ink)}
+dl.rev{margin:24px 0 0;background:#fff;border:1px solid var(--line);border-radius:22px}
+dl.rev div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:8px;padding:16px 20px;border-bottom:1px solid var(--line)}
+dl.rev div:last-child{border:0}
+dl.rev dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive);padding-top:2px}dl.rev dd{margin:0;font-size:15px}
+@media(max-width:520px){dl.rev div{grid-template-columns:1fr}}
+.consent{display:flex;gap:12px;background:var(--ivory);border-radius:18px;padding:18px;margin-top:18px;font-size:14px;cursor:pointer}
+.consent input{width:18px;height:18px;margin-top:2px;accent-color:var(--olive);flex:none}
+.banner{background:var(--ivory);border-radius:16px;padding:14px 18px;font-size:14px;color:var(--stone);margin-bottom:22px}
+
+/* admin */
+.atabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin:26px 0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:860px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:#fff;border-radius:22px;padding:22px;border:1px solid var(--line)}
+.kpi b{display:block;font-weight:300;font-size:40px;letter-spacing:-.03em;margin-top:8px;font-variant-numeric:tabular-nums}
+.kpi small{color:var(--stone);font-size:13px}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--olive);border-radius:9px}
+.drow{display:grid;grid-template-columns:130px minmax(0,1fr) 34px;gap:12px;align-items:center;padding:6px 0;font-size:14px}
+.drow span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:500;color:var(--stone);font-size:12px;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+.st{display:inline-block;border-radius:99px;padding:3px 11px;font-size:12px;white-space:nowrap}
+.st.y{background:var(--olive);color:var(--warm)}.st.n{background:var(--line)}.st.p{background:#efe6d6}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:13px;letter-spacing:.05em}
+.erow{display:grid;grid-template-columns:70px 100px minmax(0,1.3fr) minmax(0,2fr) minmax(0,1.2fr);gap:8px;align-items:end}
+.erow .field,.frow .field{min-height:42px;padding:8px 12px;font-size:14px}
+@media(max-width:860px){.erow{grid-template-columns:1fr 1fr}}
+.frow{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px}
+.mini{font-size:12px;color:var(--stone);display:block;margin-bottom:4px}
+.danger{all:unset;cursor:pointer;color:var(--err);font-size:13px}.danger:hover{text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--ink);color:var(--warm);padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;transition:all .4s var(--e);z-index:80;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.dlg{position:fixed;inset:0;background:rgba(32,33,31,.45);display:flex;align-items:center;justify-content:center;z-index:90;padding:20px}
+.dlg .card{max-width:420px}
+.state{padding:40px;text-align:center;color:var(--stone)}
+.lang{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(127,127,127,.14)}
+.lang button{all:unset;cursor:pointer;font-size:12px;font-weight:600;letter-spacing:.04em;padding:6px 9px;border-radius:999px;opacity:.7;min-width:20px;text-align:center}
+.lang button[aria-pressed=true]{background:var(--warm);color:var(--ink);opacity:1}
+body.inner nav.top .lang button[aria-pressed=true],nav.top.solid .lang button[aria-pressed=true]{background:var(--ink);color:var(--warm)}
+.lang button:focus-visible{outline:2px solid var(--olive)}
+@media(max-width:420px){.navr .pill:first-of-type{display:none}.lang button{padding:6px 7px}}
+.azu-band{display:block;width:100%;height:40px}
+.story .sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px;align-items:start}.story .ph:nth-child(3n+2){margin-top:90px}.story .ph:nth-child(3n+3){margin-top:36px}
+.ph{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--ivory)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+.azu-note{display:grid;grid-template-columns:132px minmax(0,1fr);gap:30px;align-items:center;margin-top:64px;padding:30px;border-radius:28px;background:var(--ivory)}
+.azu-note h3{font-size:clamp(26px,3vw,34px)}.azu-note p{margin:10px 0 0;color:var(--stone);max-width:620px}
+.azu-note svg{width:132px;height:132px;filter:drop-shadow(0 10px 24px rgba(46,78,122,.18))}
+@media(max-width:700px){.story .sgrid{grid-template-columns:1fr 1fr;gap:10px}.ph{border-radius:20px}.story .ph:nth-child(n){margin-top:0}.story .ph:nth-child(even){margin-top:48px}.azu-note{grid-template-columns:1fr;justify-items:start;gap:18px}.azu-note svg{width:96px;height:96px}}
+@media(min-width:901px){.hero{background:#2a2b27}.hero .art{left:auto;right:0;width:64%;object-position:center 60%}
+.hero:after{background:linear-gradient(90deg,#2a2b27 0%,#2a2b27 33%,rgba(42,43,39,.6) 43%,rgba(42,43,39,0) 60%),linear-gradient(180deg,rgba(32,33,31,.35),rgba(32,33,31,0) 38%,rgba(32,33,31,.72))}}
+@media(max-width:900px){.hero{background:#2a2b27}.hero .art{top:40%;height:60%;left:-20%;width:140%;object-position:center 42%}
+.hero:after{background:linear-gradient(180deg,#2a2b27 0,#2a2b27 46%,rgba(42,43,39,.35) 52%,rgba(42,43,39,0) 60%,rgba(42,43,39,0) 74%,rgba(32,33,31,.85) 100%)}
+.hero .wrap{justify-content:flex-start;padding-top:84px}.hero .meta,.hero .meta>div:first-child{display:contents}.hero .cd{margin-bottom:4px}
+.hero .datel{margin-top:16px}.hero .tag{margin:10px 0 0;font-size:20px}.hero .wrap>.meta .btn,.hero .btn{margin-top:auto;align-self:flex-start;margin-bottom:22px}}
+.okchip{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 13px;font-size:13px;background:rgba(116,123,97,.14);color:var(--olive);text-decoration:none;font-weight:500}.okchip:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--olive)}.okchip:hover{background:rgba(116,123,97,.24)}
+.dress{margin:0;font-size:20px;font-weight:500;letter-spacing:-.02em}.dress span{display:block;margin-top:6px;font-size:16px;font-weight:400;color:var(--stone);letter-spacing:0}
+.spot{margin:8px 0 0;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+
+.pin{width:44px;height:44px;border-radius:50%;background:var(--sand);color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:14px;box-shadow:0 0 0 8px rgba(216,203,184,.18)}
+@media(max-width:560px){.places{gap:22px}.place{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:16px;align-items:start}.place .pic{grid-row:1/6;aspect-ratio:1;border-radius:16px}.place .a{margin-top:2px}.place h3{font-size:19px;margin-top:4px}.place p{font-size:14px;margin-top:4px}.place .lk{margin-top:8px}}
+.mbtn{display:none;width:40px;height:36px;border-radius:999px;border:0;background:rgba(127,127,127,.16);color:inherit;cursor:pointer;align-items:center;justify-content:center}
+.mbtn i,.mbtn i:before,.mbtn i:after{display:block;width:16px;height:1.5px;background:currentColor;border-radius:2px;position:relative;content:""}
+.mbtn i:before{position:absolute;top:-5px}.mbtn i:after{position:absolute;top:5px}
+.mnav{position:fixed;inset:60px 0 auto;z-index:49;background:rgba(250,249,246,.97);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line);padding:10px max(5vw,18px) 22px;box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+.mnav a{display:block;padding:12px 0;font-size:22px;font-weight:600;letter-spacing:-.02em;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.mnav a:last-child{border:0}
+@media(max-width:980px){.mbtn{display:inline-flex}}
+@media(max-width:380px){.logo{font-size:15px}.navr{gap:6px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="azu" width="80" height="80" patternUnits="userSpaceOnUse">
+ <rect width="80" height="80" fill="#F6F1E6"/><path d="M0 .5H80M.5 0V80" stroke="#E2D8C6"/>
+ <g fill="none" stroke="#2E4E7A" stroke-width="1.4"><circle r="27"/><circle cx="80" r="27"/><circle cy="80" r="27"/><circle cx="80" cy="80" r="27"/></g>
+ <g fill="#2E4E7A"><circle r="15"/><circle cx="80" r="15"/><circle cy="80" r="15"/><circle cx="80" cy="80" r="15"/></g>
+ <g fill="#D8CBB8"><circle r="7"/><circle cx="80" r="7"/><circle cy="80" r="7"/><circle cx="80" cy="80" r="7"/></g>
+ <g transform="translate(40 40)"><g fill="#2E4E7A"><ellipse rx="5" ry="15"/><ellipse rx="5" ry="15" transform="rotate(90)"/></g><g fill="#747B61"><ellipse rx="3.4" ry="11" transform="rotate(45)"/><ellipse rx="3.4" ry="11" transform="rotate(135)"/></g><circle r="5" fill="#F6F1E6" stroke="#2E4E7A" stroke-width="1.4"/></g>
+</pattern>
+<symbol id="mono" viewBox="0 0 200 200"><rect width="200" height="200" rx="8" fill="#F6F1E6"/><rect x="9" y="9" width="182" height="182" fill="none" stroke="#2E4E7A" stroke-width="3"/><rect x="17" y="17" width="166" height="166" fill="none" stroke="#2E4E7A" stroke-width="1"/>
+ <g fill="#2E4E7A"><path id="fan" d="M17 17h36a36 36 0 0 1-36 36z"/><use href="#fan" transform="rotate(90 100 100)"/><use href="#fan" transform="rotate(180 100 100)"/><use href="#fan" transform="rotate(270 100 100)"/></g>
+ <g fill="#747B61"><circle cx="100" cy="30" r="4"/><circle cx="100" cy="170" r="4"/><circle cx="30" cy="100" r="4"/><circle cx="170" cy="100" r="4"/></g>
+ <circle cx="100" cy="100" r="56" fill="none" stroke="#D8CBB8" stroke-width="7"/><circle cx="100" cy="100" r="64" fill="none" stroke="#747B61" stroke-width="1.5"/>
+ <text x="100" y="115" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="46" fill="#2E4E7A">I&amp;R</text></symbol>
+</defs></svg>
+<nav class="top" id="nav"><div class="wrap">
+  <a class="logo" href="#">Inés <span class="amp">&amp;</span> Rui</a>
+  <div class="links">
+    <a href="#story">Our Story</a><a href="#wedding">The Wedding</a><a href="#schedule">Schedule</a><a href="#getting-there">Getting There</a><a href="#stay">Where to Stay</a><a href="#seville">Seville</a><a href="#gifts">Gifts</a><a href="#faq">FAQ</a>
+  </div>
+  <div class="navr">
+    <div class="lang" role="group" aria-label="Idioma · Language · Idioma" id="lang">
+      <button data-lang="es" lang="es">ES</button><button data-lang="en" lang="en">EN</button><button data-lang="pt" lang="pt-PT">PT</button>
+    </div>
+    <a class="btn pill hide" id="adminLink" href="#admin">Admin</a>
+    <a class="btn pill" href="#rsvp">RSVP</a>
+    <button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i></button>
+  </div>
+</div></nav>
+<div class="mnav hide" id="mnav"><a href="#story">Our Story</a><a href="#wedding">The Wedding</a><a href="#schedule">Schedule</a><a href="#getting-there">Getting There</a><a href="#stay">Where to Stay</a><a href="#seville">Seville</a><a href="#gifts">Gifts</a><a href="#faq">FAQ</a></div>
+
+<div id="site">
+<header class="hero" id="top">
+  <img class="art" src="photos/hero.jpg?v=anime" alt="Inés &amp; Rui, ilustración" fetchpriority="high">
+  <div class="wrap">
+    <h1 class="names">Inés<br><span class="amp">&amp;</span>Rui</h1>
+    <div class="meta">
+      <div>
+        <div class="datel">SEPTEMBER 03, 2027 <span style="opacity:.4;margin:0 8px">·</span> SEVILLA, SPAIN</div>
+        <p class="tag" data-i="tagline"></p>
+        <a class="btn b-light" href="#wedding">Discover the Wedding →</a>
+      </div>
+      <div class="cd" role="timer" id="cd"></div>
+    </div>
+  </div>
+</header>
+<svg class="azu-band" aria-hidden="true"><rect width="100%" height="100%" fill="url(#azu)"/></svg>
+<section class="band"><div class="wrap"><p class="statement reveal" data-i="intro"></p></div></section>
+
+<section class="band" id="story" style="padding-top:0"><div class="wrap story">
+  <div class="reveal"><p class="lab">Our Story</p><h2 data-i="storyTitle"></h2><p class="lead" data-i="storyLead"></p></div>
+  <div class="sgrid">
+    <figure class="ph reveal"><img src="photos/story-1.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
+    <figure class="ph reveal"><img src="photos/story-2.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
+    <figure class="ph reveal"><img src="photos/story-3.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
+    <figure class="ph reveal"><img src="photos/story-4.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
+    <figure class="ph reveal"><img src="photos/story-5.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
+    <figure class="ph reveal"><img src="photos/story-6.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="band ivory" id="wedding"><div class="wrap">
+  <div class="reveal"><p class="lab">The Wedding</p><h2 data-i="wTitle"></h2><p class="lead" data-i="wLead"></p></div>
+  <div class="pic reveal" style="aspect-ratio:21/8;margin-top:56px;min-height:200px">
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Hacienda de los Molinillos">
+      <defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dccbb4"/><stop offset="1" stop-color="#f4ebdd"/></linearGradient></defs>
+      <rect width="1600" height="1000" fill="url(#hs)"/><rect y="420" width="1600" height="420" fill="#faf7f1"/><rect y="420" width="1600" height="16" fill="#e7dccb"/>
+      <path d="M700 420V260q100-60 200 0v160z" fill="#faf7f1"/><path d="M770 330a30 30 0 0 1 60 0v50h-60z" fill="#cdbfa9"/>
+      <g fill="#d9cbb4" opacity=".75" id="arch"><path d="M90 840V610a65 65 0 0 1 130 0v230z"/></g>
+      <use href="#arch" x="190"/><use href="#arch" x="380"/><use href="#arch" x="570"/><use href="#arch" x="760"/><use href="#arch" x="950"/><use href="#arch" x="1140"/><use href="#arch" x="1330"/>
+      <rect y="840" width="1600" height="160" fill="#b9ab8e"/>
+      <g fill="#747b61"><ellipse cx="140" cy="790" rx="120" ry="70"/><ellipse cx="230" cy="760" rx="80" ry="50" opacity=".8"/><ellipse cx="1460" cy="780" rx="140" ry="80"/></g>
+      <rect x="150" y="800" width="16" height="70" fill="#5e5747"/><rect x="1450" y="800" width="18" height="70" fill="#5e5747"/>
+    </svg>
+  </div>
+  <div class="facts">
+    <div><span class="lab">Venue</span><p>Hacienda de los Molinillos</p></div>
+    <div><span class="lab">Date</span><p data-i="dateLong"></p></div>
+    <div><span class="lab">Starting time</span><p>19:30</p></div>
+    <div><span class="lab">Location</span><p data-i="location"></p></div>
+  </div>
+  <div class="two">
+    <div class="info reveal">
+      <div><h3 data-i="addrH"></h3><p style="font-size:18px;margin:0 0 12px">Hacienda de los Molinillos, <span data-i="location"></span></p><a class="okchip" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps?cid=10844666045774424491"><span data-i="addrOk"></span> ↗</a></div>
+      <div><h3 data-i="howH"></h3><p class="muted" style="margin:0" data-i="howP"></p></div>
+      <div><h3>Dress code</h3><p class="dress" data-i="dress"></p></div>
+    </div>
+    <div class="mapbox reveal" style="background:#ece6db;color:var(--ink)">
+      <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#dcd4c6"/></pattern></defs><rect width="400" height="260" fill="url(#g)"/><path d="M-10 180c90-50 150 40 230-20s120-60 200-30" stroke="#d1c3ad" stroke-width="14" fill="none"/></svg>
+      <div style="width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--warm);display:flex;align-items:center;justify-content:center">●</div>
+      <b>Hacienda de los Molinillos</b>
+      <a class="btn b-dark sm" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps?cid=10844666045774424491" data-i="openMaps"></a>
+    </div>
+  </div>
+  <div class="tri reveal">
+    <div><b data-i="t1h"></b><p data-i="t1p"></p></div>
+    <div><b data-i="t2h"></b><p data-i="t2p"></p></div>
+    <div><b data-i="t3h"></b><p data-i="t3p"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="schedule"><div class="wrap">
+  <div class="reveal"><p class="lab">The Schedule</p><h2 data-i="sTitle"></h2><p class="lead" data-i="sLead"></p></div>
+  <ol class="tl" id="tl"><li class="state" data-i="loading"></li></ol>
+</div></section>
+
+<section class="band dark" id="getting-there"><div class="wrap">
+  <div class="reveal"><p class="lab">Getting There</p><h2 data-i="gTitle"></h2><p class="lead" data-i="gLead"></p></div>
+  <div class="tgrid">
+    <div class="tcard reveal">
+      <p class="lab" data-i="pickup"></p>
+      <p class="big" data-i="city"></p>
+      <p class="spot" data-i="spot"></p>
+      <p style="margin:16px 0 0"><a class="okchip" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/KN8iFNJcYQG5tVKw7"><span data-i="spotOk"></span> ↗</a></p>
+      <div class="kv"><div><span class="lab" data-i="dep"></span><b>18:30</b></div><div><span class="lab" data-i="beThere"></span><p style="font-size:20px;font-weight:500;margin:6px 0 0;line-height:1.2" data-i="before18"></p></div></div>
+      <p class="note" data-i="busNote"></p>
+      <a class="btn b-dark" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/KN8iFNJcYQG5tVKw7" data-i="openMaps"></a>
+    </div>
+    <div class="grid reveal">
+      <div class="mapbox" style="min-height:260px">
+        <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="260" fill="#2b2b27"/><path d="M60-10c40 90-20 160 30 280" stroke="#56604e" stroke-width="34" fill="none"/><path d="M140-10l40 280M-10 90h410M-10 190h410" stroke="#3a3a34" stroke-width="6"/></svg>
+        <div class="pin" aria-hidden="true">●</div>
+        <b style="color:var(--warm)" data-i="riverSide"></b>
+        <a class="btn b-light sm" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/KN8iFNJcYQG5tVKw7" data-i="openMaps"></a>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+        <div class="ocard"><span class="lab" data-i="routeH"></span><p data-i="routeP"></p></div>
+        <div class="ocard"><span class="lab" data-i="retH"></span><p data-i="retP"></p></div>
+      </div>
+    </div>
+  </div>
+  <div class="steps reveal">
+    <div><span class="lab" data-i="step1"></span><b data-i="before18"></b><p data-i="st1"></p></div>
+    <div><span class="lab" data-i="step2"></span><b>18:30</b><p data-i="st2"></p></div>
+    <div><span class="lab" data-i="step3"></span><b>19:30</b><p data-i="st3"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="stay"><div class="wrap">
+  <div class="reveal"><p class="lab">Where to Stay</p><h2 data-i="hTitle"></h2><p class="lead" data-i="hLead"></p></div>
+  <article class="hotel reveal">
+    <div class="pic"><svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Meliá Sevilla"><rect width="1600" height="1000" fill="#ebe3d6"/><rect x="260" y="160" width="1080" height="840" fill="#f7f3ec"/><rect id="w" x="310" y="210" width="70" height="70" rx="4" fill="#d9cdb9"/><g id="wr"><use href="#w"/><use href="#w" x="115"/><use href="#w" x="230"/><use href="#w" x="345"/><use href="#w" x="460"/><use href="#w" x="575"/><use href="#w" x="690"/><use href="#w" x="805"/><use href="#w" x="920"/></g><use href="#wr" y="110"/><use href="#wr" y="220"/><use href="#wr" y="330"/><use href="#wr" y="440"/><use href="#wr" y="550"/><rect x="180" y="560" width="14" height="440" fill="#5e5747"/><path fill="#747b61" d="M187 560q-130-30-170 40 90-40 170-40-100-100-40-160 30 90 40 160 40-110 150-120-90 50-150 120 130-40 190 40-110-40-190-40z"/><rect x="1410" y="600" width="14" height="400" fill="#5e5747"/><path fill="#747b61" d="M1417 600q-130-30-170 40 90-40 170-40-100-100-40-160 30 90 40 160 40-110 150-120-90 50-150 120 130-40 190 40-110-40-190-40z"/></svg></div>
+    <div class="body">
+      <span class="badge" data-i="badge"></span>
+      <h3>Meliá Sevilla</h3>
+      <p class="muted" style="margin:22px 0 0" data-i="meliaP"></p>
+      <p class="small" style="margin:20px 0 0">Calle Doctor Pedro de Castro, 1 · 41004 Sevilla</p>
+      <div class="acts">
+        <a class="btn b-dark" target="_blank" rel="noopener noreferrer" href="https://www.melia.com/es/hoteles/espana/sevilla/melia-sevilla" data-i="officialSite"></a>
+        <a class="btn b-ghost" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Meli%C3%A1%20Sevilla%2C%20Calle%20Doctor%20Pedro%20de%20Castro%201%2C%20Sevilla">Google Maps ↗</a>
+      </div>
+    </div>
+  </article>
+  <p class="more reveal" data-i="moreHotels"></p>
+</div></section>
+
+<section class="band ivory" id="seville"><div class="wrap">
+  <div class="reveal"><p class="lab">Discover Seville</p><h2 data-i="svTitle"></h2><p class="lead" data-i="svLead"></p></div>
+  <div class="tabs" role="tablist" id="svTabs"></div>
+  <div id="svBody"></div>
+  <p class="small muted" style="margin-top:40px"><span data-i="svNote"></span> <a href="https://visitasevilla.es" target="_blank" rel="noopener noreferrer">visitasevilla.es</a></p>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <div class="reveal"><p class="lab">Stay Longer</p><h2 data-i="itTitle"></h2><p class="lead" data-i="itLead"></p></div>
+  <div class="tabs" role="tablist" id="itTabs"></div>
+  <div id="itBody"></div>
+</div></section>
+
+<section class="band cta">
+  <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="1000" fill="#1d1e1b"/><path id="wire" d="M0 250q400 110 800 10t800 10" stroke="#55534a" stroke-width="2" fill="none"/><g id="bulbs"></g><g fill="#121311"><ellipse cx="200" cy="920" rx="260" ry="140"/><ellipse cx="1400" cy="930" rx="300" ry="150"/></g></svg>
+  <div class="wrap reveal"><p class="lab">RSVP</p><h2 data-i="ctaH"></h2><p class="lead" style="margin:22px auto 0" data-i="ctaP"></p><p style="margin-top:36px"><a class="btn b-light" href="#rsvp" data-i="ctaB"></a></p></div>
+</section>
+
+<section class="band ivory" id="gifts"><div class="wrap gift">
+  <div class="reveal">
+    <p class="lab">Gifts</p><h2 data-i="giftTitle"></h2><p class="lead" data-i="giftLead"></p>
+    <div class="iban">
+      <span class="lab" data-i="giftAcc"></span>
+      <p class="num" id="ibanNum"></p>
+      <p class="small muted" id="ibanNote" style="margin:10px 0 0"></p>
+      <button class="btn b-dark sm hide" id="ibanCopy" type="button" data-i="giftCopy"></button>
+    </div>
+    <p class="small muted" style="margin-top:22px" data-i="giftThanks"></p>
+  </div>
+  <figure class="gpic reveal" role="img" aria-label="Honeymoon · Japan">
+    <svg viewBox="0 0 800 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E4E7A"/><stop offset=".55" stop-color="#C9A98A"/><stop offset="1" stop-color="#F1E4D3"/></linearGradient>
+        <linearGradient id="gsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8CBB8"/><stop offset="1" stop-color="#B9AB8E"/></linearGradient>
+        <radialGradient id="ghoney" cx=".35" cy=".35"><stop offset="0" stop-color="#F3D58A"/><stop offset="1" stop-color="#D9A441"/></radialGradient>
+        <g id="petal"><path d="M0 0c6-8 16-6 16 2s-10 12-16 6c-6 6-16 2-16-6s10-10 16-2z" fill="#F2C9CF"/></g>
+      </defs>
+      <rect width="800" height="900" fill="url(#gsky)"/>
+      <g fill="#FAF9F6" opacity=".7"><circle cx="90" cy="90" r="2"/><circle cx="220" cy="60" r="1.6"/><circle cx="330" cy="140" r="1.4"/><circle cx="700" cy="70" r="1.8"/><circle cx="160" cy="220" r="1.3"/></g>
+      <!-- honey moon -->
+      <g transform="translate(560 190)">
+        <circle r="92" fill="url(#ghoney)"/>
+        <circle cx="42" cy="-26" r="88" fill="#3d5a80" opacity=".0"/>
+        <path d="M-70 40q10 30 14 60a10 10 0 0 0 20 0q2-22 8-40q6 26 8 54a9 9 0 0 0 18 0q2-30 10-60q8 20 9 36a8 8 0 0 0 16 0q0-24 9-46" fill="#D9A441"/>
+        <g fill="#C48A2C" opacity=".35"><circle cx="-30" cy="-30" r="12"/><circle cx="24" cy="-48" r="7"/><circle cx="36" cy="8" r="10"/></g>
+      </g>
+      <!-- plane + dotted route -->
+      <path d="M-20 420C140 330 260 360 380 300S560 250 640 300" stroke="#FAF9F6" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" fill="none" opacity=".85"/>
+      <g transform="translate(70 380) rotate(-24)" fill="#FAF9F6"><path d="M0 0l58-4 16-16h8l-8 18 22 2 10-10h6l-6 14 6 14h-6l-10-10-22 2 8 18h-8l-16-16-58-4z"/></g>
+      <!-- Fuji -->
+      <path d="M0 720L240 560Q320 470 400 470T560 560L800 720V900H0z" fill="#747B61"/>
+      <path d="M300 520Q350 470 400 470T500 520l-26 22-24-18-26 26-24-28-26 24-24-20z" fill="#FAF9F6"/>
+      <path d="M0 760q200-60 400-30t400-10V900H0z" fill="#5e6650"/>
+      <!-- water -->
+      <rect y="790" width="800" height="110" fill="url(#gsea)"/>
+      <g stroke="#FAF9F6" stroke-width="2" opacity=".6" stroke-linecap="round"><path d="M80 830h60M200 850h90M420 828h70M560 860h110M330 874h50"/></g>
+      <!-- torii -->
+      <g fill="#B5462F">
+        <path d="M120 600q100 14 200 0l-6 20q-94 12-188 0z"/><rect x="138" y="640" width="168" height="12"/>
+        <rect x="150" y="620" width="16" height="200"/><rect x="278" y="620" width="16" height="200"/><rect x="214" y="618" width="16" height="34"/>
+      </g>
+      <!-- suitcase -->
+      <g transform="translate(560 700)">
+        <rect x="18" y="-22" width="44" height="22" rx="8" fill="none" stroke="#20211F" stroke-width="6"/>
+        <rect width="80" height="96" rx="14" fill="#D8CBB8" stroke="#20211F" stroke-width="3"/>
+        <rect x="14" y="0" width="8" height="96" fill="#20211F" opacity=".25"/><rect x="58" y="0" width="8" height="96" fill="#20211F" opacity=".25"/>
+        <circle cx="40" cy="48" r="14" fill="#B5462F"/>
+      </g>
+      <!-- sakura branch -->
+      <g transform="translate(800 0) scale(-1 1)">
+      <path d="M800 40q-90 30-150 90t-130 40" stroke="#4a3b30" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M700 90q-10 40-40 70" stroke="#4a3b30" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <g><use href="#petal" x="650" y="130"/><use href="#petal" x="700" y="95"/><use href="#petal" x="600" y="160"/><use href="#petal" x="755" y="60"/><use href="#petal" x="670" y="165"/><use href="#petal" x="540" y="170"/></g>
+      </g>
+      <g opacity=".85"><use href="#petal" transform="translate(470 380) rotate(30) scale(.6)"/><use href="#petal" transform="translate(380 230) rotate(-20) scale(.5)"/><use href="#petal" transform="translate(430 600) rotate(60) scale(.55)"/><use href="#petal" transform="translate(690 520) rotate(10) scale(.5)"/></g>
+    </svg>
+    <figcaption>Sevilla <span>✈</span> 日本</figcaption>
+  </figure>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap faqg">
+  <div class="reveal"><p class="lab">FAQ</p><h2 data-i="faqTitle"></h2></div>
+  <div class="faq" id="faqList"><p class="state" data-i="loading"></p></div>
+</div></section>
+</div>
+
+<section id="rsvpView" class="view hide"><div class="wrap"><div class="rs" id="rs"></div></div></section>
+<section id="adminView" class="view hide ivory"><div class="wrap" id="ad"></div></section>
+
+<svg class="azu-band" aria-hidden="true"><rect width="100%" height="100%" fill="url(#azu)"/></svg>
+<footer><div class="wrap">
+  <div class="n">Inés <span class="amp" style="color:var(--sand)">&amp;</span> Rui</div>
+  <div class="row"><span>SEPTEMBER 3, 2027 — SEVILLA</span><span><a href="#rsvp">RSVP</a><a href="#seville">Discover Seville</a><a href="#privacy" data-i="privacyL"></a></span></div>
+  <p id="privacy" class="small" style="color:#9c988e;max-width:760px;margin:28px 0 0" data-i="privacyP"></p>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script src="/shim.js"></script>
+<script>
+{
+/* ═════════ TRADUCCIONES · TRANSLATIONS · TRADUÇÕES ═════════ */
+const T = {
+es:{
+ storyTitle:"Nuestra historia.", storyLead:"Muchos viajes, dos ciudades y una misma dirección. Vayamos donde vayamos, siempre volvemos al mismo sitio: el uno al otro.", azuTitle:"Un azulejo, dos ciudades.", azuP:"Hemos creado un azulejo propio: el azul de los azulejos de Oporto y los tonos cálidos de Sevilla, unidos en una sola pieza con nuestras iniciales. Lo veréis por toda la web.",
+ tagline:"¡Vamos a juntar lo mejor de Oporto y de Sevilla en una noche con las personas que más queremos!",
+ intro:"Queremos compartir con vosotros este día de fiesta y diversión. <span>Aquí encontraréis cada detalle para llegar, quedaros y disfrutar de Sevilla con nosotros.</span>",
+ cd:["Días","Horas","Min","Seg"], cdLabel:"Cuenta atrás hasta la boda",
+ wTitle:"Una tarde<br>en la hacienda.", wLead:"Una hacienda andaluza rodeada de campo, cal blanca y olivos, a las afueras de Sevilla. El escenario de una tarde que se convertirá en noche.",
+ dateLong:"Viernes, 3 de septiembre de 2027", location:"Sevilla, España", city:"Sevilla",
+ addrH:"Dirección", addrOk:"Ubicación exacta en Google Maps", howH:"Cómo llegar",
+ howP:"Os recomendamos usar el autobús organizado desde el centro de Sevilla: así nadie tiene que conducir y todos llegamos a la vez. Si venís por vuestra cuenta, usad el enlace de ubicación exacta: os lleva directamente a la hacienda en Google Maps.",
+ dress:"Cocktail y/o Formal.<span>Para ellos: la corbata es opcional.</span>", openMaps:"Abrir en Google Maps ↗",
+ t1h:"Llegada", t1p:"Autobús a las 18:30 desde el punto de recogida en Sevilla. La celebración empieza a las 19:30.",
+ t2h:"Septiembre en Sevilla", t2p:"Las tardes de principios de septiembre suelen ser cálidas. Pensad en tejidos ligeros y calzado cómodo para el exterior.",
+ t3h:"Confirma tu asistencia", t3p:"Usa tu código personal en la sección RSVP. Podrás modificar tu respuesta cuando quieras.",
+ sTitle:"El programa.", sLead:"Toca cada momento para ver los detalles. Iremos completando los horarios a medida que se confirmen.",
+ timePend:"Hora por confirmar", moreSoon:"Pronto compartiremos más detalles.", schedEmpty:"Pronto publicaremos el programa.", loading:"Cargando…",
+ noData:"No se puede conectar con los datos todavía.", openInClaude:"Abre esta página dentro de Claude (con sesión iniciada) para ver los datos en directo.",
+ gTitle:"Coge el autobús<br>a las 18:30.", gLead:"Hemos organizado autobuses para que nadie tenga que preocuparse por conducir.",
+ pickup:"Punto de recogida", spotOk:"Ubicación exacta en Google Maps", dep:"Salida", beThere:"Estar allí", before18:"Antes de las 18:30",
+ busNote:"El autobús sale puntual a las 18:30. Llegad al punto de encuentro con antelación suficiente: no podremos esperar a quien llegue tarde.",
+ riverSide:"Maestranza · junto a la Torre del Oro", spot:"En la Maestranza, junto a la Torre del Oro", routeH:"El trayecto", routeP:"Trayecto directo desde el centro de Sevilla hasta la Hacienda de los Molinillos, para llegar con calma antes del inicio de la celebración a las 19:30.",
+ retH:"Regreso", retP:"Autobuses de vuelta a Sevilla a las <b style='color:var(--warm)'>02:00</b> y a las <b style='color:var(--warm)'>05:00</b>.",
+ step1:"Paso 1", step2:"Paso 2", step3:"Paso 3", st1:"Llega al punto de recogida con tiempo.", st2:"Salida puntual hacia la Hacienda de los Molinillos.", st3:"Empieza la celebración.",
+ hTitle:"Dónde alojarse.", hLead:"Una recomendación pensada para estar cerca de todo y del punto de recogida en el centro.", badge:"Nuestro hotel recomendado",
+ meliaP:"Un clásico de la ciudad, frente al Parque de María Luisa y a pocos pasos de la Plaza de España. Desde aquí se llega caminando al centro histórico, al Real Alcázar y a la Catedral.",
+ officialSite:"Web oficial ↗", moreHotels:"Pronto añadiremos más opciones de alojamiento.",
+ svTitle:"Sevilla, <span class='amp'>despacio.</span>", svLead:"Sevilla se descubre despacio: a la sombra de un naranjo, entre azulejos y a la orilla del Guadalquivir. Esta es nuestra selección para que aprovechéis el viaje.",
+ svNote:"Recomendaciones verificadas en noviembre de 2026. Horarios y disponibilidad pueden cambiar. Más información en", map:"Mapa ↗", web:"Web oficial ↗", info:"Más info ↗",
+ itTitle:"Si os quedáis más días.", itLead:"Tres rutas para aprovechar Sevilla antes o después de la boda.", day:"día", days:"días", dayL:"Día",
+ ctaH:"¿Vienes?", ctaP:"Confirma tu asistencia con el código que encontrarás en tu invitación.", ctaB:"Confirmar asistencia →",
+ giftTitle:"Vuestra presencia es nuestro mejor regalo.", giftLead:"El mejor regalo es poder contar contigo. Pero, si quieres hacer una aportación a nuestra luna de miel en Japón, ¡nos encantará!", giftAcc:"Cuenta bancaria · IBAN", giftPend:"Añadiremos el número de cuenta muy pronto.", giftCopy:"Copiar IBAN", giftCopied:"IBAN copiado", giftThanks:"Gracias de corazón · Arigatō.",
+ faqTitle:"Preguntas frecuentes.", faqEmpty:"Pronto publicaremos las preguntas frecuentes.",
+ privacyL:"Privacidad", privacyP:"Privacidad: tus respuestas (incluidas alergias e intolerancias, que son datos de salud) se usan sólo para organizar la boda, las ven únicamente Inés y Rui y se eliminarán tras el evento. Puedes modificarlas cuando quieras con tu código.",
+ diets:{omnivore:"Omnívoro",vegetarian:"Vegetariano",vegan:"Vegano",pescatarian:"Pescetariano",other:"Otras necesidades"},
+ r:{kicker:"RSVP privado", title:"Confirma tu asistencia.", lead:"Introduce el código que aparece en tu invitación.", code:"Código", checking:"Comprobando…", cont:"Continuar →", lost:"¿No encuentras tu código? Escríbenos y te lo enviamos.",
+  errClaude:"Abre la web dentro de Claude, con sesión iniciada, para confirmar asistencia.", err8:"Revisa el código de tu invitación.", errNF:"No encontramos ese código. Revisa tu invitación.", errChk:"No se pudo comprobar el código. Inténtalo de nuevo.",
+  inv:"Invitación", notMe:"No soy yo", already:"Ya respondiste el {d}. Puedes actualizar tu respuesta.", step:"Paso {a} de {b}",
+  names:{respuesta:"respuesta",asistentes:"asistentes","menú":"menú",transporte:"transporte",mensaje:"mensaje","revisión":"revisión"},
+  q1:"¿Nos acompañarás?", q1s:"Viernes, 3 de septiembre de 2027 · Hacienda de los Molinillos, Sevilla.", yes:"Sí, allí estaré", yesS:"Con muchas ganas", no:"No podré ir", noS:"Lo celebraré desde lejos", yourName:"Tu nombre y apellidos",
+  who:"¿Quién viene?", inc1:"Tu invitación incluye 1 persona.", incN:"Tu invitación incluye hasta {n} personas ({c} {cl}).", comp1:"acompañante autorizado", compN:"acompañantes autorizados",
+  main:"Asistente principal", comp:"Acompañante {i}", fullName:"Nombre y apellidos", add:"+ Añadir acompañante", remove:"Quitar acompañante {i}",
+  menu:"El menú.", menuS:"Preferencias, alergias e intolerancias de cada asistente.", att:"Asistente {i}", describe:"Describe la necesidad", describePh:"Ej.: sin cerdo, halal…", allergies:"Alergias alimentarias", intol:"Intolerancias", none:"Ninguna",
+  bus:"Transporte.", busS:"Salida a las 18:30 desde el punto de recogida en Sevilla. Regreso a las 02:00 y a las 05:00.", busOut:"Autobús de ida", busOutS:"Sevilla → Hacienda · 18:30", busRet:"Autobús de vuelta", busRetS:"Hacienda → Sevilla · 02:00 o 05:00",
+  comments:"Comentarios especiales", commentsPh:"Movilidad reducida, carrito de bebé, una canción que no puede faltar…", miss:"Te echaremos de menos.", msg:"¿Quieres dejarnos un mensaje?",
+  review:"Revisa y confirma.", answer:"Respuesta", attY:"Asistiré", attN:"No podré asistir", contact:"Contacto", attendees:"Asistentes", busL:"Autobús", out:"Ida", ret:"Vuelta", and:" y ", noBus:"No lo necesitamos", commentsL:"Comentarios",
+  allergyL:"Alergias", intolL:"Intolerancias",
+  consent:"Doy mi consentimiento explícito para que Inés y Rui guarden estos datos —incluidas alergias e intolerancias, que son datos de salud— con el único fin de organizar la boda. Se eliminarán tras el evento.",
+  back:"← Atrás", send:"Enviar confirmación →", sending:"Enviando…",
+  e1:"Indícanos si podrás venir.", e2:"Escribe tu nombre y apellidos.", e3:"Escribe nombre y apellidos de cada asistente.", e4:"Describe las «otras necesidades» alimentarias.", e5:"Necesitamos tu consentimiento para guardar la respuesta.",
+  eUid:"Para confirmar necesitas abrir esta web con tu cuenta (acceso de Contributor).", eRO:"Tu acceso actual es de sólo lectura. Pide a Rui acceso de Contributor para confirmar.", eSave:"No se pudo guardar. Inténtalo de nuevo.",
+  doneY:"¡Nos vemos en Sevilla!", doneN:"Gracias por avisarnos.", doneYP:"Hemos guardado la confirmación de {n} {p}. Recuerda: autobús a las 18:30 desde el punto de recogida.", person:"persona", people:"personas",
+  doneNP:"Te echaremos de menos. Si cambian tus planes, vuelve aquí con tu código.", editAny:"Puedes modificar tu respuesta en cualquier momento con tu código.", backWeb:"Volver a la web", edit:"Editar respuesta"}
+},
+en:{
+ storyTitle:"Our story.", storyLead:"Many trips, two cities and one direction. Wherever we go, we always come back to the same place: each other.", azuTitle:"One tile, two cities.", azuP:"We designed a tile of our own: the blue of Porto’s azulejos and the warm tones of Seville, joined in a single piece with our initials. You’ll find it throughout the site.",
+ tagline:"Let’s bring together the best of Porto and Seville for one night with the people we love most!",
+ intro:"We want to share this day of celebration and fun with you. <span>Here you’ll find every detail to get there, stay, and enjoy Seville with us.</span>",
+ cd:["Days","Hours","Min","Sec"], cdLabel:"Countdown to the wedding",
+ wTitle:"An evening<br>at the hacienda.", wLead:"An Andalusian hacienda surrounded by countryside, whitewash and olive trees, just outside Seville. The setting for an evening that will turn into night.",
+ dateLong:"Friday, 3 September 2027", location:"Seville, Spain", city:"Seville",
+ addrH:"Address", addrOk:"Exact location on Google Maps", howH:"How to get there",
+ howP:"We recommend taking the organised coach from Seville city centre: nobody has to drive and we all arrive together. If you come on your own, use the exact-location link: it takes you straight to the hacienda on Google Maps.",
+ dress:"Cocktail and/or Formal.<span>For the gentlemen: tie optional.</span>", openMaps:"Open in Google Maps ↗",
+ t1h:"Arrival", t1p:"Coach at 18:30 from the pick-up point in Seville. The celebration begins at 19:30.",
+ t2h:"September in Seville", t2p:"Early-September evenings are usually warm. Think light fabrics and comfortable shoes for outdoors.",
+ t3h:"Confirm your attendance", t3p:"Use your personal code in the RSVP section. You can change your answer at any time.",
+ sTitle:"The schedule.", sLead:"Tap each moment to see the details. We’ll fill in the times as they are confirmed.",
+ timePend:"Time to be confirmed", moreSoon:"More details coming soon.", schedEmpty:"We’ll publish the schedule soon.", loading:"Loading…",
+ noData:"The data can’t be reached yet.", openInClaude:"Open this page inside Claude (signed in) to see live data.",
+ gTitle:"Catch the coach<br>at 18:30.", gLead:"We’ve arranged coaches so nobody has to worry about driving.",
+ pickup:"Pick-up point", spotOk:"Exact location on Google Maps", dep:"Departure", beThere:"Be there", before18:"Before 18:30",
+ busNote:"The coach leaves promptly at 18:30. Please arrive at the meeting point in good time: we won’t be able to wait for latecomers.",
+ riverSide:"Maestranza · next to the Torre del Oro", spot:"At the Maestranza, next to the Torre del Oro", routeH:"The journey", routeP:"Direct journey from Seville city centre to Hacienda de los Molinillos, arriving calmly before the celebration begins at 19:30.",
+ retH:"Return", retP:"Coaches back to Seville at <b style='color:var(--warm)'>02:00</b> and <b style='color:var(--warm)'>05:00</b>.",
+ step1:"Step 1", step2:"Step 2", step3:"Step 3", st1:"Get to the pick-up point in good time.", st2:"Prompt departure to Hacienda de los Molinillos.", st3:"The celebration begins.",
+ hTitle:"Where to stay.", hLead:"A recommendation chosen to be close to everything, including the pick-up point in the centre.", badge:"Our recommended hotel",
+ meliaP:"A city classic, facing María Luisa Park and a few steps from Plaza de España. From here you can walk to the historic centre, the Real Alcázar and the Cathedral.",
+ officialSite:"Official website ↗", moreHotels:"More accommodation options coming soon.",
+ svTitle:"Seville, <span class='amp'>slowly.</span>", svLead:"Seville is best discovered slowly: in the shade of an orange tree, among tiles and along the Guadalquivir. Here is our selection to make the most of your trip.",
+ svNote:"Recommendations checked in November 2026. Opening hours and availability may change. More information at", map:"Map ↗", web:"Official website ↗", info:"More info ↗",
+ itTitle:"If you stay longer.", itLead:"Three routes to enjoy Seville before or after the wedding.", day:"day", days:"days", dayL:"Day",
+ ctaH:"Coming?", ctaP:"Confirm your attendance with the code you’ll find on your invitation.", ctaB:"Confirm attendance →",
+ giftTitle:"Your presence is our greatest gift.", giftLead:"The best gift is having you with us. But if you’d like to contribute to our honeymoon in Japan, we’d love it!", giftAcc:"Bank account · IBAN", giftPend:"We’ll add the account number very soon.", giftCopy:"Copy IBAN", giftCopied:"IBAN copied", giftThanks:"Thank you from the heart · Arigatō.",
+ faqTitle:"Frequently asked questions.", faqEmpty:"We’ll publish the FAQ soon.",
+ privacyL:"Privacy", privacyP:"Privacy: your answers (including allergies and intolerances, which are health data) are used only to organise the wedding, are seen only by Inés and Rui, and will be deleted after the event. You can change them any time with your code.",
+ diets:{omnivore:"Omnivore",vegetarian:"Vegetarian",vegan:"Vegan",pescatarian:"Pescatarian",other:"Other needs"},
+ r:{kicker:"Private RSVP", title:"Confirm your attendance.", lead:"Enter the code printed on your invitation.", code:"Code", checking:"Checking…", cont:"Continue →", lost:"Can’t find your code? Write to us and we’ll send it.",
+  errClaude:"Open the site inside Claude, signed in, to confirm attendance.", err8:"Please check the code on your invitation.", errNF:"We couldn’t find that code. Please check your invitation.", errChk:"The code couldn’t be checked. Please try again.",
+  inv:"Invitation", notMe:"Not me", already:"You answered on {d}. You can update your answer.", step:"Step {a} of {b}",
+  names:{respuesta:"answer",asistentes:"guests","menú":"menu",transporte:"transport",mensaje:"message","revisión":"review"},
+  q1:"Will you join us?", q1s:"Friday, 3 September 2027 · Hacienda de los Molinillos, Seville.", yes:"Yes, I’ll be there", yesS:"Can’t wait", no:"I can’t make it", noS:"I’ll celebrate from afar", yourName:"Your full name",
+  who:"Who’s coming?", inc1:"Your invitation includes 1 person.", incN:"Your invitation includes up to {n} people ({c} {cl}).", comp1:"authorised guest", compN:"authorised guests",
+  main:"Main guest", comp:"Guest {i}", fullName:"Full name", add:"+ Add a guest", remove:"Remove guest {i}",
+  menu:"The menu.", menuS:"Preferences, allergies and intolerances for each guest.", att:"Guest {i}", describe:"Describe the need", describePh:"E.g. no pork, halal…", allergies:"Food allergies", intol:"Intolerances", none:"None",
+  bus:"Transport.", busS:"Departure at 18:30 from the pick-up point in Seville. Return at 02:00 and 05:00.", busOut:"Coach there", busOutS:"Seville → Hacienda · 18:30", busRet:"Coach back", busRetS:"Hacienda → Seville · 02:00 or 05:00",
+  comments:"Special comments", commentsPh:"Reduced mobility, a pushchair, a song that can’t be missed…", miss:"We’ll miss you.", msg:"Would you like to leave us a message?",
+  review:"Review and confirm.", answer:"Answer", attY:"Attending", attN:"Not attending", contact:"Contact", attendees:"Guests", busL:"Coach", out:"There", ret:"Back", and:" and ", noBus:"Not needed", commentsL:"Comments",
+  allergyL:"Allergies", intolL:"Intolerances",
+  consent:"I give my explicit consent for Inés and Rui to store this data — including allergies and intolerances, which are health data — for the sole purpose of organising the wedding. It will be deleted after the event.",
+  back:"← Back", send:"Send confirmation →", sending:"Sending…",
+  e1:"Let us know whether you can come.", e2:"Please write your full name.", e3:"Please write the full name of each guest.", e4:"Please describe the “other needs”.", e5:"We need your consent to save your answer.",
+  eUid:"To confirm, open this site with your account (Contributor access).", eRO:"Your current access is read-only. Ask Rui for Contributor access to confirm.", eSave:"It couldn’t be saved. Please try again.",
+  doneY:"See you in Seville!", doneN:"Thanks for letting us know.", doneYP:"We’ve saved the confirmation for {n} {p}. Remember: coach at 18:30 from the pick-up point.", person:"person", people:"people",
+  doneNP:"We’ll miss you. If your plans change, come back here with your code.", editAny:"You can change your answer at any time with your code.", backWeb:"Back to the site", edit:"Edit answer"}
+},
+pt:{
+ storyTitle:"A nossa história.", storyLead:"Muitas viagens, duas cidades e um mesmo caminho. Vamos onde formos, voltamos sempre ao mesmo sítio: um ao outro.", azuTitle:"Um azulejo, duas cidades.", azuP:"Criámos um azulejo só nosso: o azul dos azulejos do Porto e os tons quentes de Sevilha, unidos numa única peça com as nossas iniciais. Vão encontrá-lo por todo o site.",
+ tagline:"Vamos juntar o melhor do Porto e de Sevilha numa noite com as pessoas de quem mais gostamos!",
+ intro:"Queremos partilhar este dia de festa e diversão convosco. <span>Aqui encontram todos os detalhes para chegar, ficar e aproveitar Sevilha connosco.</span>",
+ cd:["Dias","Horas","Min","Seg"], cdLabel:"Contagem decrescente para o casamento",
+ wTitle:"Uma tarde<br>na hacienda.", wLead:"Uma hacienda andaluza rodeada de campo, cal branca e oliveiras, nos arredores de Sevilha. O cenário de uma tarde que se vai tornar noite.",
+ dateLong:"Sexta-feira, 3 de setembro de 2027", location:"Sevilha, Espanha", city:"Sevilha",
+ addrH:"Morada", addrOk:"Localização exata no Google Maps", howH:"Como chegar",
+ howP:"Recomendamos que usem o autocarro organizado a partir do centro de Sevilha: assim ninguém tem de conduzir e chegamos todos ao mesmo tempo. Se forem por conta própria, usem a ligação da localização exata: leva-vos diretamente à hacienda no Google Maps.",
+ dress:"Cocktail e/ou Formal.<span>Para eles: a gravata é opcional.</span>", openMaps:"Abrir no Google Maps ↗",
+ t1h:"Chegada", t1p:"Autocarro às 18:30 a partir do ponto de recolha em Sevilha. A celebração começa às 19:30.",
+ t2h:"Setembro em Sevilha", t2p:"As tardes do início de setembro costumam ser quentes. Pensem em tecidos leves e calçado confortável para o exterior.",
+ t3h:"Confirme a sua presença", t3p:"Use o seu código pessoal na secção RSVP. Pode alterar a resposta sempre que quiser.",
+ sTitle:"O programa.", sLead:"Toque em cada momento para ver os detalhes. Vamos completando os horários à medida que forem confirmados.",
+ timePend:"Hora por confirmar", moreSoon:"Em breve partilharemos mais detalhes.", schedEmpty:"Em breve publicaremos o programa.", loading:"A carregar…",
+ noData:"Ainda não é possível ligar aos dados.", openInClaude:"Abra esta página dentro do Claude (com sessão iniciada) para ver os dados em direto.",
+ gTitle:"Apanhe o autocarro<br>às 18:30.", gLead:"Organizámos autocarros para que ninguém tenha de se preocupar em conduzir.",
+ pickup:"Ponto de recolha", spotOk:"Localização exata no Google Maps", dep:"Partida", beThere:"Estar lá", before18:"Antes das 18:30",
+ busNote:"O autocarro parte pontualmente às 18:30. Cheguem ao ponto de encontro com antecedência suficiente: não poderemos esperar por quem se atrasar.",
+ riverSide:"Maestranza · ao lado da Torre do Ouro", spot:"Na Maestranza, ao lado da Torre do Ouro", routeH:"O trajeto", routeP:"Trajeto direto desde o centro de Sevilha até à Hacienda de los Molinillos, para chegar com calma antes do início da celebração, às 19:30.",
+ retH:"Regresso", retP:"Autocarros de regresso a Sevilha às <b style='color:var(--warm)'>02:00</b> e às <b style='color:var(--warm)'>05:00</b>.",
+ step1:"Passo 1", step2:"Passo 2", step3:"Passo 3", st1:"Chegue ao ponto de recolha com tempo.", st2:"Partida pontual para a Hacienda de los Molinillos.", st3:"Começa a celebração.",
+ hTitle:"Onde ficar.", hLead:"Uma recomendação pensada para ficar perto de tudo e do ponto de recolha no centro.", badge:"O nosso hotel recomendado",
+ meliaP:"Um clássico da cidade, em frente ao Parque de María Luisa e a poucos passos da Plaza de España. Daqui chega-se a pé ao centro histórico, ao Real Alcázar e à Catedral.",
+ officialSite:"Site oficial ↗", moreHotels:"Em breve acrescentaremos mais opções de alojamento.",
+ svTitle:"Sevilha, <span class='amp'>devagar.</span>", svLead:"Sevilha descobre-se devagar: à sombra de uma laranjeira, entre azulejos e à beira do Guadalquivir. Esta é a nossa seleção para aproveitarem a viagem.",
+ svNote:"Recomendações verificadas em novembro de 2026. Horários e disponibilidade podem mudar. Mais informação em", map:"Mapa ↗", web:"Site oficial ↗", info:"Mais info ↗",
+ itTitle:"Se ficarem mais dias.", itLead:"Três roteiros para aproveitar Sevilha antes ou depois do casamento.", day:"dia", days:"dias", dayL:"Dia",
+ ctaH:"Vens?", ctaP:"Confirme a sua presença com o código que encontra no seu convite.", ctaB:"Confirmar presença →",
+ giftTitle:"A vossa presença é o nosso melhor presente.", giftLead:"O melhor presente é poder contar convosco. Mas, se quiserem contribuir para a nossa lua de mel no Japão, vamos adorar!", giftAcc:"Conta bancária · IBAN", giftPend:"Vamos adicionar o número da conta muito em breve.", giftCopy:"Copiar IBAN", giftCopied:"IBAN copiado", giftThanks:"Obrigado de coração · Arigatō.",
+ faqTitle:"Perguntas frequentes.", faqEmpty:"Em breve publicaremos as perguntas frequentes.",
+ privacyL:"Privacidade", privacyP:"Privacidade: as suas respostas (incluindo alergias e intolerâncias, que são dados de saúde) são usadas apenas para organizar o casamento, só a Inés e o Rui as veem e serão eliminadas após o evento. Pode alterá-las sempre que quiser com o seu código.",
+ diets:{omnivore:"Omnívoro",vegetarian:"Vegetariano",vegan:"Vegano",pescatarian:"Pescetariano",other:"Outras necessidades"},
+ r:{kicker:"RSVP privado", title:"Confirme a sua presença.", lead:"Introduza o código que aparece no seu convite.", code:"Código", checking:"A verificar…", cont:"Continuar →", lost:"Não encontra o seu código? Escreva-nos e enviamo-lo.",
+  errClaude:"Abra o site dentro do Claude, com sessão iniciada, para confirmar a presença.", err8:"Verifique o código do seu convite.", errNF:"Não encontrámos esse código. Verifique o seu convite.", errChk:"Não foi possível verificar o código. Tente novamente.",
+  inv:"Convite", notMe:"Não sou eu", already:"Já respondeu a {d}. Pode atualizar a sua resposta.", step:"Passo {a} de {b}",
+  names:{respuesta:"resposta",asistentes:"convidados","menú":"menu",transporte:"transporte",mensaje:"mensagem","revisión":"revisão"},
+  q1:"Vai acompanhar-nos?", q1s:"Sexta-feira, 3 de setembro de 2027 · Hacienda de los Molinillos, Sevilha.", yes:"Sim, lá estarei", yesS:"Com muita vontade", no:"Não poderei ir", noS:"Vou celebrar à distância", yourName:"O seu nome completo",
+  who:"Quem vem?", inc1:"O seu convite inclui 1 pessoa.", incN:"O seu convite inclui até {n} pessoas ({c} {cl}).", comp1:"acompanhante autorizado", compN:"acompanhantes autorizados",
+  main:"Convidado principal", comp:"Acompanhante {i}", fullName:"Nome completo", add:"+ Adicionar acompanhante", remove:"Remover acompanhante {i}",
+  menu:"O menu.", menuS:"Preferências, alergias e intolerâncias de cada convidado.", att:"Convidado {i}", describe:"Descreva a necessidade", describePh:"Ex.: sem porco, halal…", allergies:"Alergias alimentares", intol:"Intolerâncias", none:"Nenhuma",
+  bus:"Transporte.", busS:"Partida às 18:30 do ponto de recolha em Sevilha. Regresso às 02:00 e às 05:00.", busOut:"Autocarro de ida", busOutS:"Sevilha → Hacienda · 18:30", busRet:"Autocarro de regresso", busRetS:"Hacienda → Sevilha · 02:00 ou 05:00",
+  comments:"Comentários especiais", commentsPh:"Mobilidade reduzida, carrinho de bebé, uma música que não pode faltar…", miss:"Vamos ter saudades.", msg:"Quer deixar-nos uma mensagem?",
+  review:"Reveja e confirme.", answer:"Resposta", attY:"Vou estar presente", attN:"Não poderei estar presente", contact:"Contacto", attendees:"Convidados", busL:"Autocarro", out:"Ida", ret:"Regresso", and:" e ", noBus:"Não precisamos", commentsL:"Comentários",
+  allergyL:"Alergias", intolL:"Intolerâncias",
+  consent:"Dou o meu consentimento explícito para que a Inés e o Rui guardem estes dados — incluindo alergias e intolerâncias, que são dados de saúde — com a única finalidade de organizar o casamento. Serão eliminados após o evento.",
+  back:"← Voltar", send:"Enviar confirmação →", sending:"A enviar…",
+  e1:"Diga-nos se poderá vir.", e2:"Escreva o seu nome completo.", e3:"Escreva o nome completo de cada convidado.", e4:"Descreva as «outras necessidades» alimentares.", e5:"Precisamos do seu consentimento para guardar a resposta.",
+  eUid:"Para confirmar, abra este site com a sua conta (acesso de Contributor).", eRO:"O seu acesso atual é só de leitura. Peça ao Rui acesso de Contributor para confirmar.", eSave:"Não foi possível guardar. Tente novamente.",
+  doneY:"Vemo-nos em Sevilha!", doneN:"Obrigado por nos avisar.", doneYP:"Guardámos a confirmação de {n} {p}. Lembre-se: autocarro às 18:30 no ponto de recolha.", person:"pessoa", people:"pessoas",
+  doneNP:"Vamos ter saudades. Se os seus planos mudarem, volte aqui com o seu código.", editAny:"Pode alterar a sua resposta a qualquer momento com o seu código.", backWeb:"Voltar ao site", edit:"Editar resposta"}
+}};
+/* Panel de administración */
+const TA = {
+es:{admin:"Admin · Inés & Rui", live:"En directo", tabs:["Resumen","Invitados","Invitaciones","Alimentación","Transporte","Programa","FAQ"], csv:"Exportar CSV", xlsx:"Exportar Excel",
+ private:"Panel de Inés & Rui", privateP:"Sólo Inés y Rui pueden ver este panel. Inicia sesión con vuestro email.", openClaude:"Abre esta página dentro de Claude para usar el panel.",
+ kAtt:"Asistentes confirmados", kAttH:"de {n} plazas invitadas", kPend:"Pendientes de respuesta", kPendH:"{n} invitaciones", kRate:"Tasa de respuesta", kRateH:"{n} respondidas", kNo:"No asisten", invitations:"invitaciones", kBusO:"Bus ida 18:30", kBusR:"Bus vuelta", seats:"plazas", kAlg:"Alergias / intolerancias", guests:"asistentes", kDays:"Días para la boda",
+ diet:"Necesidades alimentarias", recent:"Últimas respuestas", attN:"Asisten {n}", notAtt:"No asisten", noResp:"Aún no hay respuestas. Crea invitaciones y comparte los enlaces.",
+ pendData:"Datos pendientes de confirmar", pendList:"Fecha límite RSVP · Contacto para invitados.", addrNote:"Ubicación de la hacienda confirmada en Google Maps. Dirección postal según directorios públicos: Ctra. Brenes – Mairena del Alcor, km 7,5 · 41510 Mairena del Alcor (no publicada en la web).",
+ search:"Buscar nombre, código, email…", all:"Todos", yes:"Asisten", no:"No asisten", pending:"Pendientes", pendingOne:"Pendiente", places:"plazas", repliedBy:"No asisten · respondió {n}", busW:"Bus", outW:"ida", retW:"vuelta", noW:"no", updated:"actualizado {d}", delResp:"Borrar respuesta", noResults:"Sin resultados.", langW:"idioma",
+ newInv:"Nueva invitación", household:"Invitación (familia / nombre)", seatsL:"Plazas", email:"Email (opcional)", create:"Crear", bulk:"Importar lista · «Nombre; plazas; email»", import:"Importar lista",
+ thInv:"Invitación", thCode:"Código", thSeats:"Plazas", thEmail:"Email", thState:"Estado", copy:"Copiar enlace", del:"Eliminar", noInv:"Todavía no hay invitaciones.", invNote:"Los cambios en nombre, plazas o email se guardan al salir del campo. El enlace personal abre el RSVP con el código puesto.",
+ food:"Alimentación", special:"Alergias, intolerancias y otras necesidades", thGuest:"Asistente", thAlg:"Alergias", thInt:"Intolerancias", thOther:"Otras", noAlg:"Nadie ha indicado alergias ni intolerancias todavía.",
+ bus:"Transporte", kOut:"Ida · 18:30", kRet:"Vuelta", kRetH:"02:00 · 05:00", kNoBus:"Sin autobús (ida)", thPeople:"Personas", thOut:"Ida", thRet:"Vuelta", si:"Sí", noConf:"Sin confirmaciones todavía.",
+ sched:"Programa", schedNote:"Sólo se muestran en la web las horas marcadas como <b>confirmadas</b>. Rellena los textos en cada idioma; si un idioma queda vacío se usa el español.", order:"Orden", time:"Hora", moment:"Momento", desc:"Descripción", place:"Lugar", newMoment:"Nuevo momento", confirmed:"Hora confirmada", visible:"Visible en la web", note:"Nota interna", save:"Guardar", addB:"Añadir",
+ faq:"Preguntas frecuentes", question:"Pregunta", answer:"Respuesta", newQ:"Nueva pregunta",
+ tCreated:"Invitación creada · {c}", tBulk:"{n} invitaciones creadas", tSaved:"Guardado", tErr:"No se pudo guardar", tSched:"Programa actualizado", tFaq:"FAQ actualizadas", tCopied:"Enlace personal copiado", tDelInv:"Invitación eliminada", tDelResp:"Respuesta borrada", tHHMM:"Hora en formato HH:MM", tNoData:"No hay datos que exportar", tCsvClip:"CSV copiado al portapapeles", tXlsxLoad:"Cargando Excel… inténtalo en un segundo", tNoDl:"Las descargas no están disponibles en esta vista", tFile:"Archivo preparado", tCancel:"Descarga cancelada o no disponible", tCode:"Código: {c}",
+ cDelInv:"¿Eliminar esta invitación? Sus respuestas seguirán guardadas hasta que las borres.", cDelResp:"¿Borrar la respuesta de esta invitación? La invitación seguirá activa.", cDelS:"¿Eliminar este momento del programa?", cDelF:"¿Eliminar esta pregunta?", cancel:"Cancelar", ok:"Confirmar"},
+en:{admin:"Admin · Inés & Rui", live:"Live", tabs:["Overview","Guests","Invitations","Food","Transport","Schedule","FAQ"], csv:"Export CSV", xlsx:"Export Excel",
+ private:"Inés & Rui’s dashboard", privateP:"Only Inés and Rui can see this dashboard. Sign in with your email.", openClaude:"Open this page inside Claude to use the dashboard.",
+ kAtt:"Confirmed guests", kAttH:"of {n} invited seats", kPend:"Awaiting reply", kPendH:"{n} invitations", kRate:"Response rate", kRateH:"{n} replied", kNo:"Not attending", invitations:"invitations", kBusO:"Coach there 18:30", kBusR:"Coach back", seats:"seats", kAlg:"Allergies / intolerances", guests:"guests", kDays:"Days to the wedding",
+ diet:"Dietary needs", recent:"Latest replies", attN:"{n} attending", notAtt:"Not attending", noResp:"No replies yet. Create invitations and share the links.",
+ pendData:"Details still to confirm", pendList:"RSVP deadline · Contact for guests.", addrNote:"Hacienda location confirmed on Google Maps. Postal address per public directories: Ctra. Brenes – Mairena del Alcor, km 7.5 · 41510 Mairena del Alcor (not shown on the site).",
+ search:"Search name, code, email…", all:"All", yes:"Attending", no:"Not attending", pending:"Pending", pendingOne:"Pending", places:"seats", repliedBy:"Not attending · replied by {n}", busW:"Coach", outW:"there", retW:"back", noW:"no", updated:"updated {d}", delResp:"Delete reply", noResults:"No results.", langW:"language",
+ newInv:"New invitation", household:"Invitation (family / name)", seatsL:"Seats", email:"Email (optional)", create:"Create", bulk:"Import list · “Name; seats; email”", import:"Import list",
+ thInv:"Invitation", thCode:"Code", thSeats:"Seats", thEmail:"Email", thState:"Status", copy:"Copy link", del:"Delete", noInv:"No invitations yet.", invNote:"Changes to name, seats or email save when you leave the field. The personal link opens the RSVP with the code filled in.",
+ food:"Food", special:"Allergies, intolerances and other needs", thGuest:"Guest", thAlg:"Allergies", thInt:"Intolerances", thOther:"Other", noAlg:"Nobody has listed allergies or intolerances yet.",
+ bus:"Transport", kOut:"There · 18:30", kRet:"Back", kRetH:"02:00 · 05:00", kNoBus:"No coach (there)", thPeople:"People", thOut:"There", thRet:"Back", si:"Yes", noConf:"No confirmations yet.",
+ sched:"Schedule", schedNote:"Only times marked as <b>confirmed</b> appear on the site. Fill in the text in each language; an empty language falls back to Spanish.", order:"Order", time:"Time", moment:"Moment", desc:"Description", place:"Place", newMoment:"New moment", confirmed:"Time confirmed", visible:"Visible on the site", note:"Internal note", save:"Save", addB:"Add",
+ faq:"FAQ", question:"Question", answer:"Answer", newQ:"New question",
+ tCreated:"Invitation created · {c}", tBulk:"{n} invitations created", tSaved:"Saved", tErr:"Couldn’t save", tSched:"Schedule updated", tFaq:"FAQ updated", tCopied:"Personal link copied", tDelInv:"Invitation deleted", tDelResp:"Reply deleted", tHHMM:"Time as HH:MM", tNoData:"Nothing to export", tCsvClip:"CSV copied to clipboard", tXlsxLoad:"Loading Excel… try again in a second", tNoDl:"Downloads aren’t available in this view", tFile:"File ready", tCancel:"Download cancelled or unavailable", tCode:"Code: {c}",
+ cDelInv:"Delete this invitation? Its replies stay stored until you delete them.", cDelResp:"Delete this invitation’s reply? The invitation stays active.", cDelS:"Delete this moment from the schedule?", cDelF:"Delete this question?", cancel:"Cancel", ok:"Confirm"},
+pt:{admin:"Admin · Inés & Rui", live:"Em direto", tabs:["Resumo","Convidados","Convites","Alimentação","Transporte","Programa","FAQ"], csv:"Exportar CSV", xlsx:"Exportar Excel",
+ private:"Painel da Inés & do Rui", privateP:"Só a Inés e o Rui podem ver este painel. Inicie sessão com o vosso email.", openClaude:"Abra esta página dentro do Claude para usar o painel.",
+ kAtt:"Convidados confirmados", kAttH:"de {n} lugares convidados", kPend:"A aguardar resposta", kPendH:"{n} convites", kRate:"Taxa de resposta", kRateH:"{n} respondidos", kNo:"Não vêm", invitations:"convites", kBusO:"Autocarro ida 18:30", kBusR:"Autocarro regresso", seats:"lugares", kAlg:"Alergias / intolerâncias", guests:"convidados", kDays:"Dias para o casamento",
+ diet:"Necessidades alimentares", recent:"Últimas respostas", attN:"Vêm {n}", notAtt:"Não vêm", noResp:"Ainda não há respostas. Crie convites e partilhe as ligações.",
+ pendData:"Dados por confirmar", pendList:"Data limite do RSVP · Contacto para convidados.", addrNote:"Localização da hacienda confirmada no Google Maps. Morada segundo diretórios públicos: Ctra. Brenes – Mairena del Alcor, km 7,5 · 41510 Mairena del Alcor (não publicada no site).",
+ search:"Procurar nome, código, email…", all:"Todos", yes:"Vêm", no:"Não vêm", pending:"Pendentes", pendingOne:"Pendente", places:"lugares", repliedBy:"Não vêm · respondeu {n}", busW:"Autocarro", outW:"ida", retW:"regresso", noW:"não", updated:"atualizado {d}", delResp:"Apagar resposta", noResults:"Sem resultados.", langW:"idioma",
+ newInv:"Novo convite", household:"Convite (família / nome)", seatsL:"Lugares", email:"Email (opcional)", create:"Criar", bulk:"Importar lista · «Nome; lugares; email»", import:"Importar lista",
+ thInv:"Convite", thCode:"Código", thSeats:"Lugares", thEmail:"Email", thState:"Estado", copy:"Copiar ligação", del:"Eliminar", noInv:"Ainda não há convites.", invNote:"As alterações ao nome, lugares ou email são guardadas ao sair do campo. A ligação pessoal abre o RSVP com o código preenchido.",
+ food:"Alimentação", special:"Alergias, intolerâncias e outras necessidades", thGuest:"Convidado", thAlg:"Alergias", thInt:"Intolerâncias", thOther:"Outras", noAlg:"Ainda ninguém indicou alergias ou intolerâncias.",
+ bus:"Transporte", kOut:"Ida · 18:30", kRet:"Regresso", kRetH:"02:00 · 05:00", kNoBus:"Sem autocarro (ida)", thPeople:"Pessoas", thOut:"Ida", thRet:"Regresso", si:"Sim", noConf:"Ainda sem confirmações.",
+ sched:"Programa", schedNote:"No site só aparecem as horas marcadas como <b>confirmadas</b>. Preencha os textos em cada idioma; se um idioma ficar vazio, usa-se o espanhol.", order:"Ordem", time:"Hora", moment:"Momento", desc:"Descrição", place:"Local", newMoment:"Novo momento", confirmed:"Hora confirmada", visible:"Visível no site", note:"Nota interna", save:"Guardar", addB:"Adicionar",
+ faq:"Perguntas frequentes", question:"Pergunta", answer:"Resposta", newQ:"Nova pergunta",
+ tCreated:"Convite criado · {c}", tBulk:"{n} convites criados", tSaved:"Guardado", tErr:"Não foi possível guardar", tSched:"Programa atualizado", tFaq:"FAQ atualizadas", tCopied:"Ligação pessoal copiada", tDelInv:"Convite eliminado", tDelResp:"Resposta apagada", tHHMM:"Hora no formato HH:MM", tNoData:"Não há dados para exportar", tCsvClip:"CSV copiado para a área de transferência", tXlsxLoad:"A carregar o Excel… tente daqui a um segundo", tNoDl:"As transferências não estão disponíveis nesta vista", tFile:"Ficheiro preparado", tCancel:"Transferência cancelada ou indisponível", tCode:"Código: {c}",
+ cDelInv:"Eliminar este convite? As respostas continuam guardadas até as apagar.", cDelResp:"Apagar a resposta deste convite? O convite continua ativo.", cDelS:"Eliminar este momento do programa?", cDelF:"Eliminar esta pergunta?", cancel:"Cancelar", ok:"Confirmar"}};
+
+const LANGS = ["es","en","pt"];
+let L = (() => { try { const s = localStorage.getItem("ir-lang"); if (LANGS.includes(s)) return s; } catch {} const n = (navigator.language||"").toLowerCase(); return n.startsWith("pt") ? "pt" : n.startsWith("es") ? "es" : "en"; })();
+const fmt = (s, o = {}) => String(s).replace(/\{(\w+)\}/g, (_, k) => o[k] ?? "");
+const t = (k, o) => fmt(T[L][k] ?? T.es[k] ?? k, o);
+const tr = (k, o) => fmt(T[L].r[k] ?? T.es.r[k] ?? k, o);
+const ta = (k, o) => fmt(TA[L][k] ?? TA.es[k] ?? k, o);
+const DIETS = () => T[L].diets;
+/* texto de BD en el idioma activo (campo, campo_en, campo_pt) */
+const SEED_TR = {"Salida de autobuses": {"en": "Coaches depart", "pt": "Partida dos autocarros"}, "Punto de encuentro en el Paseo Colón, Sevilla.": {"en": "Meeting point on Paseo Colón, Seville.", "pt": "Ponto de encontro no Paseo Colón, Sevilha."}, "Llegada de invitados": {"en": "Guests arrive", "pt": "Chegada dos convidados"}, "Bienvenida en la Hacienda de los Molinillos.": {"en": "Welcome at Hacienda de los Molinillos.", "pt": "Boas-vindas na Hacienda de los Molinillos."}, "Inicio de la celebración": {"en": "The celebration begins", "pt": "Início da celebração"}, "Empieza nuestra tarde.": {"en": "Our evening begins.", "pt": "Começa a nossa tarde."}, "Ceremonia": {"en": "Ceremony", "pt": "Cerimónia"}, "Cóctel": {"en": "Cocktails", "pt": "Cocktail"}, "Cena": {"en": "Dinner", "pt": "Jantar"}, "Fiesta": {"en": "Party", "pt": "Festa"}, "Final de la celebración": {"en": "End of the celebration", "pt": "Fim da celebração"}, "¿Cuándo y dónde es la boda?": {"en": "When and where is the wedding?", "pt": "Quando e onde é o casamento?"}, "El viernes 3 de septiembre de 2027 en la Hacienda de los Molinillos, en Sevilla. La celebración empieza a las 19:00.": {"en": "On Friday 3 September 2027 at Hacienda de los Molinillos, in Seville. The celebration begins at 19:00.", "pt": "Na sexta-feira, 3 de setembro de 2027, na Hacienda de los Molinillos, em Sevilha. A celebração começa às 19:00."}, "¿A qué hora debo llegar?": {"en": "What time should I arrive?", "pt": "A que horas devo chegar?"}, "Si usas el autobús organizado, debes estar en el Paseo Colón antes de las 18:00, hora de salida. Si vas por tu cuenta, llega a la hacienda con margen antes de las 19:00.": {"en": "If you take the organised coach, be at Paseo Colón before 18:00, the departure time. If you come on your own, arrive at the hacienda with time to spare before 19:00.", "pt": "Se usar o autocarro organizado, deve estar no Paseo Colón antes das 18:00, hora de partida. Se for por conta própria, chegue à hacienda com margem antes das 19:00."}, "¿Hay dress code?": {"en": "Is there a dress code?", "pt": "Há dress code?"}, "Lo estamos definiendo. Lo publicaremos aquí en cuanto esté confirmado.": {"en": "We’re still deciding. We’ll post it here as soon as it’s confirmed.", "pt": "Ainda o estamos a definir. Publicá-lo-emos aqui assim que estiver confirmado."}, "¿Hay transporte organizado?": {"en": "Is transport provided?", "pt": "Há transporte organizado?"}, "Sí. Habrá autobuses desde el Paseo Colón (Sevilla) con salida a las 18:00 hacia la Hacienda de los Molinillos.": {"en": "Yes. Coaches will leave Paseo Colón (Seville) at 18:00 for Hacienda de los Molinillos.", "pt": "Sim. Haverá autocarros a partir do Paseo Colón (Sevilha), com partida às 18:00, para a Hacienda de los Molinillos."}, "¿Habrá autobuses de regreso?": {"en": "Will there be coaches back?", "pt": "Haverá autocarros de regresso?"}, "Sí, habrá autobuses de vuelta a Sevilla. Los horarios están pendientes de confirmar y los publicaremos aquí.": {"en": "Yes, there will be coaches back to Seville. Times are still to be confirmed and we’ll post them here.", "pt": "Sim, haverá autocarros de regresso a Sevilha. Os horários ainda estão por confirmar e serão publicados aqui."}, "¿Dónde puedo alojarme?": {"en": "Where can I stay?", "pt": "Onde posso ficar alojado?"}, "Nuestro hotel recomendado es el Meliá Sevilla, junto al Parque de María Luisa.": {"en": "Our recommended hotel is the Meliá Sevilla, next to María Luisa Park.", "pt": "O nosso hotel recomendado é o Meliá Sevilla, junto ao Parque de María Luisa."}, "Tengo alergias o intolerancias, ¿cómo os lo indico?": {"en": "I have allergies or intolerances — how do I tell you?", "pt": "Tenho alergias ou intolerâncias, como vos aviso?"}, "En el formulario de confirmación puedes indicar las alergias e intolerancias de cada asistente.": {"en": "In the RSVP form you can list the allergies and intolerances of each guest.", "pt": "No formulário de confirmação pode indicar as alergias e intolerâncias de cada convidado."}, "¿Podéis adaptar el menú a mi dieta?": {"en": "Can you adapt the menu to my diet?", "pt": "Podem adaptar o menu à minha dieta?"}, "Sí: en la confirmación puedes elegir omnívoro, vegetariano, vegano, pescetariano u otras necesidades.": {"en": "Yes: in the RSVP you can choose omnivore, vegetarian, vegan, pescatarian or other needs.", "pt": "Sim: na confirmação pode escolher omnívoro, vegetariano, vegano, pescetariano ou outras necessidades."}, "¿Hasta cuándo puedo confirmar asistencia?": {"en": "What is the RSVP deadline?", "pt": "Até quando posso confirmar a presença?"}, "Publicaremos la fecha límite muy pronto. Mientras tanto, puedes confirmar y modificar tu respuesta con tu código personal.": {"en": "We’ll publish the deadline very soon. Meanwhile, you can confirm and change your answer with your personal code.", "pt": "Publicaremos a data limite muito em breve. Entretanto, pode confirmar e alterar a sua resposta com o seu código pessoal."}, "¿Con quién contacto si tengo dudas?": {"en": "Who do I contact with questions?", "pt": "Com quem falo se tiver dúvidas?"}, "Escríbenos directamente a Inés o a Rui. Publicaremos aquí un contacto común en breve.": {"en": "Write to Inés or Rui directly. We’ll post a shared contact here soon.", "pt": "Escreva diretamente à Inés ou ao Rui. Em breve publicaremos aqui um contacto comum."}, "Punto de recogida en Sevilla.": {"en": "Pick-up point in Seville.", "pt": "Ponto de recolha em Sevilha."}, "Si usas el autobús organizado, debes estar en el punto de recogida antes de las 18:30, hora de salida. Si vas por tu cuenta, llega a la hacienda con margen antes de las 19:00.": {"en": "If you take the organised coach, be at the pick-up point before 18:30, the departure time. If you come on your own, arrive at the hacienda with time to spare before 19:00.", "pt": "Se usar o autocarro organizado, deve estar no ponto de recolha antes das 18:30, hora de partida. Se for por conta própria, chegue à hacienda com margem antes das 19:00."}, "Sí. Habrá autobuses desde el punto de recogida en Sevilla con salida a las 18:30 hacia la Hacienda de los Molinillos.": {"en": "Yes. Coaches will leave the pick-up point in Seville at 18:30 for Hacienda de los Molinillos.", "pt": "Sim. Haverá autocarros a partir do ponto de recolha em Sevilha, com partida às 18:30, para a Hacienda de los Molinillos."}, "Cocktail y/o Formal. Para ellos, la corbata es opcional.": {"en": "Cocktail and/or Formal. For the gentlemen, a tie is optional.", "pt": "Cocktail e/ou Formal. Para eles, a gravata é opcional."}, "Sí: habrá autobuses de vuelta a Sevilla a las 02:00 y a las 05:00.": {"en": "Yes: coaches will take you back to Seville at 02:00 and 05:00.", "pt": "Sim: haverá autocarros de regresso a Sevilha às 02:00 e às 05:00."}, "Bienvenida en la Hacienda de los Molinillos, a partir de las 19:00.": {"en": "Welcome at Hacienda de los Molinillos, from 19:00.", "pt": "Boas-vindas na Hacienda de los Molinillos, a partir das 19:00."}, "Autobuses de vuelta a Sevilla a las 02:00 y a las 05:00.": {"en": "Coaches back to Seville at 02:00 and 05:00.", "pt": "Autocarros de regresso a Sevilha às 02:00 e às 05:00."}, "El viernes 3 de septiembre de 2027 en la Hacienda de los Molinillos, en Sevilla. La celebración empieza a las 19:30.": {"en": "On Friday 3 September 2027 at Hacienda de los Molinillos, in Seville. The celebration begins at 19:30.", "pt": "Na sexta-feira, 3 de setembro de 2027, na Hacienda de los Molinillos, em Sevilha. A celebração começa às 19:30."}, "Si usas el autobús organizado, debes estar en el Paseo Colón antes de las 18:00, hora de salida. Si vas por tu cuenta, llega a la hacienda con margen antes de las 19:30.": {"en": "If you take the organised coach, be at Paseo Colón before 18:00, the departure time. If you come on your own, arrive at the hacienda with time to spare before 19:30.", "pt": "Se usar o autocarro organizado, deve estar no Paseo Colón antes das 18:00, hora de partida. Se for por conta própria, chegue à hacienda com margem antes das 19:30."}, "Si usas el autobús organizado, debes estar en el punto de recogida antes de las 18:30, hora de salida. Si vas por tu cuenta, llega a la hacienda con margen antes de las 19:30.": {"en": "If you take the organised coach, be at the pick-up point before 18:30, the departure time. If you come on your own, arrive at the hacienda with time to spare before 19:30.", "pt": "Se usar o autocarro organizado, deve estar no ponto de recolha antes das 18:30, hora de partida. Se for por conta própria, chegue à hacienda com margem antes das 19:30."}};
+
+/* Cambio de recogida (dic 2026): 18:30 y nuevo punto. Corrige también el contenido ya guardado. */
+const FIXES = [["La celebración empieza a las 19:00.", "La celebración empieza a las 19:30."],["The celebration begins at 19:00.", "The celebration begins at 19:30."],["A celebração começa às 19:00.", "A celebração começa às 19:30."],["con margen antes de las 19:00", "con margen antes de las 19:30"],["with time to spare before 19:00", "with time to spare before 19:30"],["com margem antes das 19:00", "com margem antes das 19:30"],["Sí, habrá autobuses de vuelta a Sevilla. Los horarios están pendientes de confirmar y los publicaremos aquí.","Sí: habrá autobuses de vuelta a Sevilla a las 02:00 y a las 05:00."],["Yes, there will be coaches back to Seville. Times are still to be confirmed and we’ll post them here.","Yes: coaches will take you back to Seville at 02:00 and 05:00."],["Sim, haverá autocarros de regresso a Sevilha. Os horários ainda estão por confirmar e serão publicados aqui.","Sim: haverá autocarros de regresso a Sevilha às 02:00 e às 05:00."],["Bienvenida en la Hacienda de los Molinillos.","Bienvenida en la Hacienda de los Molinillos, a partir de las 19:00."],["Welcome at Hacienda de los Molinillos.","Welcome at Hacienda de los Molinillos, from 19:00."],["Boas-vindas na Hacienda de los Molinillos.","Boas-vindas na Hacienda de los Molinillos, a partir das 19:00."],["Lo estamos definiendo. Lo publicaremos aquí en cuanto esté confirmado.","Cocktail y/o Formal. Para ellos, la corbata es opcional."],["We’re still deciding. We’ll post it here as soon as it’s confirmed.","Cocktail and/or Formal. For the gentlemen, a tie is optional."],["Ainda o estamos a definir. Publicá-lo-emos aqui assim que estiver confirmado.","Cocktail e/ou Formal. Para eles, a gravata é opcional."],["Punto de encuentro en el Paseo Colón, Sevilla.","Punto de recogida en Sevilla."],["Meeting point on Paseo Colón, Seville.","Pick-up point in Seville."],["Ponto de encontro no Paseo Colón, Sevilha.","Ponto de recolha em Sevilha."],
+ ["el Paseo Colón (Sevilla)","el punto de recogida en Sevilla"],["en el Paseo Colón","en el punto de recogida"],["Paseo Colón, Sevilla","Sevilla"],
+ ["Paseo Colón (Seville)","the pick-up point in Seville"],["at Paseo Colón","at the pick-up point"],["a partir do Paseo Colón (Sevilha)","a partir do ponto de recolha em Sevilha"],["no Paseo Colón","no ponto de recolha"],
+ ["18:00","18:30"]];
+const fixItem = o => { const n = {...o}; for (const k in n) if (typeof n[k] === "string" && k !== "note") for (const [a,b] of FIXES) n[k] = n[k].split(a).join(b); return n; };
+const fixAll = arr => (arr || []).map(fixItem);
+/* Horarios confirmados (dic 2026). Sólo rellena horas que aún estaban pendientes: lo que editéis en el panel manda. */
+const SCHED_TIMES = {"Llegada de invitados":"19:00","Ceremonia":"19:30","Cóctel":"20:00","Cena":"21:45","Fiesta":"23:30","Final de la celebración":"05:00"};
+const fixSched = arr => fixAll(arr).map(o => SCHED_TIMES[o.title] && !o.time ? {...o, time: SCHED_TIMES[o.title], confirmed: true} : o).map(o => o.title === "Final de la celebración" && !o.description ? {...o, description: "Autobuses de vuelta a Sevilla a las 02:00 y a las 05:00."} : o)
+ .filter((o, _, arr) => !(o.title === "Inicio de la celebración" && arr.some(x => x.title === "Ceremonia")))
+ .map(o => o.title === "Ceremonia" ? {...o, title: "Ceremonia e inicio de la celebración", title_en: "Ceremony & start of the celebration", title_pt: "Cerimónia e início da celebração", description: o.description || "Empieza nuestra tarde.", location: o.location || "Hacienda de los Molinillos"} : o);
+const loc = (o, f) => (L === "es" ? o?.[f] : (o?.[f + "_" + L] || SEED_TR[o?.[f]]?.[L] || o?.[f])) || "";
+
+/* ═════════ CONTENIDO SEVILLA (3 idiomas) ═════════ */
+const START = new Date("2027-09-03T19:30:00+02:00").getTime();
+const M = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const x3 = (es, en, pt) => ({es, en, pt});
+const SEV = [
+ {id:"must", t:x3("Must See","Must See","Must See"), items:[
+  {n:"Real Alcázar", a:x3("Santa Cruz","Santa Cruz","Santa Cruz"), b:x3("Palacio real con patios mudéjares, azulejería y jardines infinitos. Reservad entrada con antelación.","Royal palace with Mudéjar courtyards, tilework and endless gardens. Book tickets in advance.","Palácio real com pátios mudéjares, azulejaria e jardins infinitos. Reservem bilhete com antecedência."), q:"Real Alcázar de Sevilla", w:"https://www.alcazarsevilla.org", tag:x3("Reserva previa","Book ahead","Reserva prévia"), art:"patio"},
+  {n:x3("Catedral y Giralda","Cathedral & Giralda","Catedral e Giralda"), a:x3("Centro","Centre","Centro"), b:x3("La mayor catedral gótica del mundo y su torre, antiguo alminar almohade. Se sube por rampas.","The world’s largest Gothic cathedral and its tower, a former Almohad minaret. You climb it by ramps, not stairs.","A maior catedral gótica do mundo e a sua torre, antigo minarete almóada. Sobe-se por rampas."), q:"Catedral de Sevilla", w:"https://www.catedraldesevilla.es", tag:x3("Vistas","Views","Vistas"), art:"tower"},
+  {n:"Plaza de España", a:x3("Parque de María Luisa","María Luisa Park","Parque de María Luisa"), b:x3("La gran plaza de 1929 con bancos de azulejo por provincias. Mejor a primera o última hora.","The grand 1929 square with tiled benches for each Spanish province. Best early or late in the day.","A grande praça de 1929 com bancos de azulejo por província. Melhor logo cedo ou ao fim do dia."), q:"Plaza de España, Sevilla", tag:x3("Al atardecer","At sunset","Ao pôr do sol"), art:"plaza"},
+  {n:x3("Parque de María Luisa","María Luisa Park","Parque de María Luisa"), a:x3("Sur","South","Sul"), b:x3("Glorietas, fuentes y sombra, justo enfrente del Meliá Sevilla.","Gazebos, fountains and shade, right across from the Meliá Sevilla.","Recantos, fontes e sombra, mesmo em frente ao Meliá Sevilla."), q:"Parque de María Luisa, Sevilla", art:"garden"},
+  {n:x3("Barrio de Santa Cruz","Santa Cruz quarter","Bairro de Santa Cruz"), a:x3("Centro","Centre","Centro"), b:x3("La antigua judería: callejones estrechos, plazas con naranjos y el Callejón del Agua.","The old Jewish quarter: narrow lanes, squares with orange trees and the Callejón del Agua.","A antiga judiaria: ruelas estreitas, praças com laranjeiras e o Callejón del Agua."), q:"Barrio de Santa Cruz, Sevilla", art:"patio"},
+  {n:"Triana", a:x3("Otra orilla","Across the river","Outra margem"), b:x3("Barrio de ceramistas y flamenco. Cruzad el Puente de Isabel II y recorred la calle Betis.","The neighbourhood of potters and flamenco. Cross the Isabel II bridge and stroll along Calle Betis.","Bairro de ceramistas e flamenco. Atravessem a Ponte de Isabel II e percorram a calle Betis."), q:"Barrio de Triana, Sevilla", art:"river"},
+  {n:x3("Las Setas","Las Setas","Las Setas"), a:x3("Encarnación","Encarnación","Encarnación"), b:x3("Metropol Parasol: su pasarela es un mirador espectacular al caer el sol.","Metropol Parasol: its rooftop walkway is a spectacular viewpoint at sunset.","Metropol Parasol: o seu passadiço é um miradouro espetacular ao pôr do sol."), q:"Setas de Sevilla, Metropol Parasol", w:"https://setasdesevilla.com", tag:x3("Mirador","Viewpoint","Miradouro"), art:"night"}]},
+ {id:"eat", eat:true, t:x3("Where to Eat","Where to Eat","Where to Eat"), items:[
+  {n:"Abantal", a:x3("Restaurantes especiales","Special restaurants","Restaurantes especiais"), b:x3("Estrella Michelin (Guía 2026). Cocina andaluza de autor en menú degustación.","Michelin star (2026 Guide). Signature Andalusian cooking as a tasting menu.","Estrela Michelin (Guia 2026). Cozinha andaluza de autor em menu de degustação."), q:"Restaurante Abantal, Sevilla"},
+  {n:"Cañabota", a:x3("Restaurantes especiales","Special restaurants","Restaurantes especiais"), b:x3("Estrella Michelin (Guía 2026) dedicada al producto del mar.","Michelin star (2026 Guide) devoted to seafood.","Estrela Michelin (Guia 2026) dedicada ao produto do mar."), q:"Cañabota, Sevilla"},
+  {n:"El Rinconcillo", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Abierto desde 1670; la cuenta todavía se apunta con tiza en la barra.","Open since 1670; your bill is still chalked on the bar.","Aberto desde 1670; a conta ainda é escrita a giz no balcão."), q:"El Rinconcillo, Calle Gerona 40, Sevilla"},
+  {n:"La Alicantina", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Bar clásico de la Plaza del Salvador desde 1922, sin reservas y con cocina todo el día. Su ensaladilla con gambas de Huelva es la estrella.","A classic bar on Plaza del Salvador since 1922: no bookings, kitchen open all day. Its Russian salad with Huelva prawns is the star.","Bar clássico da Plaza del Salvador desde 1922, sem reservas e com cozinha todo o dia. A estrela é a ensaladilla com camarão de Huelva."), q:"La Alicantina, Plaza del Salvador, Sevilla", w:"https://laalicantinasevilla.com"},
+  {n:"Casa Ricardo", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Taberna cofrade en la calle Hernán Cortés, abierta desde 1985. Imprescindibles sus croquetas de jamón.","A Holy Week-themed tavern on Calle Hernán Cortés, open since 1985. Don’t miss the ham croquettes.","Taberna de temática cofrade na Calle Hernán Cortés, aberta desde 1985. Imperdíveis as croquetes de presunto."), q:"Casa Ricardo, Calle Hernán Cortés 2, Sevilla", w:"https://casaricardosevilla.com"},
+  {n:"Taberna Santa Cruz «Las Columnas»", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Clásico de pie junto a la Catedral: montaditos y ambiente.","A standing-room classic by the Cathedral: montaditos and buzz.","Clássico de balcão junto à Catedral: montaditos e ambiente."), q:"Bodega Santa Cruz Las Columnas, Sevilla", w:"https://baresdeandalucia.es/mejores-bares-sevilla/bodega-santa-cruz-las-columnas-sevilla/", wl:"info"},
+  {n:"Bar Casa Morales", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Bodega de 1850 con tinajas de barro, a un paso de la Catedral.","An 1850 bodega with clay wine jars, a step from the Cathedral.","Adega de 1850 com talhas de barro, a dois passos da Catedral."), q:"Casa Morales, Calle García de Vinuesa 11, Sevilla", w:"https://www.instagram.com/casamoralessevilla/", wl:"ig"},
+  {n:"Las Teresas", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Jamones y azulejos en pleno Santa Cruz, desde 1870.","Hams and tiles in the heart of Santa Cruz, since 1870.","Presuntos e azulejos em pleno Santa Cruz, desde 1870."), q:"Las Teresas, Calle Santa Teresa 2, Sevilla"},
+  {n:"Eslava", a:x3("Cocina contemporánea","Contemporary cooking","Cozinha contemporânea"), b:x3("Tapas creativas premiadas en San Lorenzo.","Award-winning creative tapas in San Lorenzo.","Tapas criativas premiadas em San Lorenzo."), q:"Eslava, Calle Eslava 3, Sevilla"},
+  {n:"La Barra de Cañabota", a:x3("Cocina contemporánea","Contemporary cooking","Cozinha contemporânea"), b:x3("La barra de Cañabota, recomendada por la Guía Michelin.","Cañabota’s bar, recommended by the Michelin Guide.","O balcão do Cañabota, recomendado pelo Guia Michelin."), q:"La Barra de Cañabota, Sevilla"},
+  {n:"Terraza EME Catedral", a:x3("Rooftops","Rooftops","Rooftops"), b:x3("Una copa a escasos metros de la Giralda, al atardecer.","A drink just metres from the Giralda at sunset.","Um copo a poucos metros da Giralda, ao pôr do sol."), q:"EME Catedral Hotel terraza, Sevilla"},
+  {n:"Terraza del Hotel Inglaterra", a:x3("Rooftops","Rooftops","Rooftops"), b:x3("Sobre la Plaza Nueva, elegante y tranquila.","Above Plaza Nueva, elegant and quiet.","Sobre a Plaza Nueva, elegante e tranquilo."), q:"Hotel Inglaterra, Plaza Nueva, Sevilla"},
+  {n:"Bar El Comercio", a:x3("Desayunos y brunch","Breakfast & brunch","Pequenos-almoços e brunch"), b:x3("Churros y chocolate en la calle Lineros.","Churros and hot chocolate on Calle Lineros.","Churros e chocolate quente na calle Lineros."), q:"Bar El Comercio, Calle Lineros 9, Sevilla"},
+  {n:"La Cacharrería", a:x3("Desayunos y brunch","Breakfast & brunch","Pequenos-almoços e brunch"), b:x3("Café con encanto para desayunos largos.","A charming café for long breakfasts.","Café com encanto para pequenos-almoços demorados."), q:"La Cacharrería, Calle Regina 14, Sevilla"},
+  {n:"Salsamento", a:x3("Bares con encanto","Bars with charm","Bares com encanto"), b:x3("Bar y tienda de ultramarinos sin cocina: conservas, chacinas, montaditos y vinos de España y Portugal.","A bar-cum-grocery with no kitchen: tinned seafood, cured meats, montaditos and wines from Spain and Portugal.","Bar e mercearia sem cozinha: conservas, enchidos, montaditos e vinhos de Espanha e Portugal."), q:"Salsamento, Calle Jerónimo Hernández 19, Sevilla", w:"https://salsamento.com"},
+  {n:"Las Golondrinas", a:x3("Bares con encanto","Bars with charm","Bares com encanto"), b:x3("Taberna trianera de azulejos; pedid las puntas de solomillo.","A tiled Triana tavern; order the pork tenderloin tips.","Taberna de Triana com azulejos; peçam as puntas de solomillo."), q:"Las Golondrinas, Calle Antillano Campos 26, Sevilla"},
+  {n:"Bodeguita Antonio Romero", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Bodeguita clásica del centro, famosa por sus montaditos.","A classic city-centre bodeguita, famous for its montaditos.","Bodeguita clássica do centro, famosa pelos seus montaditos."), q:"Bodeguitas Antonio Romero, Sevilla", w:"https://www.bodeguitasantonioromero.com/reyes/"}]},
+ {id:"exp", t:x3("Experiences","Experiences","Experiences"), items:[
+  {n:x3("Flamenco en la Casa de la Memoria","Flamenco at Casa de la Memoria","Flamenco na Casa de la Memoria"), a:x3("Flamenco","Flamenco","Flamenco"), b:x3("Espectáculo íntimo en el patio de unas caballerizas del siglo XVI.","An intimate show in the courtyard of 16th-century stables.","Espetáculo intimista no pátio de umas cavalariças do século XVI."), q:"Casa de la Memoria, Calle Cuna 6, Sevilla", art:"night"},
+  {n:x3("Museo del Baile Flamenco","Flamenco Dance Museum","Museu do Baile Flamenco"), a:x3("Flamenco","Flamenco","Flamenco"), b:x3("Impulsado por Cristina Hoyos, con espectáculos en su patio.","Founded by dancer Cristina Hoyos, with shows in its courtyard.","Criado por Cristina Hoyos, com espetáculos no seu pátio."), q:"Museo del Baile Flamenco, Sevilla", art:"night"},
+  {n:x3("Paseo por el Guadalquivir","Walk along the Guadalquivir","Passeio pelo Guadalquivir"), a:x3("Río","River","Rio"), b:x3("Del Paseo Colón a la Torre del Oro y la calle Betis; cruceros desde el embarcadero.","From Paseo Colón to the Torre del Oro and Calle Betis; river cruises leave from the pier.","Do Paseo Colón à Torre del Oro e à calle Betis; cruzeiros a partir do cais."), q:"Torre del Oro, Sevilla", art:"river"},
+  {n:x3("Mercado de Triana","Triana Market","Mercado de Triana"), a:x3("Mercados","Markets","Mercados"), b:x3("Puestos de producto y barras junto al Puente de Isabel II.","Produce stalls and tapas counters by the Isabel II bridge.","Bancas de produtos e balcões junto à Ponte de Isabel II."), q:"Mercado de Triana, Sevilla", art:"garden"},
+  {n:"Mercado Lonja del Barranco", a:x3("Mercados","Markets","Mercados"), b:x3("Mercado gastronómico en un edificio de hierro junto al río.","A food hall in an iron building by the river.","Mercado gastronómico num edifício de ferro junto ao rio."), q:"Mercado Lonja del Barranco, Sevilla", art:"river"},
+  {n:x3("Atardecer en Las Setas","Sunset at Las Setas","Pôr do sol em Las Setas"), a:x3("Terrazas al atardecer","Sunset terraces","Terraços ao pôr do sol"), b:x3("Subid a la pasarela cuando cae el sol sobre los tejados.","Go up to the walkway as the sun sets over the rooftops.","Subam ao passadiço quando o sol se põe sobre os telhados."), q:"Setas de Sevilla, Metropol Parasol", art:"tower"},
+  {n:"Casa de Pilatos", a:x3("Patios históricos","Historic courtyards","Pátios históricos"), b:x3("Palacio mudéjar y renacentista, uno de los patios más bellos.","A Mudéjar and Renaissance palace with one of the loveliest courtyards.","Palácio mudéjar e renascentista, com um dos pátios mais bonitos."), q:"Casa de Pilatos, Sevilla", art:"patio"},
+  {n:"Palacio de las Dueñas", a:x3("Patios históricos","Historic courtyards","Pátios históricos"), b:x3("Casa palacio con jardines y patios de azulejo.","A palace house with gardens and tiled courtyards.","Casa-palácio com jardins e pátios de azulejo."), q:"Palacio de las Dueñas, Sevilla", art:"patio"}]},
+ {id:"hair", hair:true, t:x3("Hair & Beauty","Hair & Beauty","Hair & Beauty"),
+  intro:x3("Para quienes queráis peinaros o arreglaros para la boda, estas son nuestras peluquerías recomendadas en Sevilla. En septiembre conviene reservar con tiempo.","If you’d like your hair done for the wedding, these are our recommended hairdressers in Seville. Book well ahead for September.","Para quem quiser arranjar o cabelo para o casamento, estes são os cabeleireiros que recomendamos em Sevilha. Em setembro convém reservar com antecedência."),
+  items:[
+  {n:"Víctor del Valle", q:"Víctor del Valle peluquería, Sevilla", w:"https://victordelvalle.com/"},
+  {n:"Encarna Moreno", q:"Encarna Moreno peluquería, Sevilla", w:"https://encarnamoreno.es/"},
+  {n:"Koupas", q:"Koupas peluquería, Sevilla", w:"https://www.koupas.es/"},
+  {n:"Luigi Studio", q:"Luigi Studio, Sevilla", w:"https://www.luigistudio.com/es/"},
+  {n:"Antonio Madrigal", q:"Antonio Madrigal peluquería, Sevilla", w:"https://www.antoniomadrigal.com/"},
+  {n:"Be&Co", q:"Be&Co peluquería, Sevilla", w:"https://www.facebook.com/pg/BELandCO/about/", wl:"fb"},
+  {n:"Carmela Domínguez", q:"Carmela Domínguez peluquería, Sevilla", w:"http://carmeladominguez.com/"}]}];
+const ITS = [
+ {t:x3("Sevilla en un día","Seville in one day","Sevilha num dia"), s:x3("Lo esencial, sin prisas","The essentials, unhurried","O essencial, sem pressas"), d:[x3(
+   ["Churros en Bar El Comercio","Real Alcázar (entrada reservada)","Barrio de Santa Cruz","Tapas en Las Teresas","Catedral y Giralda","Plaza de España al caer la tarde","Copa en la Terraza EME Catedral"],
+   ["Churros at Bar El Comercio","Real Alcázar (pre-booked)","Santa Cruz quarter","Tapas at Las Teresas","Cathedral & Giralda","Plaza de España in the late afternoon","Drinks at the EME Catedral terrace"],
+   ["Churros no Bar El Comercio","Real Alcázar (bilhete reservado)","Bairro de Santa Cruz","Tapas no Las Teresas","Catedral e Giralda","Plaza de España ao fim da tarde","Um copo no terraço do EME Catedral"])]},
+ {t:x3("Sevilla en dos días","Seville in two days","Sevilha em dois dias"), s:x3("Monumentos y la otra orilla","Monuments and the other bank","Monumentos e a outra margem"), d:[
+   x3(["Real Alcázar","Barrio de Santa Cruz","Catedral y Giralda","Tapas en El Rinconcillo"],["Real Alcázar","Santa Cruz quarter","Cathedral & Giralda","Tapas at El Rinconcillo"],["Real Alcázar","Bairro de Santa Cruz","Catedral e Giralda","Tapas no El Rinconcillo"]),
+   x3(["Mercado de Triana","Calle Betis","Torre del Oro y Paseo Colón","Plaza de España","Atardecer en Las Setas","Flamenco en la Casa de la Memoria"],["Triana Market","Calle Betis","Torre del Oro & Paseo Colón","Plaza de España","Sunset at Las Setas","Flamenco at Casa de la Memoria"],["Mercado de Triana","Calle Betis","Torre del Oro e Paseo Colón","Plaza de España","Pôr do sol em Las Setas","Flamenco na Casa de la Memoria"])]},
+ {t:x3("Sevilla en tres días","Seville in three days","Sevilha em três dias"), s:x3("Para quienes se quedan más","For those staying longer","Para quem fica mais tempo"), d:[
+   x3(["Real Alcázar","Santa Cruz","Catedral y Giralda","Rooftop al atardecer"],["Real Alcázar","Santa Cruz","Cathedral & Giralda","Rooftop at sunset"],["Real Alcázar","Santa Cruz","Catedral e Giralda","Rooftop ao pôr do sol"]),
+   x3(["Triana y su mercado","Paseo por el Guadalquivir","Plaza de España","Cena especial: Abantal o Cañabota"],["Triana and its market","Walk along the Guadalquivir","Plaza de España","Special dinner: Abantal or Cañabota"],["Triana e o seu mercado","Passeio pelo Guadalquivir","Plaza de España","Jantar especial: Abantal ou Cañabota"]),
+   x3(["Casa de Pilatos","Palacio de las Dueñas","Las Setas","Tapas en Eslava","Museo del Baile Flamenco"],["Casa de Pilatos","Palacio de las Dueñas","Las Setas","Tapas at Eslava","Flamenco Dance Museum"],["Casa de Pilatos","Palacio de las Dueñas","Las Setas","Tapas no Eslava","Museu do Baile Flamenco"])]}];
+const lx = v => typeof v === "string" ? v : (v[L] ?? v.es);
+
+/* ═════════ utilidades ═════════ */
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const toast = m => { const el = $("#toast"); el.textContent = m; el.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove("on"), 2600); };
+const ALPH = "23456789ABCDEFGHJKMNPQRSTUVWXYZ";
+const genCode = () => Array.from(crypto.getRandomValues(new Uint32Array(8)), n => ALPH[n % ALPH.length]).join("");
+/* Regalos — pega aquí el IBAN cuando lo tengáis, p. ej. "ES00 0000 0000 0000 0000 0000" */
+const GIFT_IBAN = "";
+function renderGift(){
+  const n = $("#ibanNum"); if (!n) return;
+  n.textContent = GIFT_IBAN || "XXXX XXXX XXXX XXXX XXXX XXXX"; n.classList.toggle("ibp", !GIFT_IBAN);
+  $("#ibanNote").textContent = GIFT_IBAN ? "" : t("giftPend"); $("#ibanNote").classList.toggle("hide", !!GIFT_IBAN);
+  $("#ibanCopy").classList.toggle("hide", !GIFT_IBAN);
+}
+document.addEventListener("click", async e => { if (e.target.id === "ibanCopy") { try { await navigator.clipboard.writeText(GIFT_IBAN.replace(/\s/g,"")); toast(t("giftCopied")); } catch { toast(GIFT_IBAN); } } });
+const norm = s => String(s || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 8);
+const LOCALE = () => ({es:"es-ES", en:"en-GB", pt:"pt-PT"}[L]);
+const fdate = iso => iso ? new Date(iso).toLocaleString(LOCALE(), {day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}) : "—";
+function confirmBox(msg){ return new Promise(res => { const d = document.createElement("div"); d.className = "dlg"; d.innerHTML = `<div class="card"><p style="margin:0 0 22px">${esc(msg)}</p><div style="display:flex;gap:10px;justify-content:flex-end"><button class="btn b-ghost sm" data-v="0">${ta("cancel")}</button><button class="btn b-dark sm" data-v="1">${ta("ok")}</button></div></div>`; d.onclick = e => { const v = e.target.dataset?.v; if (v !== undefined) { d.remove(); res(v === "1"); } }; document.body.append(d); d.querySelector("[data-v='1']").focus(); }); }
+
+const art = k => {
+  const A = {
+   patio:`<rect width="400" height="500" fill="#f3ece0"/><path d="M0 0h400v500h-90V230a110 110 0 0 0-220 0v270H0z" fill="#faf7f1"/><path d="M90 500V230a110 110 0 0 1 220 0v270" fill="none" stroke="#d8cbb8" stroke-width="6"/><circle cx="140" cy="350" r="44" fill="#747b61"/><circle cx="270" cy="360" r="38" fill="#747b61"/><g fill="#e2a65a"><circle cx="128" cy="340" r="5"/><circle cx="156" cy="362" r="5"/><circle cx="262" cy="350" r="5"/></g><rect x="136" y="392" width="8" height="60" fill="#5e5747"/><rect x="266" y="396" width="8" height="56" fill="#5e5747"/><rect x="90" y="450" width="220" height="50" fill="#c9a98a" opacity=".5"/>`,
+   tower:`<rect width="400" height="500" fill="#e9cdb0"/><circle cx="270" cy="250" r="120" fill="#f8e3c4"/><g fill="#5c584b"><rect x="160" y="140" width="50" height="300"/><rect x="168" y="90" width="34" height="54"/><rect x="176" y="56" width="18" height="36"/><path d="M185 20l7 36h-14z"/><path d="M0 440v-60l90 20 70-20v80z"/><path d="M210 440v-40q60-40 120 0l70 10v30z"/></g><rect y="440" width="400" height="60" fill="#8f8a76"/>`,
+   plaza:`<rect width="400" height="500" fill="#e7d6bd"/><path d="M0 300q200-90 400 0v60q-200-90-400 0z" fill="#c4a07e"/><g fill="#b48f6c"><rect x="30" y="160" width="40" height="160"/><rect x="38" y="130" width="24" height="32"/><rect x="330" y="160" width="40" height="160"/><rect x="338" y="130" width="24" height="32"/></g><rect y="380" width="400" height="120" fill="#d9c6aa"/><path d="M40 420q160-40 320 0" stroke="#7d93a3" stroke-width="12" fill="none" opacity=".6"/>`,
+   garden:`<rect width="400" height="500" fill="#ebe5d5"/><g fill="#747b61"><circle cx="90" cy="230" r="80"/><circle cx="300" cy="200" r="100"/><circle cx="200" cy="280" r="60" opacity=".8"/></g><rect y="360" width="400" height="140" fill="#cdbb9b"/><ellipse cx="200" cy="400" rx="80" ry="14" fill="#b4a283"/><rect x="194" y="340" width="12" height="60" fill="#b4a283"/>`,
+   river:`<rect width="400" height="500" fill="#e2d3bc"/><g fill="#6a6655"><rect x="230" y="190" width="70" height="120"/><rect x="245" y="150" width="40" height="42"/><rect x="256" y="124" width="18" height="28"/></g><path d="M0 300h400v20H0z" fill="#7a7663"/><rect y="320" width="400" height="180" fill="#8e8f78"/><path d="M220 350h90M240 380h50M250 410h30M40 360h90M110 440h120" stroke="#f6ead6" stroke-width="2" opacity=".6"/>`,
+   night:`<rect width="400" height="500" fill="#24241f"/><path d="M0 120q200 70 400 0" stroke="#5a574c" fill="none"/><g fill="#f6dfb0"><circle cx="40" cy="134" r="4"/><circle cx="100" cy="148" r="4"/><circle cx="160" cy="155" r="4"/><circle cx="220" cy="156" r="4"/><circle cx="280" cy="150" r="4"/><circle cx="340" cy="138" r="4"/></g><g fill="#121311"><ellipse cx="60" cy="470" rx="120" ry="70"/><ellipse cx="340" cy="480" rx="130" ry="70"/></g><path d="M150 500V330a50 50 0 0 1 100 0v170" fill="#3a3a32"/>`};
+  return `<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${A[k] || A.patio}</svg>`;
+};
+
+/* ═════════ idioma ═════════ */
+function applyLang(){
+  document.documentElement.lang = {es:"es", en:"en", pt:"pt-PT"}[L];
+  document.querySelectorAll("[data-i]").forEach(el => { el.innerHTML = t(el.dataset.i); }); /* textos propios, no datos de usuarios */
+  renderGift();
+  document.querySelectorAll("#lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === L));
+  $("#cd").setAttribute("aria-label", t("cdLabel"));
+  tick(); renderSev(); renderSchedule(); renderFaq();
+  const r = route(); if (r === "rsvp") renderRsvp(); if (r === "admin") renderAdmin();
+}
+$("#lang").onclick = e => { const l = e.target.dataset.lang; if (!l || l === L) return; L = l; try { localStorage.setItem("ir-lang", l); } catch {} applyLang(); };
+
+/* countdown */
+function tick(){ const ms = Math.max(0, START - Date.now()); const v = [Math.floor(ms/864e5), Math.floor(ms/36e5)%24, Math.floor(ms/6e4)%60, Math.floor(ms/1e3)%60]; $("#cd").innerHTML = T[L].cd.map((l,i)=>`<div><b>${i ? String(v[i]).padStart(2,"0") : v[i]}</b><small>${l}</small></div>`).join(""); }
+setInterval(tick, 1000);
+{ const w = $("#wire"), L = w.getTotalLength(); $("#bulbs").innerHTML = Array.from({length:30}, (_, k) => { const pt = w.getPointAtLength((k+.5)/30*L), x = pt.x, y = pt.y + 7; return `<line x1="${x}" y1="${pt.y}" x2="${x}" y2="${y}" stroke="#55534a" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="3.4" fill="#f6dfb0"/><circle cx="${x}" cy="${y}" r="10" fill="#f6dfb0" opacity=".14"/>`; }).join(""); }
+
+/* Sevilla */
+let sv = 0, it = 0;
+function renderSev(){
+  $("#svTabs").innerHTML = SEV.map((s,i)=>`<button class="tab" role="tab" aria-selected="${i===sv}" data-i2="${i}">${lx(s.t)}</button>`).join("");
+  const S = SEV[sv];
+  const links = (q, w, wl) => `<div class="lk"><a target="_blank" rel="noopener noreferrer" href="${M(q)}">${t("map")}</a>${w ? `<a target="_blank" rel="noopener noreferrer" href="${w}">${wl==="ig" ? "Instagram ↗" : wl==="fb" ? "Facebook ↗" : wl==="info" ? t("info") : t("web")}</a>` : ""}</div>`;
+  if (S.hair) {
+    $("#svBody").innerHTML = `<p class="lead" style="margin-top:34px">${lx(S.intro)}</p><div class="eat">${S.items.map(x=>`<div class="r"><b>${lx(x.n)}</b><p></p>${links(x.q,x.w,x.wl)}</div>`).join("")}</div>`;
+  } else if (S.eat) {
+    const groups = [...new Set(S.items.map(x => lx(x.a)))];
+    $("#svBody").innerHTML = `<div class="eat">${groups.map(g => `<h4>${g}</h4>${S.items.filter(x=>lx(x.a)===g).map(x=>`<div class="r"><b>${lx(x.n)}</b><p>${lx(x.b)}</p>${links(x.q,x.w,x.wl)}</div>`).join("")}`).join("")}</div>`;
+  } else {
+    $("#svBody").innerHTML = `<div class="places">${S.items.map(x=>`<article class="place"><div class="pic">${art(x.art)}</div><div class="a"><span class="lab" style="font-size:11px">${lx(x.a)}</span>${x.tag?`<span class="chip">${lx(x.tag)}</span>`:""}</div><h3>${lx(x.n)}</h3><p>${lx(x.b)}</p>${links(x.q,x.w)}</article>`).join("")}</div>`;
+  }
+  $("#itTabs").innerHTML = ITS.map((s,i)=>`<button class="tab" role="tab" aria-selected="${i===it}" data-i2="${i}">${s.d.length} ${s.d.length>1?t("days"):t("day")}</button>`).join("");
+  const I = ITS[it];
+  $("#itBody").innerHTML = `<h3 style="font-size:clamp(32px,4vw,46px);margin-top:36px">${lx(I.t)}</h3><p style="color:#b9b5ab;margin:8px 0 0">${lx(I.s)}</p><div class="days" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))">${I.d.map((d,i)=>`<div class="day"><span class="lab">${t("dayL")} ${i+1}</span><ol>${lx(d).map(x=>`<li>${x}</li>`).join("")}</ol></div>`).join("")}</div>`;
+}
+$("#svTabs").onclick = e => { const b = e.target.closest("[data-i2]"); if (b) { sv = +b.dataset.i2; renderSev(); } };
+$("#itTabs").onclick = e => { const b = e.target.closest("[data-i2]"); if (b) { it = +b.dataset.i2; renderSev(); } };
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin:"-60px"});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+const onScroll = () => $("#nav").classList.toggle("solid", scrollY > 40);
+addEventListener("scroll", onScroll, {passive:true});
+
+/* ═════════ datos ═════════ */
+let ready = false, offlineMode = false, db = null, user = null, isAdmin = false, uid = null;
+let schedule = null, faqs = null, invites = [], rsvps = [];
+
+function renderSchedule(){
+  const tl = $("#tl");
+  if (offlineMode) { tl.innerHTML = `<li class="state">${t("openInClaude")}</li>`; return; }
+  if (schedule === null) return;
+  const items = schedule.filter(s => s.published !== false).sort((a,b)=>a.sort-b.sort);
+  if (!items.length) { tl.innerHTML = `<li class="state">${t("schedEmpty")}</li>`; return; }
+  tl.innerHTML = items.map((s,i) => { const tm = s.confirmed && s.time ? s.time : null; const ds = loc(s,"description"); return `<li class="${tm?"":"p"} ${i===2?"on":""}"><button aria-expanded="${i===2}"><div class="t">${tm ? esc(tm) : `<span class="pend">${t("timePend")}</span>`}</div><h3>${esc(loc(s,"title"))}</h3><div class="d">${ds?`<p>${esc(ds)}</p>`:""}${s.location?`<p class="lab" style="font-size:11px">${esc(s.location)}</p>`:""}${!ds&&!s.location?`<p>${t("moreSoon")}</p>`:""}</div></button></li>`; }).join("");
+}
+$("#tl").onclick = e => { const li = e.target.closest("li"); if (!li || li.classList.contains("state")) return; const on = !li.classList.contains("on"); li.classList.toggle("on", on); li.querySelector("button").setAttribute("aria-expanded", on); };
+function renderFaq(){
+  if (offlineMode) { $("#faqList").innerHTML = `<p class="state">${t("openInClaude")}</p>`; return; }
+  if (faqs === null) return;
+  const items = faqs.filter(f => f.published !== false).sort((a,b)=>a.sort-b.sort);
+  $("#faqList").innerHTML = items.length ? items.map(f=>`<details><summary>${esc(loc(f,"question"))}</summary><p>${esc(loc(f,"answer"))}</p></details>`).join("") : `<p class="state">${t("faqEmpty")}</p>`;
+}
+
+const fixed = {}; let schedMigs = [];
+function persistFix(path, raw, fixedItems, migs = [], newMigs = []){ if (!isAdmin || fixed[path] || !raw.length || (JSON.stringify(raw) === JSON.stringify(fixedItems) && !newMigs.length)) return; fixed[path] = true; db.doc(path).set(migs.length || newMigs.length ? {items: fixedItems, migrations: [...migs, ...newMigs]} : {items: fixedItems}).catch(() => { fixed[path] = false; }); }
+/* Cambios puntuales pedidos en el chat: se aplican una sola vez y quedan marcados en la base de datos; después manda lo que editéis en el panel. */
+const SCHED_MIGS = [{id: "cocktail-2000", fn: items => items.map(o => o.title === "Cóctel" ? {...o, time: "20:00", confirmed: true} : o)}];
+async function boot(){
+  const C = window.claude;
+  if (!C?.use) { offline(); return; }
+  const timer = setTimeout(() => { if (schedule === null) { $("#tl").innerHTML = `<li class="state">${t("noData")}</li>`; $("#faqList").innerHTML = `<p class="state">${t("noData")}</p>`; } }, 10000);
+  [db, user] = await Promise.all([C.use("db"), C.use("user")]);
+  if (!db) { clearTimeout(timer); offline(); return; }
+  try { isAdmin = !!(await user?.canEdit()); uid = await user?.id(); } catch {}
+  $("#adminLink").classList.toggle("hide", !isAdmin);
+  const reAdmin = () => { if (route()==="admin" && !document.activeElement?.closest?.("#ad form, #ad input, #ad textarea")) renderAdmin(); };
+  db.doc("site/schedule").onSnapshot(s => { clearTimeout(timer); const raw = s.exists ? (s.data().items || []) : []; const migs = s.exists ? (s.data().migrations || []) : []; schedMigs = [...migs]; const pend = SCHED_MIGS.filter(m => !migs.includes(m.id)); schedule = pend.reduce((acc, m) => m.fn(acc), fixSched(raw)); persistFix("site/schedule", raw, schedule, migs, pend.map(m => m.id)); renderSchedule(); reAdmin(); }, () => { schedule = []; renderSchedule(); });
+  db.doc("site/faq").onSnapshot(s => { const raw = s.exists ? (s.data().items || []) : []; faqs = fixAll(raw); persistFix("site/faq", raw, faqs); renderFaq(); reAdmin(); }, () => { faqs = []; renderFaq(); });
+  if (isAdmin) {
+    db.collection("invites").onSnapshot(q => { invites = q.docs.map(d => ({code:d.id, ...d.data()})); reAdmin(); });
+    db.collection("rsvps").onSnapshot(q => { rsvps = q.docs.map(d => ({uid:d.id, ...d.data()})); reAdmin(); });
+  }
+  ready = true; router();
+}
+function offline(){ ready = true; offlineMode = true; renderSchedule(); renderFaq(); router(); }
+
+/* router */
+const route = () => { const h = location.hash.slice(1); if (h === "admin") return "admin"; if (h === "rsvp" || h.startsWith("rsvp-")) return "rsvp"; return "site"; };
+function router(){
+  const r = route();
+  $("#site").classList.toggle("hide", r !== "site");
+  $("#rsvpView").classList.toggle("hide", r !== "rsvp");
+  $("#adminView").classList.toggle("hide", r !== "admin");
+  document.body.classList.toggle("inner", r !== "site");
+  if (r === "rsvp") { const c = location.hash.slice(6); if (c && !G.inv && ready) tryCode(norm(c)); else renderRsvp(); scrollTo(0,0); }
+  if (r === "admin") { renderAdmin(); scrollTo(0,0); }
+  if (r === "site") onScroll();
+}
+addEventListener("hashchange", router);
+
+/* ═════════ RSVP ═════════ */
+const G = {inv:null, step:0, err:"", done:false, consent:false, busy:false, prev:null,
+  s:{attending:null, contact:"", busOut:true, busRet:true, comments:"", attendees:[{name:"",primary:true,diet:"omnivore",dietOther:"",allergies:"",intolerances:""}]}};
+const steps = () => G.s.attending === false ? ["respuesta","mensaje","revisión"] : ["respuesta","asistentes","menú","transporte","revisión"];
+const setErr = k => { G.err = k || ""; };
+
+async function tryCode(code){
+  setErr();
+  if (!db) { setErr("errClaude"); renderRsvp(); return; }
+  if (code.length < 7) { setErr("err8"); renderRsvp(); return; }
+  G.busy = true; renderRsvp();
+  try {
+    const snap = await db.doc("invites/" + code).get();
+    if (!snap.exists) setErr("errNF");
+    else {
+      G.inv = {code, ...snap.data()};
+      if (uid) { const mine = await db.doc("rsvps/" + uid).get(); if (mine.exists && mine.data().code === code) { const d = mine.data(); G.prev = d.updatedAt; G.s = {attending:d.attending, contact:d.contact, busOut:d.busOut, busRet:d.busRet, comments:d.comments||"", attendees:(d.attendees&&d.attendees.length?d.attendees:G.s.attendees).map(a=>({...a}))}; } }
+      if (location.hash !== "#rsvp-" + code) history.replaceState(null, "", "#rsvp-" + code);
+    }
+  } catch { setErr("errChk"); }
+  G.busy = false; renderRsvp();
+}
+
+function renderRsvp(){
+  const R = $("#rs"), err = G.err ? `<p class="err" role="alert">${esc(tr(G.err))}</p>` : "";
+  if (!G.inv) {
+    R.innerHTML = `<svg viewBox="0 0 200 200" width="64" height="64" aria-hidden="true" style="margin-bottom:22px"><use href="#mono"/></svg><p class="lab">${tr("kicker")}</p><h2 style="font-size:clamp(48px,7vw,72px)">${tr("title")}</h2><p class="lead">${tr("lead")}</p>
+      <form id="cf" style="margin-top:36px;max-width:440px"><label class="f"><span style="position:absolute;left:-9999px">${tr("code")}</span><input id="code" class="field code" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="RSVP" required></label>
+      ${err}<button class="btn b-dark" style="width:100%;margin-top:14px" ${G.busy?"disabled":""}>${G.busy?tr("checking"):tr("cont")}</button></form>
+      <p class="small muted" style="margin-top:28px">${tr("lost")}</p>`;
+    $("#cf").onsubmit = e => { e.preventDefault(); tryCode(norm($("#code").value)); };
+    return;
+  }
+  const S = G.s, st = steps(), cur = st[G.step], max = G.inv.max || 1, D = DIETS();
+  if (G.done) {
+    const n = S.attendees.length;
+    R.innerHTML = `<svg viewBox="0 0 200 200" width="88" height="88" aria-hidden="true" style="filter:drop-shadow(0 10px 24px rgba(46,78,122,.2))"><use href="#mono"/></svg>
+      <h2 style="font-size:clamp(46px,7vw,68px);margin-top:28px">${S.attending ? tr("doneY") : tr("doneN")}</h2>
+      <p class="lead">${S.attending ? tr("doneYP", {n, p: n===1?tr("person"):tr("people")}) : tr("doneNP")}</p>
+      <p class="small muted">${tr("editAny")}</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:34px"><a class="btn b-dark" href="#">${tr("backWeb")}</a><button class="btn b-ghost" id="edit">${tr("edit")}</button></div>`;
+    $("#edit").onclick = () => { G.done = false; G.step = 0; G.consent = false; renderRsvp(); };
+    return;
+  }
+  const field = (lab, html) => `<label class="f" style="margin-top:18px"><span>${lab}</span>${html}</label>`;
+  const H = s => `<h2 style="font-size:clamp(42px,6vw,60px)">${s}</h2>`;
+  let body = "";
+  if (cur === "respuesta") body = `${H(tr("q1"))}<p class="muted" style="margin:14px 0 0">${tr("q1s")}</p>
+    <div class="choice"><button class="opt" data-att="1" aria-pressed="${S.attending===true}"><b>${tr("yes")}</b><small>${tr("yesS")}</small></button><button class="opt" data-att="0" aria-pressed="${S.attending===false}"><b>${tr("no")}</b><small>${tr("noS")}</small></button></div>
+    ${field(tr("yourName"), `<input class="field" data-k="contact" value="${esc(S.contact)}" maxlength="120" autocomplete="name">`)}`;
+  if (cur === "asistentes") body = `${H(tr("who"))}<p class="muted" style="margin:14px 0 0">${max===1 ? tr("inc1") : tr("incN", {n:max, c:max-1, cl: max-1===1?tr("comp1"):tr("compN")})}</p>
+    ${S.attendees.map((a,i)=>`<div style="display:flex;gap:10px;align-items:flex-end">${field(i?tr("comp",{i}):tr("main"), `<input class="field" data-a="${i}" data-f="name" value="${esc(a.name)}" maxlength="120" placeholder="${tr("fullName")}">`)}${i?`<button class="btn b-ghost" data-rm="${i}" aria-label="${tr("remove",{i})}" style="width:50px;padding:0;flex:none">×</button>`:""}</div>`).join("")}
+    ${S.attendees.length < max ? `<button class="btn b-ghost" id="addA" style="margin-top:20px">${tr("add")}</button>` : ""}`;
+  if (cur === "menú") body = `${H(tr("menu"))}<p class="muted" style="margin:14px 0 0">${tr("menuS")}</p>
+    ${S.attendees.map((a,i)=>`<fieldset class="card" style="margin-top:18px;padding:22px"><legend style="font-weight:600;padding:0 6px">${esc(a.name || tr("att",{i:i+1}))}</legend>
+      <div class="diet" role="radiogroup">${Object.entries(D).map(([k,l])=>`<button class="dchip" role="radio" aria-checked="${a.diet===k}" data-a="${i}" data-diet="${k}">${l}</button>`).join("")}</div>
+      ${a.diet==="other" ? field(tr("describe"), `<input class="field" data-a="${i}" data-f="dietOther" value="${esc(a.dietOther)}" maxlength="300" placeholder="${tr("describePh")}">`) : ""}
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px">${field(tr("allergies"), `<input class="field" data-a="${i}" data-f="allergies" value="${esc(a.allergies)}" maxlength="300" placeholder="${tr("none")}">`)}${field(tr("intol"), `<input class="field" data-a="${i}" data-f="intolerances" value="${esc(a.intolerances)}" maxlength="300" placeholder="${tr("none")}">`)}</div></fieldset>`).join("")}`;
+  if (cur === "transporte") body = `${H(tr("bus"))}<p class="muted" style="margin:14px 0 18px">${tr("busS")}</p>
+    <button class="sw" role="switch" aria-checked="${S.busOut}" data-sw="busOut"><span><b>${tr("busOut")}</b><br><small class="muted">${tr("busOutS")}</small></span><i></i></button>
+    <button class="sw" role="switch" aria-checked="${S.busRet}" data-sw="busRet"><span><b>${tr("busRet")}</b><br><small class="muted">${tr("busRetS")}</small></span><i></i></button>
+    ${field(tr("comments"), `<textarea class="field" data-k="comments" rows="3" maxlength="1000" placeholder="${tr("commentsPh")}">${esc(S.comments)}</textarea>`)}`;
+  if (cur === "mensaje") body = `${H(tr("miss"))}${field(tr("msg"), `<textarea class="field" data-k="comments" rows="4" maxlength="1000">${esc(S.comments)}</textarea>`)}`;
+  if (cur === "revisión") body = `${H(tr("review"))}
+    <dl class="rev">${G.inv.shared ? "" : `<div><dt>${tr("inv")}</dt><dd>${esc(G.inv.household)}</dd></div>`}<div><dt>${tr("answer")}</dt><dd>${S.attending?tr("attY"):tr("attN")}</dd></div><div><dt>${tr("contact")}</dt><dd>${esc(S.contact)}</dd></div>
+    ${S.attending ? `<div><dt>${tr("attendees")}</dt><dd>${S.attendees.map(a=>`<b>${esc(a.name)}</b><br><small class="muted">${esc(a.diet==="other"?a.dietOther:D[a.diet])}${a.allergies?" · "+tr("allergyL")+": "+esc(a.allergies):""}${a.intolerances?" · "+tr("intolL")+": "+esc(a.intolerances):""}</small>`).join("<br>")}</dd></div><div><dt>${tr("busL")}</dt><dd>${[S.busOut&&tr("out"),S.busRet&&tr("ret")].filter(Boolean).join(tr("and"))||tr("noBus")}</dd></div>` : ""}
+    ${S.comments?`<div><dt>${tr("commentsL")}</dt><dd>${esc(S.comments)}</dd></div>`:""}</dl>
+    <label class="consent"><input type="checkbox" id="consent" ${G.consent?"checked":""}><span>${tr("consent")}</span></label>`;
+  R.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:28px"><div><p class="lab">${tr("inv")}</p><p style="font-size:19px;font-weight:600;margin:6px 0 0;letter-spacing:-.02em">${esc(G.inv.household)}</p></div><button class="link" id="notme">${tr("notMe")}</button></div>
+    ${G.prev && G.step===0 ? `<p class="banner">${tr("already",{d:fdate(G.prev)})}</p>` : ""}
+    <div class="prog" aria-label="${tr("step",{a:G.step+1,b:st.length})}">${st.map((_,i)=>`<i class="${i<=G.step?"on":""}"></i>`).join("")}</div>
+    <p class="lab" style="font-size:11px;color:var(--stone)">${tr("step",{a:G.step+1,b:st.length})} · ${T[L].r.names[cur]}</p>
+    <div style="margin-top:30px">${body}</div>${err}
+    <div class="navrow"><button class="link" id="back" style="${G.step?"":"visibility:hidden"}">${tr("back")}</button>
+    ${cur==="revisión" ? `<button class="btn b-dark" id="send" ${G.busy?"disabled":""}>${G.busy?tr("sending"):tr("send")}</button>` : `<button class="btn b-dark" id="next">${tr("cont")}</button>`}</div>`;
+}
+const rs = $("#rs");
+rs.addEventListener("input", e => { const el = e.target; if (el.dataset.k) G.s[el.dataset.k] = el.value; if (el.dataset.f) G.s.attendees[+el.dataset.a][el.dataset.f] = el.value; });
+rs.addEventListener("change", e => { if (e.target.id === "consent") G.consent = e.target.checked; });
+rs.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const S = G.s;
+  if (b.dataset.att !== undefined) { S.attending = b.dataset.att === "1"; setErr(); renderRsvp(); }
+  else if (b.dataset.diet) { S.attendees[+b.dataset.a].diet = b.dataset.diet; renderRsvp(); }
+  else if (b.dataset.sw) { S[b.dataset.sw] = !S[b.dataset.sw]; renderRsvp(); }
+  else if (b.dataset.rm) { S.attendees.splice(+b.dataset.rm, 1); renderRsvp(); }
+  else if (b.id === "addA") { S.attendees.push({name:"",primary:false,diet:"omnivore",dietOther:"",allergies:"",intolerances:""}); renderRsvp(); }
+  else if (b.id === "back") { setErr(); G.step = Math.max(0, G.step-1); renderRsvp(); }
+  else if (b.id === "next") next();
+  else if (b.id === "send") send();
+  else if (b.id === "notme") { G.inv = null; G.step = 0; G.prev = null; history.replaceState(null, "", "#rsvp"); renderRsvp(); }
+});
+function next(){
+  const S = G.s, cur = steps()[G.step]; let e = "";
+  if (cur === "respuesta") { if (S.attending === null) e = "e1"; else if (S.contact.trim().length < 2) e = "e2"; else if (S.attending && !S.attendees[0].name) S.attendees[0].name = S.contact.trim(); }
+  if (cur === "asistentes" && S.attendees.some(a => a.name.trim().length < 2)) e = "e3";
+  if (cur === "menú" && S.attendees.some(a => a.diet === "other" && a.dietOther.trim().length < 2)) e = "e4";
+  setErr(e); if (!e) G.step = Math.min(G.step+1, steps().length-1); renderRsvp(); scrollTo({top:0,behavior:"smooth"});
+}
+async function send(){
+  if (!G.consent) { setErr("e5"); renderRsvp(); return; }
+  if (!uid) { setErr("eUid"); renderRsvp(); return; }
+  const S = G.s, max = G.inv.max || 1, D = T.es.diets;
+  const attendees = S.attending ? S.attendees.slice(0, max).map((a,i) => ({name:a.name.trim().slice(0,120), primary:i===0, diet:D[a.diet]?a.diet:"omnivore", dietOther:a.diet==="other"?a.dietOther.trim().slice(0,300):"", allergies:a.allergies.trim().slice(0,300), intolerances:a.intolerances.trim().slice(0,300)})) : [];
+  G.busy = true; setErr(); renderRsvp();
+  try {
+    await db.doc("rsvps/" + uid).set({code:G.inv.code, household:G.inv.shared ? S.contact.trim().slice(0,120) : G.inv.household, lang:L, attending:!!S.attending, contact:S.contact.trim().slice(0,120), busOut:!!(S.attending&&S.busOut), busRet:!!(S.attending&&S.busRet), comments:S.comments.trim().slice(0,1000), attendees, consentAt:new Date().toISOString(), updatedAt:new Date().toISOString()});
+    G.done = true; G.prev = new Date().toISOString();
+  } catch (err) { setErr(err?.code === "invalid_argument" ? "eRO" : "eSave"); }
+  G.busy = false; renderRsvp();
+}
+
+/* ═════════ ADMIN ═════════ */
+let tab = 0, q = "", qs = "all";
+const LNAME = {es:"ES", en:"EN", pt:"PT"};
+const rkey = r => r.shared || r.code.length === 7 ? r.code + "·" + r.uid : r.code;
+function latestByCode(){ const m = {}; for (const r of rsvps) { const k = rkey(r); if (!m[k] || r.updatedAt > m[k].updatedAt) m[k] = r; } return m; }
+const allInv = () => [...invites, ...rsvps.filter(r => r.code.length === 7).map(r => ({code:rkey(r), household:r.household || r.contact, max:(r.attendees||[]).length || 1, shared:true}))];
+function stats(){
+  const R = latestByCode(), inv = allInv(), D = DIETS();
+  const resp = inv.filter(i => R[i.code]), yes = resp.filter(i => R[i.code].attending), no = resp.filter(i => !R[i.code].attending);
+  const att = yes.flatMap(i => (R[i.code].attendees||[]).map(a => ({...a, household:i.household})));
+  const diets = Object.fromEntries(Object.keys(D).map(k => [k, att.filter(a => a.diet === k).length]));
+  const cnt = f => yes.filter(i=>R[i.code][f]).reduce((s,i)=>s+(R[i.code].attendees||[]).length,0);
+  return {R, inv:inv.length, plazas:inv.reduce((s,i)=>s+(i.max||1),0), resp:resp.length, pend:inv.length-resp.length, no:no.length, att, busOut:cnt("busOut"), busRet:cnt("busRet"), diets, alg:att.filter(a=>a.allergies||a.intolerances), rate:inv.length?Math.round(resp.length/inv.length*100):0};
+}
+function rows(){
+  const R = latestByCode(), out = [], D = DIETS(), h = {inv:ta("thInv"), code:ta("thCode"), seats:ta("thSeats"), email:ta("thEmail"), st:ta("thState"), g:ta("thGuest"), diet:ta("diet"), alg:ta("thAlg"), int:ta("thInt"), o:ta("thOut"), r:ta("thRet"), c:tr("commentsL"), ct:tr("contact"), l:ta("langW"), up:"Updated"};
+  const empty = {[h.g]:"", [h.diet]:"", [h.alg]:"", [h.int]:"", [h.o]:"", [h.r]:"", [h.c]:"", [h.ct]:"", [h.l]:"", [h.up]:""};
+  for (const i of allInv().sort((a,b)=>String(a.household).localeCompare(String(b.household),LOCALE()))) {
+    const r = R[i.code], base = {[h.inv]:i.household, [h.code]:i.code.split("·")[0], [h.seats]:i.max||1, [h.email]:i.email||""};
+    if (!r) { out.push({...base, [h.st]:ta("pendingOne"), ...empty}); continue; }
+    if (!r.attending) { out.push({...base, [h.st]:ta("notAtt"), ...empty, [h.c]:r.comments||"", [h.ct]:r.contact, [h.l]:LNAME[r.lang]||"", [h.up]:fdate(r.updatedAt)}); continue; }
+    for (const a of r.attendees||[]) out.push({...base, [h.st]:ta("yes"), [h.g]:a.name, [h.diet]:a.diet==="other"?D.other+": "+a.dietOther:D[a.diet], [h.alg]:a.allergies||"", [h.int]:a.intolerances||"", [h.o]:r.busOut?ta("si"):"—", [h.r]:r.busRet?ta("si"):"—", [h.c]:r.comments||"", [h.ct]:r.contact, [h.l]:LNAME[r.lang]||"", [h.up]:fdate(r.updatedAt)});
+  }
+  return out;
+}
+const csvCell = v => { let s = String(v ?? ""); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return /[";\n]/.test(s) ? `"${s.replace(/"/g,'""')}"` : s; };
+async function exportFile(kind){
+  const data = rows(); if (!data.length) { toast(ta("tNoData")); return; }
+  const dl = await window.claude?.use?.("downloads");
+  const stamp = new Date().toISOString().slice(0,10);
+  try {
+    if (kind === "csv") {
+      const hd = Object.keys(data[0]); const csv = "﻿" + [hd.join(";"), ...data.map(r => hd.map(k => csvCell(r[k])).join(";"))].join("\r\n");
+      if (dl) await dl.save({filename:`ines-rui-guests-${stamp}.csv`, data:new Blob([csv],{type:"text/csv;charset=utf-8"})});
+      else { await navigator.clipboard.writeText(csv); toast(ta("tCsvClip")); return; }
+    } else {
+      if (!window.XLSX) { toast(ta("tXlsxLoad")); return; }
+      if (!dl) { toast(ta("tNoDl")); return; }
+      const S = stats(), D = DIETS(), wb = XLSX.utils.book_new();
+      const summary = [[ta("kAtt"),S.att.length],[ta("kPend"),S.pend],[ta("kRate"),S.rate+"%"],[ta("kNo"),S.no],[ta("kBusO"),S.busOut],[ta("kBusR"),S.busRet],...Object.entries(S.diets).map(([k,n])=>[D[k],n]),[ta("kAlg"),S.alg.length]];
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(summary.map(([k,v])=>({[TA[L].tabs[0]]:k, "#":v}))), TA[L].tabs[0]);
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(data), TA[L].tabs[1]);
+      XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(S.att.map(a=>({[ta("thGuest")]:a.name, [ta("thInv")]:a.household, [ta("diet")]:a.diet==="other"?D.other+": "+a.dietOther:D[a.diet], [ta("thAlg")]:a.allergies||"", [ta("thInt")]:a.intolerances||""}))), "Catering");
+      const buf = XLSX.write(wb, {type:"array", bookType:"xlsx"});
+      await dl.save({filename:`ines-rui-guests-${stamp}.xlsx`, data:new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"})});
+    }
+    toast(ta("tFile"));
+  } catch { toast(ta("tCancel")); }
+}
+
+function renderAdmin(){
+  const A = $("#ad");
+  if (offlineMode || (!db && ready)) { A.innerHTML = `<p class="state">${ta("openClaude")}</p>`; return; }
+  if (!ready) { A.innerHTML = `<p class="state">${t("loading")}</p>`; return; }
+  if (!isAdmin) { A.innerHTML = `<div class="rs" style="text-align:center;padding-top:60px"><p class="lab">Private</p><h2 style="font-size:48px">${esc(ta("private"))}</h2><p class="lead" style="margin:18px auto 0">${ta("privateP")}</p><p style="margin-top:28px"><a class="btn b-dark" href="/login">Login →</a></p></div>`; return; }
+  const S = stats(), D = DIETS();
+  const kpi = (l,v,hh="") => `<div class="kpi"><span class="lab" style="font-size:10.5px">${l}</span><b>${v}</b><small>${hh}</small></div>`;
+  const ex = `<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn b-ghost sm" data-ex="csv" style="background:#fff">${ta("csv")}</button><button class="btn b-dark sm" data-ex="xlsx">${ta("xlsx")}</button></div>`;
+  const head = (h, extra = "") => `<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:22px"><h2 style="font-size:clamp(38px,5vw,52px);margin:0">${h}</h2>${extra}</div>`;
+  const pill = i => { const r = S.R[i.code]; return !r ? `<span class="st p">${ta("pendingOne")}</span>` : r.attending ? `<span class="st y">${ta("attN",{n:`${(r.attendees||[]).length}/${i.max||1}`})}</span>` : `<span class="st n">${ta("notAtt")}</span>`; };
+  const sortInv = (all = true) => (all ? allInv() : [...invites]).sort((a,b)=>String(a.household).localeCompare(String(b.household),LOCALE()));
+  const tabs = TA[L].tabs;
+  let body = "";
+  if (tab === 0) {
+    const recent = Object.values(S.R).sort((a,b)=>a.updatedAt<b.updatedAt?1:-1).slice(0,6);
+    const days = Math.max(0, Math.ceil((START-Date.now())/864e5));
+    body = head(tabs[0], ex) + `<div class="kpis">${kpi(ta("kAtt"),S.att.length,ta("kAttH",{n:S.plazas}))}${kpi(ta("kPend"),S.pend,ta("kPendH",{n:S.inv}))}${kpi(ta("kRate"),S.rate+"%",ta("kRateH",{n:S.resp}))}${kpi(ta("kNo"),S.no,ta("invitations"))}${kpi(ta("kBusO"),S.busOut,ta("seats"))}${kpi(ta("kBusR"),S.busRet,ta("seats"))}${kpi(ta("kAlg"),S.alg.length,ta("guests"))}${kpi(ta("kDays"),days)}</div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:12px"><div class="kpi"><span class="lab" style="font-size:10.5px">${ta("diet")}</span><div style="margin-top:14px">${Object.entries(D).map(([k,l])=>`<div class="drow"><span>${l}</span><div class="bar"><i style="width:${S.att.length?S.diets[k]/S.att.length*100:0}%"></i></div><span>${S.diets[k]}</span></div>`).join("")}</div></div>
+      <div class="kpi"><span class="lab" style="font-size:10.5px">${ta("recent")}</span>${recent.length?`<table style="margin-top:8px">${recent.map(r=>`<tr><td style="padding-left:0">${esc(r.household)} <span class="chip">${LNAME[r.lang]||""}</span></td><td style="text-align:right;padding-right:0" class="${r.attending?"ok":"muted"}">${r.attending?ta("attN",{n:(r.attendees||[]).length}):ta("notAtt")}</td></tr>`).join("")}</table>`:`<p class="muted small">${ta("noResp")}</p>`}</div></div>
+      <div class="kpi" style="margin-top:12px"><span class="lab" style="font-size:10.5px">${ta("pendData")}</span><p class="small" style="margin:12px 0 0">${ta("pendList")}</p><p class="small muted" style="margin:8px 0 0">${ta("addrNote")}</p></div>`;
+  }
+  if (tab === 1) {
+    const ql = q.toLowerCase();
+    const list = sortInv().filter(i => { const r = S.R[i.code]; const s = !r ? "pending" : r.attending ? "yes" : "no"; if (qs !== "all" && s !== qs) return false; return !ql || [i.household,i.code,i.email,r?.contact,...(r?.attendees||[]).map(a=>a.name)].some(v => String(v||"").toLowerCase().includes(ql)); });
+    body = head(tabs[1], ex) + `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px"><input class="field" id="q" value="${esc(q)}" placeholder="${ta("search")}" style="flex:1;min-width:200px"><select class="field" id="qs" style="width:auto">${[["all",ta("all")],["yes",ta("yes")],["no",ta("no")],["pending",ta("pending")]].map(([k,l])=>`<option value="${k}" ${qs===k?"selected":""}>${l}</option>`).join("")}</select></div>
+      ${list.map(i => { const r = S.R[i.code]; return `<div class="kpi" style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><b style="font-size:17px;font-weight:600;margin:0;letter-spacing:-.02em">${esc(i.household)}</b><small><span class="mono">${esc(i.code.split("·")[0])}</span> · ${i.max||1} ${ta("places")}${i.email?" · "+esc(i.email):""}${r?.lang?" · "+LNAME[r.lang]:""}</small></div>${pill(i)}</div>
+        ${r ? `<div style="border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:14px">${r.attending ? (r.attendees||[]).map(a=>`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:4px 16px;padding:4px 0"><span><b style="font-weight:500">${esc(a.name)}</b></span><span>${esc(a.diet==="other"?D.other+": "+a.dietOther:D[a.diet])}</span><span class="muted">${[a.allergies&&ta("thAlg")+": "+esc(a.allergies),a.intolerances&&ta("thInt")+": "+esc(a.intolerances)].filter(Boolean).join(" · ")||"—"}</span></div>`).join("") : `<span class="muted">${ta("repliedBy",{n:esc(r.contact)})}</span>`}
+        <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13px;color:var(--stone)"><span>${r.attending?`${ta("busW")}: ${[r.busOut&&ta("outW"),r.busRet&&ta("retW")].filter(Boolean).join(" + ")||ta("noW")} · `:""}${r.comments?"“"+esc(r.comments)+"” · ":""}${ta("updated",{d:fdate(r.updatedAt)})}</span><button class="danger" data-delr="${esc(i.code)}">${ta("delResp")}</button></div></div>` : ""}</div>`; }).join("") || `<p class="muted">${ta("noResults")}</p>`}`;
+  }
+  if (tab === 2) {
+    const inp = "min-height:40px;padding:6px 10px;font-size:14px";
+    body = head(tabs[2]) + `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+      <form class="kpi" id="newInv"><span class="lab" style="font-size:10.5px">${ta("newInv")}</span><div class="grid" style="grid-template-columns:2fr 80px;gap:8px;margin-top:12px"><label><span class="mini">${ta("household")}</span><input class="field" name="h" required maxlength="120"></label><label><span class="mini">${ta("seatsL")}</span><input class="field" name="m" type="number" min="1" max="12" value="2" required></label></div><label style="display:block;margin-top:8px"><span class="mini">${ta("email")}</span><input class="field" name="e" type="email" maxlength="200"></label><button class="btn b-dark sm" style="margin-top:12px">${ta("create")}</button></form>
+      <form class="kpi" id="bulk"><span class="lab" style="font-size:10.5px">${ta("bulk")}</span><textarea class="field mono" name="l" rows="5" style="margin-top:12px" placeholder="Família Ferreira; 4; ferreira@email.com&#10;Ana López; 2&#10;John Smith; 1"></textarea><button class="btn b-ghost sm" style="margin-top:12px">${ta("import")}</button></form></div>
+      <div class="scroll" style="margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:22px"><table style="min-width:760px"><thead><tr><th>${ta("thInv")}</th><th>${ta("thCode")}</th><th>${ta("thSeats")}</th><th>${ta("thEmail")}</th><th>${ta("thState")}</th><th></th></tr></thead><tbody>
+      ${sortInv(false).map(i=>`<tr><td><input class="field" style="${inp}" data-ei="${esc(i.code)}" data-f="household" value="${esc(i.household)}"></td><td class="mono">${esc(i.code)}</td><td><input class="field" style="${inp};width:70px" type="number" min="1" max="12" data-ei="${esc(i.code)}" data-f="max" value="${i.max||1}"></td><td><input class="field" style="${inp}" type="email" data-ei="${esc(i.code)}" data-f="email" value="${esc(i.email||"")}"></td><td>${pill(i)}</td><td style="white-space:nowrap"><button class="btn b-ghost sm" data-copy="${esc(i.code)}">${ta("copy")}</button> <button class="danger" data-deli="${esc(i.code)}">${ta("del")}</button></td></tr>`).join("") || `<tr><td colspan="6" class="muted" style="text-align:center;padding:26px">${ta("noInv")}</td></tr>`}</tbody></table></div>
+      <p class="small muted" style="margin-top:12px">${ta("invNote")}</p>`;
+  }
+  if (tab === 3) {
+    const sp = S.att.filter(a => a.allergies || a.intolerances || a.diet === "other");
+    body = head(tabs[3], ex) + `<div class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">${Object.entries(D).map(([k,l])=>kpi(l,S.diets[k])).join("")}</div>
+      <div class="kpi scroll" style="margin-top:12px"><span class="lab" style="font-size:10.5px">${ta("special")}</span>${sp.length?`<table style="margin-top:10px;min-width:560px"><thead><tr><th>${ta("thGuest")}</th><th>${ta("thInv")}</th><th>${ta("thAlg")}</th><th>${ta("thInt")}</th><th>${ta("thOther")}</th></tr></thead><tbody>${sp.map(a=>`<tr><td>${esc(a.name)}</td><td class="muted">${esc(a.household)}</td><td>${esc(a.allergies||"—")}</td><td>${esc(a.intolerances||"—")}</td><td>${a.diet==="other"?esc(a.dietOther):"—"}</td></tr>`).join("")}</tbody></table>`:`<p class="muted small">${ta("noAlg")}</p>`}</div>`;
+  }
+  if (tab === 4) {
+    const yes = allInv().filter(i => S.R[i.code]?.attending);
+    body = head(tabs[4], ex) + `<div class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">${kpi(ta("kOut"),S.busOut,ta("seats"))}${kpi(ta("kRet"),S.busRet,ta("kRetH"))}${kpi(ta("kNoBus"),S.att.length-S.busOut,ta("guests"))}</div>
+      <div class="kpi" style="margin-top:12px"><table><thead><tr><th>${ta("thInv")}</th><th>${ta("thPeople")}</th><th>${ta("thOut")}</th><th>${ta("thRet")}</th></tr></thead><tbody>${yes.map(i=>{const r=S.R[i.code];return `<tr><td>${esc(i.household)}</td><td>${(r.attendees||[]).length}</td><td>${r.busOut?ta("si"):"—"}</td><td>${r.busRet?ta("si"):"—"}</td></tr>`}).join("")||`<tr><td colspan="4" class="muted">${ta("noConf")}</td></tr>`}</tbody></table></div>`;
+  }
+  const trio = (base, s, multi) => `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px">${[["","ES"],["_en","EN"],["_pt","PT"]].map(([suf,lab])=>`<label><span class="mini">${ta(base==="description"?"desc":base==="answer"?"answer":base==="question"?"question":"moment")} · ${lab}</span>${multi?`<textarea class="field" name="${base}${suf}" rows="2" ${suf||base==="description"?"":"required"}>${esc(s?.[base+suf]||(suf?SEED_TR[s?.[base]]?.[suf.slice(1)]:"")||"")}</textarea>`:`<input class="field" name="${base}${suf}" ${suf||base==="description"?"":"required"} value="${esc(s?.[base+suf]||(suf?SEED_TR[s?.[base]]?.[suf.slice(1)]:"")||"")}">`}</label>`).join("")}</div>`;
+  if (tab === 5) {
+    const items = [...(schedule||[])].sort((a,b)=>a.sort-b.sort);
+    body = head(tabs[5]) + `<p class="muted small" style="margin:-8px 0 18px;max-width:680px">${ta("schedNote")}</p>
+      ${[...items, null].map((s,i)=>`<form class="kpi" data-sch="${s?i:"new"}" style="margin-bottom:10px;${s?"":"background:transparent;border-style:dashed"}">
+        <div class="grid" style="grid-template-columns:70px 100px minmax(0,1fr);gap:8px"><label><span class="mini">${ta("order")}</span><input class="field" name="sort" type="number" value="${s?s.sort:((items.at(-1)?.sort||0)+10)}"></label><label><span class="mini">${ta("time")}</span><input class="field" name="time" value="${esc(s?.time||"")}" placeholder="HH:MM"></label><label><span class="mini">${ta("place")}</span><input class="field" name="location" value="${esc(s?.location||"")}"></label></div>
+        <div style="margin-top:8px">${trio("title", s)}</div><div style="margin-top:8px">${trio("description", s)}</div>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-top:10px;font-size:14px"><label><input type="checkbox" name="confirmed" ${s?.confirmed?"checked":""} style="accent-color:var(--olive)"> ${ta("confirmed")}</label><label><input type="checkbox" name="published" ${s?.published!==false?"checked":""} style="accent-color:var(--olive)"> ${ta("visible")}</label><input class="field" name="note" value="${esc(s?.note||"")}" placeholder="${ta("note")}" style="flex:1;min-width:180px;min-height:38px;font-size:13px"><button class="btn b-dark sm">${s?ta("save"):ta("addB")}</button>${s?`<button type="button" class="danger" data-dels="${i}">${ta("del")}</button>`:""}</div></form>`).join("")}`;
+  }
+  if (tab === 6) {
+    const items = [...(faqs||[])].sort((a,b)=>a.sort-b.sort);
+    body = head(tabs[6]) + [...items, null].map((f,i)=>`<form class="kpi" data-faq="${f?i:"new"}" style="margin-bottom:10px;${f?"":"background:transparent;border-style:dashed"}"><label style="display:block;max-width:90px"><span class="mini">${ta("order")}</span><input class="field" name="sort" type="number" value="${f?f.sort:((items.at(-1)?.sort||0)+10)}"></label>
+      <div style="margin-top:8px">${trio("question", f)}</div><div style="margin-top:8px">${trio("answer", f, true)}</div>
+      <div style="display:flex;gap:16px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:10px;font-size:14px"><label><input type="checkbox" name="published" ${f?.published!==false?"checked":""} style="accent-color:var(--olive)"> ${ta("visible")}</label><button class="btn b-dark sm">${f?ta("save"):ta("addB")}</button>${f?`<button type="button" class="danger" data-delf="${i}">${ta("del")}</button>`:""}</div></form>`).join("");
+  }
+  A.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><p class="lab" style="margin:0">${esc(ta("admin"))}</p><span style="display:flex;gap:14px;align-items:center"><span class="st y">${ta("live")}</span><a href="/api/admin/logout" class="small muted">Logout</a></span></div>
+    <div class="atabs">${tabs.map((l,k)=>`<button class="tab" style="background:${tab===k?"var(--ink)":"#fff"};color:${tab===k?"var(--warm)":"inherit"}" data-tab="${k}">${l}</button>`).join("")}</div>${body}`;
+}
+const sortedSched = () => [...(schedule||[])].sort((a,b)=>a.sort-b.sort);
+const sortedFaq = () => [...(faqs||[])].sort((a,b)=>a.sort-b.sort);
+async function saveDoc(path, items, msg){ try { const keep = path === "site/schedule" ? [...new Set([...schedMigs, ...SCHED_MIGS.map(m => m.id)])] : null; await db.doc(path).set(keep ? {items, migrations: keep} : {items}); toast(msg); renderAdmin(); } catch { toast(ta("tErr")); } }
+async function createInvite(h, m, e){
+  for (let k = 0; k < 5; k++) { const code = genCode(); const ex = await db.doc("invites/" + code).get(); if (!ex.exists) { await db.doc("invites/" + code).set({household:h.slice(0,120), max:Math.min(12,Math.max(1,parseInt(m)||1)), email:(e||"").slice(0,200), created:new Date().toISOString()}); return code; } }
+  throw new Error("code");
+}
+const ad = $("#ad");
+const g3 = (d, base, max) => Object.fromEntries(["","_en","_pt"].map(s => [base+s, String(d.get(base+s)||"").trim().slice(0,max)]));
+ad.addEventListener("click", async e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.tab) { tab = +b.dataset.tab; renderAdmin(); }
+  else if (b.dataset.ex) exportFile(b.dataset.ex);
+  else if (b.dataset.copy) { try { await navigator.clipboard.writeText(location.href.split("#")[0] + "#rsvp-" + b.dataset.copy); toast(ta("tCopied")); } catch { toast(ta("tCode",{c:b.dataset.copy})); } }
+  else if (b.dataset.deli) { if (await confirmBox(ta("cDelInv"))) { await db.doc("invites/" + b.dataset.deli).delete(); toast(ta("tDelInv")); } }
+  else if (b.dataset.delr) { if (await confirmBox(ta("cDelResp"))) { for (const r of rsvps.filter(r => rkey(r) === b.dataset.delr)) await db.doc("rsvps/" + r.uid).delete(); toast(ta("tDelResp")); } }
+  else if (b.dataset.dels) { if (await confirmBox(ta("cDelS"))) { const x = sortedSched(); x.splice(+b.dataset.dels, 1); await saveDoc("site/schedule", x, ta("tSched")); } }
+  else if (b.dataset.delf) { if (await confirmBox(ta("cDelF"))) { const x = sortedFaq(); x.splice(+b.dataset.delf, 1); await saveDoc("site/faq", x, ta("tFaq")); } }
+});
+ad.addEventListener("submit", async e => {
+  e.preventDefault(); const f = e.target, d = new FormData(f);
+  try {
+    if (f.id === "newInv") { const c = await createInvite(String(d.get("h")).trim(), d.get("m"), String(d.get("e")||"").trim()); toast(ta("tCreated",{c})); f.reset(); }
+    else if (f.id === "bulk") { const lines = String(d.get("l")).split(/\r?\n/).map(s=>s.trim()).filter(Boolean).slice(0,200); let n = 0; for (const l of lines) { const [h,m,em] = l.split(/[;\t]/).map(x=>(x||"").trim()); if (!h) continue; await createInvite(h, m||1, em); n++; } toast(ta("tBulk",{n})); f.reset(); }
+    else if (f.dataset.sch !== undefined) {
+      const time = String(d.get("time")||"").trim(); if (time && !/^([01]\d|2[0-3]):[0-5]\d$/.test(time)) { toast(ta("tHHMM")); return; }
+      const item = {sort:+d.get("sort")||0, ...g3(d,"title",120), ...g3(d,"description",500), time:time||null, location:String(d.get("location")||"").trim().slice(0,200), confirmed:d.get("confirmed")==="on" && !!time, published:d.get("published")==="on", note:String(d.get("note")||"").trim().slice(0,500)};
+      const x = sortedSched(); if (f.dataset.sch === "new") x.push(item); else x[+f.dataset.sch] = item; await saveDoc("site/schedule", x, ta("tSched"));
+    }
+    else if (f.dataset.faq !== undefined) {
+      const item = {sort:+d.get("sort")||0, ...g3(d,"question",300), ...g3(d,"answer",3000), published:d.get("published")==="on"};
+      const x = sortedFaq(); if (f.dataset.faq === "new") x.push(item); else x[+f.dataset.faq] = item; await saveDoc("site/faq", x, ta("tFaq"));
+    }
+  } catch { toast(ta("tErr")); }
+});
+ad.addEventListener("change", async e => {
+  const el = e.target;
+  if (el.id === "qs") { qs = el.value; renderAdmin(); }
+  if (el.dataset.ei) { const v = el.dataset.f === "max" ? Math.min(12, Math.max(1, parseInt(el.value)||1)) : el.value.trim().slice(0,200); try { await db.doc("invites/" + el.dataset.ei).update({[el.dataset.f]: v}); toast(ta("tSaved")); } catch { toast(ta("tErr")); } }
+});
+ad.addEventListener("input", e => { if (e.target.id === "q") { q = e.target.value; clearTimeout(ad.h); ad.h = setTimeout(() => { renderAdmin(); const el = $("#q"); el.focus(); el.setSelectionRange(q.length, q.length); }, 350); } });
+
+
+const mb = $("#mbtn"), mn = $("#mnav");
+const setMenu = on => { mn.classList.toggle("hide", !on); mb.setAttribute("aria-expanded", on); $("#nav").classList.toggle("solid", on || scrollY > 40); };
+mb.onclick = () => setMenu(mn.classList.contains("hide"));
+mn.onclick = e => { if (e.target.closest("a")) setMenu(false); };
+addEventListener("hashchange", () => setMenu(false));
+applyLang(); onScroll(); router(); boot();
+}
+</script>
+</body>
+</html>

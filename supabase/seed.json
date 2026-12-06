@@ -1,0 +1,163 @@
+{
+  "site/schedule": {
+    "items": [
+      {
+        "confirmed": true,
+        "description": "Punto de recogida en Sevilla.",
+        "location": "Sevilla",
+        "note": "",
+        "published": true,
+        "sort": 10,
+        "time": "18:30",
+        "title": "Salida de autobuses"
+      },
+      {
+        "confirmed": true,
+        "description": "Bienvenida en la Hacienda de los Molinillos, a partir de las 19:00.",
+        "location": "Hacienda de los Molinillos",
+        "note": "",
+        "published": true,
+        "sort": 20,
+        "time": "19:00",
+        "title": "Llegada de invitados"
+      },
+      {
+        "confirmed": true,
+        "description": "Empieza nuestra tarde.",
+        "description_en": "Our evening begins.",
+        "description_pt": "Começa a nossa tarde.",
+        "location": "Hacienda de los Molinillos",
+        "note": "",
+        "published": true,
+        "sort": 30,
+        "time": "19:30",
+        "title": "Inicio de la ceremonia",
+        "title_en": "The ceremony begins",
+        "title_pt": "Início da cerimónia"
+      },
+      {
+        "confirmed": true,
+        "description": "Pica-pica y Oporto con tónica.",
+        "description_en": "Cocktail and Oporto Tonic.",
+        "description_pt": "Morfar e Porto Tonic.",
+        "location": "",
+        "note": "",
+        "published": true,
+        "sort": 50,
+        "time": "20:00",
+        "title": "Cóctel",
+        "title_en": "Cocktails",
+        "title_pt": "Cocktail"
+      },
+      {
+        "confirmed": true,
+        "description": "",
+        "location": "",
+        "note": "Nota previa: recepción a las 20:00. Confirmar.",
+        "published": true,
+        "sort": 60,
+        "time": "21:45",
+        "title": "Cena"
+      },
+      {
+        "confirmed": true,
+        "description": "",
+        "location": "",
+        "note": "",
+        "published": true,
+        "sort": 70,
+        "time": "23:30",
+        "title": "Fiesta"
+      },
+      {
+        "confirmed": true,
+        "description": "Autobuses de vuelta a Sevilla a las 02:00 y a las 05:00.",
+        "location": "",
+        "note": "Nota previa: autobuses de regreso 00:00 y 04:00. Confirmar.",
+        "published": true,
+        "sort": 80,
+        "time": "05:00",
+        "title": "Final de la celebración"
+      }
+    ],
+    "migrations": [
+      "cocktail-2000"
+    ]
+  },
+  "site/faq": {
+    "items": [
+      {
+        "answer": "El viernes 3 de septiembre de 2027 en la Hacienda los Molinillos, en Sevilla. La celebración empieza a las 19:30.",
+        "answer_en": "On Friday 3 September 2027 at Hacienda los Molinillos, in Seville. The celebration begins at 19:30.",
+        "answer_pt": "Na sexta-feira, 3 de setembro de 2027, na \"Hacienda los Molinillos\", a 25 min do centro de Sevilha. A celebração começa às 19:30.",
+        "published": true,
+        "question": "¿Cuándo y dónde es la boda?",
+        "question_en": "When and where is the wedding?",
+        "question_pt": "Quando e onde é o casamento?",
+        "sort": 10
+      },
+      {
+        "answer": "Si usas el autobús organizado, debes estar en el punto de recogida antes de las 18:30, hora de salida. Si vas por tu cuenta, llega a la hacienda con margen antes de las 19:30.",
+        "published": true,
+        "question": "¿A qué hora debo llegar?",
+        "sort": 20
+      },
+      {
+        "answer": "Cocktail y/o Formal. \nPara ellos: La corbata es opcional.",
+        "answer_en": "Cocktail and/or Formal\nFor gentleman: Ties are optional",
+        "answer_pt": "Cocktail e/ou Formal\nPara eles: A gravata é opcional.",
+        "published": true,
+        "question": "¿Hay dress code?",
+        "question_en": "Is there a dress code?",
+        "question_pt": "Há dress code?",
+        "sort": 30
+      },
+      {
+        "answer": "Sí. Habrá autobuses desde el punto de recogida en Sevilla con salida a las 18:30 hacia la Hacienda de los Molinillos.",
+        "published": true,
+        "question": "¿Hay transporte organizado?",
+        "sort": 40
+      },
+      {
+        "answer": "Sí: habrá autobuses de vuelta a Sevilla a las 02:00 y a las 05:00.",
+        "published": true,
+        "question": "¿Habrá autobuses de regreso?",
+        "sort": 50
+      },
+      {
+        "answer": "Nuestro hotel recomendado es el Meliá Sevilla, junto al Parque de María Luisa.",
+        "published": true,
+        "question": "¿Dónde puedo alojarme?",
+        "sort": 60
+      },
+      {
+        "answer": "En el formulario de confirmación puedes indicar las alergias e intolerancias de cada asistente.",
+        "published": true,
+        "question": "Tengo alergias o intolerancias, ¿cómo os lo indico?",
+        "sort": 70
+      },
+      {
+        "answer": "Sí: en la confirmación puedes elegir omnívoro, vegetariano, vegano, pescetariano u otras necesidades.",
+        "published": true,
+        "question": "¿Podéis adaptar el menú a mi dieta?",
+        "sort": 80
+      },
+      {
+        "answer": "Publicaremos la fecha límite muy pronto. Mientras tanto, puedes confirmar y modificar tu respuesta con el código de tu invitación.",
+        "published": true,
+        "question": "¿Hasta cuándo puedo confirmar asistencia?",
+        "sort": 90
+      },
+      {
+        "answer": "Escríbenos directamente a Inés o a Rui.",
+        "answer_en": "Write to Inés or Rui directly.",
+        "answer_pt": "Escreva diretamente à Inés ou ao Rui.",
+        "published": true,
+        "question": "¿Con quién contacto si tengo dudas?",
+        "question_en": "Who do I contact with questions?",
+        "question_pt": "Com quem falo se tiver dúvidas?",
+        "sort": 100
+      }
+    ]
+  }
+}
