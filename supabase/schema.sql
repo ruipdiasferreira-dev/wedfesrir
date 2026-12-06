@@ -10,6 +10,8 @@ create table if not exists public.docs (
 );
 alter table public.docs enable row level security;
 revoke all on public.docs from anon, authenticated;
+grant usage on schema public to service_role;
+grant select, insert, update, delete on public.docs to service_role;
 
 -- Contenido inicial (programa y preguntas frecuentes tal como están ahora en la web)
 insert into public.docs (path, data) values
