@@ -318,6 +318,11 @@ nav.top{padding-top:env(safe-area-inset-top)}
   .lang button{min-width:30px;padding:6px 5px}
   .pill{padding:0 12px}
 }
+
+.dl{display:inline-block;max-width:100%;line-height:1.45;margin:26px 0 0;padding:12px 20px;border-radius:18px;background:var(--sand);color:var(--ink);font-size:16px;font-weight:500;letter-spacing:-.01em;box-shadow:0 10px 30px -14px rgba(0,0,0,.45)}
+.dl:before{content:"";display:inline-block;vertical-align:middle;margin:-2px 10px 0 2px;width:9px;height:9px;border-radius:50%;background:#B5462F;box-shadow:0 0 0 4px rgba(181,70,47,.18)}
+.dl b{font-weight:700;white-space:nowrap}
+.cta .dl{margin-top:24px}
 </style>
 </head>
 <body>
@@ -491,7 +496,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 
 <section class="band cta">
   <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="1000" fill="#1d1e1b"/><path id="wire" d="M0 250q400 110 800 10t800 10" stroke="#55534a" stroke-width="2" fill="none"/><g id="bulbs"></g><g fill="#121311"><ellipse cx="200" cy="920" rx="260" ry="140"/><ellipse cx="1400" cy="930" rx="300" ry="150"/></g></svg>
-  <div class="wrap reveal"><p class="lab">RSVP</p><h2 data-i="ctaH"></h2><p class="lead" style="margin:22px auto 0" data-i="ctaP"></p><p style="margin-top:36px"><a class="btn b-light" href="#rsvp" data-i="ctaB"></a></p></div>
+  <div class="wrap reveal"><p class="lab">RSVP</p><h2 data-i="ctaH"></h2><p class="lead" style="margin:22px auto 0" data-i="ctaP"></p><p class="dl" data-i="deadline"></p><p style="margin-top:30px"><a class="btn b-light" href="#rsvp" data-i="ctaB"></a></p></div>
 </section>
 
 <section class="band ivory" id="gifts"><div class="wrap gift">
@@ -592,7 +597,7 @@ es:{
  dress:"Cocktail y/o Formal.", openMaps:"Abrir en Google Maps ↗",
  t1h:"Llegada", t1p:"Autobús a las 18:30 desde el punto de recogida en Sevilla. La celebración empieza a las 19:30.",
  t2h:"Septiembre en Sevilla", t2p:"Las tardes de principios de septiembre suelen ser cálidas. Pensad en tejidos ligeros y calzado cómodo para el exterior.",
- t3h:"Confirma tu asistencia", t3p:"Usa el código de tu invitación en la sección RSVP. Podrás modificar tu respuesta cuando quieras.",
+ t3h:"Confirma tu asistencia", t3p:"Usa el código de tu invitación en la sección RSVP antes del 31 de mayo de 2027. Podrás modificar tu respuesta cuando quieras.",
  sTitle:"El programa.", sLead:"Toca cada momento para ver los detalles. Iremos completando los horarios a medida que se confirmen.",
  timePend:"Hora por confirmar", moreSoon:"Pronto compartiremos más detalles.", schedEmpty:"Pronto publicaremos el programa.", loading:"Cargando…",
  noData:"No se puede conectar con los datos todavía.", openInClaude:"Abre esta página dentro de Claude (con sesión iniciada) para ver los datos en directo.",
@@ -608,7 +613,7 @@ es:{
  svTitle:"Sevilla, <span class='amp'>despacio.</span>", svLead:"Sevilla se descubre despacio: a la sombra de un naranjo, entre azulejos y a la orilla del Guadalquivir. Esta es nuestra selección para que aprovechéis el viaje.",
  svNote:"Recomendaciones verificadas en noviembre de 2026. Horarios y disponibilidad pueden cambiar. Más información en", map:"Mapa ↗", web:"Web oficial ↗", info:"Más info ↗",
  itTitle:"Si os quedáis más días.", itLead:"Tres rutas para aprovechar Sevilla antes o después de la boda.", day:"día", days:"días", dayL:"Día",
- ctaH:"¿Vienes?", ctaP:"Confirma tu asistencia con el código que encontrarás en tu invitación.", ctaB:"Confirmar asistencia →",
+ ctaH:"¿Vienes?", ctaP:"Confirma tu asistencia con el código que encontrarás en tu invitación.", deadline:"Confirma antes del <b>31 de mayo de 2027</b>", ctaB:"Confirmar asistencia →",
  giftTitle:"Vuestra presencia es nuestro mejor regalo.", giftLead:"El mejor regalo es poder contar contigo. Pero, si quieres hacer una aportación a nuestra luna de miel en Japón, ¡nos encantará!", giftAcc:"Cuenta bancaria · IBAN", giftPend:"Añadiremos el número de cuenta muy pronto.", giftCopy:"Copiar IBAN", giftCopied:"IBAN copiado", giftThanks:"Gracias de corazón · Arigatō.",
  faqTitle:"Preguntas frecuentes.", faqEmpty:"Pronto publicaremos las preguntas frecuentes.",
  privacyL:"Privacidad", privacyP:"Privacidad: tus respuestas (incluidas alergias e intolerancias, que son datos de salud) se usan sólo para organizar la boda, las ven únicamente Inés y Rui y se eliminarán tras el evento. Puedes modificarlas cuando quieras con tu código.",
@@ -644,7 +649,7 @@ en:{
  dress:"Cocktail and/or Formal.", openMaps:"Open in Google Maps ↗",
  t1h:"Arrival", t1p:"Coach at 18:30 from the pick-up point in Seville. The celebration begins at 19:30.",
  t2h:"September in Seville", t2p:"Early-September evenings are usually warm. Think light fabrics and comfortable shoes for outdoors.",
- t3h:"Confirm your attendance", t3p:"Use the code on your invitation in the RSVP section. You can change your answer at any time.",
+ t3h:"Confirm your attendance", t3p:"Use the code on your invitation in the RSVP section by 31 May 2027. You can change your answer at any time.",
  sTitle:"The schedule.", sLead:"Tap each moment to see the details. We’ll fill in the times as they are confirmed.",
  timePend:"Time to be confirmed", moreSoon:"More details coming soon.", schedEmpty:"We’ll publish the schedule soon.", loading:"Loading…",
  noData:"The data can’t be reached yet.", openInClaude:"Open this page inside Claude (signed in) to see live data.",
@@ -660,7 +665,7 @@ en:{
  svTitle:"Seville, <span class='amp'>slowly.</span>", svLead:"Seville is best discovered slowly: in the shade of an orange tree, among tiles and along the Guadalquivir. Here is our selection to make the most of your trip.",
  svNote:"Recommendations checked in November 2026. Opening hours and availability may change. More information at", map:"Map ↗", web:"Official website ↗", info:"More info ↗",
  itTitle:"If you stay longer.", itLead:"Three routes to enjoy Seville before or after the wedding.", day:"day", days:"days", dayL:"Day",
- ctaH:"Coming?", ctaP:"Confirm your attendance with the code you’ll find on your invitation.", ctaB:"Confirm attendance →",
+ ctaH:"Coming?", ctaP:"Confirm your attendance with the code you’ll find on your invitation.", deadline:"Please RSVP by <b>31 May 2027</b>", ctaB:"Confirm attendance →",
  giftTitle:"Your presence is our greatest gift.", giftLead:"The best gift is having you with us. But if you’d like to contribute to our honeymoon in Japan, we’d love it!", giftAcc:"Bank account · IBAN", giftPend:"We’ll add the account number very soon.", giftCopy:"Copy IBAN", giftCopied:"IBAN copied", giftThanks:"Thank you from the heart · Arigatō.",
  faqTitle:"Frequently asked questions.", faqEmpty:"We’ll publish the FAQ soon.",
  privacyL:"Privacy", privacyP:"Privacy: your answers (including allergies and intolerances, which are health data) are used only to organise the wedding, are seen only by Inés and Rui, and will be deleted after the event. You can change them any time with your code.",
@@ -696,7 +701,7 @@ pt:{
  dress:"Cocktail e/ou Formal.", openMaps:"Abrir no Google Maps ↗",
  t1h:"Chegada", t1p:"Autocarro às 18:30 a partir do ponto de recolha em Sevilha. A celebração começa às 19:30.",
  t2h:"Setembro em Sevilha", t2p:"As tardes do início de setembro costumam ser quentes. Pensem em tecidos leves e calçado confortável para o exterior.",
- t3h:"Confirme a sua presença", t3p:"Use o código do seu convite na secção RSVP. Pode alterar a resposta sempre que quiser.",
+ t3h:"Confirme a sua presença", t3p:"Use o código do seu convite na secção RSVP até 31 de maio de 2027. Pode alterar a resposta sempre que quiser.",
  sTitle:"O programa.", sLead:"Toque em cada momento para ver os detalhes. Vamos completando os horários à medida que forem confirmados.",
  timePend:"Hora por confirmar", moreSoon:"Em breve partilharemos mais detalhes.", schedEmpty:"Em breve publicaremos o programa.", loading:"A carregar…",
  noData:"Ainda não é possível ligar aos dados.", openInClaude:"Abra esta página dentro do Claude (com sessão iniciada) para ver os dados em direto.",
@@ -712,7 +717,7 @@ pt:{
  svTitle:"Sevilha, <span class='amp'>devagar.</span>", svLead:"Sevilha descobre-se devagar: à sombra de uma laranjeira, entre azulejos e à beira do Guadalquivir. Esta é a nossa seleção para aproveitarem a viagem.",
  svNote:"Recomendações verificadas em novembro de 2026. Horários e disponibilidade podem mudar. Mais informação em", map:"Mapa ↗", web:"Site oficial ↗", info:"Mais info ↗",
  itTitle:"Se ficarem mais dias.", itLead:"Três roteiros para aproveitar Sevilha antes ou depois do casamento.", day:"dia", days:"dias", dayL:"Dia",
- ctaH:"Vens?", ctaP:"Confirme a sua presença com o código que encontra no seu convite.", ctaB:"Confirmar presença →",
+ ctaH:"Vens?", ctaP:"Confirme a sua presença com o código que encontra no seu convite.", deadline:"Confirme até <b>31 de maio de 2027</b>", ctaB:"Confirmar presença →",
  giftTitle:"A vossa presença é o nosso melhor presente.", giftLead:"O melhor presente é poder contar convosco. Mas, se quiserem contribuir para a nossa lua de mel no Japão, vamos adorar!", giftAcc:"Conta bancária · IBAN", giftPend:"Vamos adicionar o número da conta muito em breve.", giftCopy:"Copiar IBAN", giftCopied:"IBAN copiado", giftThanks:"Obrigado de coração · Arigatō.",
  faqTitle:"Perguntas frequentes.", faqEmpty:"Em breve publicaremos as perguntas frequentes.",
  privacyL:"Privacidade", privacyP:"Privacidade: as suas respostas (incluindo alergias e intolerâncias, que são dados de saúde) são usadas apenas para organizar o casamento, só a Inés e o Rui as veem e serão eliminadas após o evento. Pode alterá-las sempre que quiser com o seu código.",
@@ -1026,7 +1031,7 @@ async function tryCode(code){
 function renderRsvp(){
   const R = $("#rs"), err = G.err ? `<p class="err" role="alert">${esc(tr(G.err))}</p>` : "";
   if (!G.inv) {
-    R.innerHTML = `<svg viewBox="0 0 200 200" width="64" height="64" aria-hidden="true" style="margin-bottom:22px"><use href="#mono"/></svg><p class="lab">${tr("kicker")}</p><h2 style="font-size:clamp(48px,7vw,72px)">${tr("title")}</h2><p class="lead">${tr("lead")}</p>
+    R.innerHTML = `<svg viewBox="0 0 200 200" width="64" height="64" aria-hidden="true" style="margin-bottom:22px"><use href="#mono"/></svg><p class="lab">${tr("kicker")}</p><h2 style="font-size:clamp(48px,7vw,72px)">${tr("title")}</h2><p class="lead">${tr("lead")}</p><p class="dl">${t("deadline")}</p>
       <form id="cf" style="margin-top:36px;max-width:440px"><label class="f"><span style="position:absolute;left:-9999px">${tr("code")}</span><input id="code" class="field code" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="${tr("code")}" required></label>
       ${err}<button class="btn b-dark" style="width:100%;margin-top:14px" ${G.busy?"disabled":""}>${G.busy?tr("checking"):tr("cont")}</button></form>
       <p class="small muted" style="margin-top:28px">${tr("lost")}</p>`;

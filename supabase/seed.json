@@ -143,10 +143,14 @@
         "sort": 80
       },
       {
-        "answer": "Publicaremos la fecha límite muy pronto. Mientras tanto, puedes confirmar y modificar tu respuesta con el código de tu invitación.",
+        "answer": "Hasta el 31 de mayo de 2027. Hasta esa fecha puedes confirmar y modificar tu respuesta con el código de tu invitación.",
         "published": true,
         "question": "¿Hasta cuándo puedo confirmar asistencia?",
-        "sort": 90
+        "sort": 90,
+        "question_en": "What is the RSVP deadline?",
+        "answer_en": "31 May 2027. Until then you can confirm and change your answer with the code on your invitation.",
+        "question_pt": "Até quando posso confirmar a presença?",
+        "answer_pt": "Até 31 de maio de 2027. Até essa data pode confirmar e alterar a sua resposta com o código do seu convite."
       },
       {
         "answer": "Escríbenos directamente a Inés o a Rui.",
