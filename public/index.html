@@ -76,7 +76,7 @@ body.inner nav.top .pill,nav.top.solid .pill{background:var(--ink);color:var(--w
 .names{font-size:clamp(88px,22vw,232px);font-weight:600;letter-spacing:-.055em;line-height:.88;margin:14px 0 0}
 .names .amp{color:var(--sand);font-size:.84em;margin-right:.03em}
 .hero .meta{margin-top:30px;padding-top:28px;border-top:1px solid rgba(250,249,246,.22);display:grid;gap:34px;grid-template-columns:minmax(0,1fr) auto;align-items:end}
-.datel{font-size:13px;letter-spacing:.24em;font-weight:500}
+.datel{font-size:13px;letter-spacing:.24em;font-weight:500;text-transform:uppercase}
 .tag{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(23px,2.4vw,29px);line-height:1.25;color:rgba(250,249,246,.88);max-width:470px;margin:14px 0 26px}
 .cd{display:flex;gap:clamp(16px,3vw,34px)}
 .cd div{text-align:center}.cd b{display:block;font-weight:300;font-size:clamp(34px,4.4vw,54px);letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
@@ -323,6 +323,8 @@ nav.top{padding-top:env(safe-area-inset-top)}
 .dl:before{content:"";display:inline-block;vertical-align:middle;margin:-2px 10px 0 2px;width:9px;height:9px;border-radius:50%;background:#B5462F;box-shadow:0 0 0 4px rgba(181,70,47,.18)}
 .dl b{font-weight:700;white-space:nowrap}
 .cta .dl{margin-top:24px}
+.links{flex-wrap:nowrap;white-space:nowrap;gap:22px}
+@media(max-width:1260px){.links{display:none}.mbtn{display:inline-flex}}
 </style>
 </head>
 <body>
@@ -343,7 +345,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 <nav class="top" id="nav"><div class="wrap">
   <a class="logo" href="#">Inés <span class="amp">&amp;</span> Rui</a>
   <div class="links">
-    <a href="#story">Our Story</a><a href="#wedding">The Wedding</a><a href="#schedule">Schedule</a><a href="#getting-there">Getting There</a><a href="#stay">Where to Stay</a><a href="#seville">Seville</a><a href="#gifts">Gifts</a><a href="#faq">FAQ</a>
+    <a href="#story" data-i="nStory"></a><a href="#wedding" data-i="nWedding"></a><a href="#schedule" data-i="nSchedule"></a><a href="#getting-there" data-i="nThere"></a><a href="#stay" data-i="nStay"></a><a href="#seville" data-i="nSeville"></a><a href="#gifts" data-i="nGifts"></a><a href="#faq" data-i="nFaq"></a>
   </div>
   <div class="navr">
     <div class="lang" role="group" aria-label="Idioma · Language · Idioma" id="lang">
@@ -354,7 +356,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
     <button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i></button>
   </div>
 </div></nav>
-<div class="mnav hide" id="mnav"><a href="#story">Our Story</a><a href="#wedding">The Wedding</a><a href="#schedule">Schedule</a><a href="#getting-there">Getting There</a><a href="#stay">Where to Stay</a><a href="#seville">Seville</a><a href="#gifts">Gifts</a><a href="#faq">FAQ</a></div>
+<div class="mnav hide" id="mnav"><a href="#story" data-i="nStory"></a><a href="#wedding" data-i="nWedding"></a><a href="#schedule" data-i="nSchedule"></a><a href="#getting-there" data-i="nThere"></a><a href="#stay" data-i="nStay"></a><a href="#seville" data-i="nSeville"></a><a href="#gifts" data-i="nGifts"></a><a href="#faq" data-i="nFaq"></a></div>
 
 <div id="site">
 <header class="hero" id="top">
@@ -363,9 +365,9 @@ nav.top{padding-top:env(safe-area-inset-top)}
     <h1 class="names">Inés<br><span class="amp">&amp;</span>Rui</h1>
     <div class="meta">
       <div>
-        <div class="datel">SEPTEMBER 03, 2027 <span style="opacity:.4;margin:0 8px">·</span> SEVILLA, SPAIN</div>
+        <div class="datel" data-i="heroDate"></div>
         <p class="tag" data-i="tagline"></p>
-        <a class="btn b-light" href="#wedding">Discover the Wedding →</a>
+        <a class="btn b-light" href="#wedding" data-i="heroBtn"></a>
       </div>
       <div class="cd" role="timer" id="cd"></div>
     </div>
@@ -375,7 +377,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 <section class="band"><div class="wrap"><p class="statement reveal" data-i="intro"></p></div></section>
 
 <section class="band" id="story" style="padding-top:0"><div class="wrap story">
-  <div class="reveal"><p class="lab">Our Story</p><h2 data-i="storyTitle"></h2><p class="lead" data-i="storyLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="nStory"></p><h2 data-i="storyTitle"></h2><p class="lead" data-i="storyLead"></p></div>
   <div class="sgrid">
     <figure class="ph reveal"><img src="photos/story-1.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
     <figure class="ph reveal"><img src="photos/story-2.jpg" alt="Inés &amp; Rui" loading="lazy"></figure>
@@ -387,7 +389,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 </div></section>
 
 <section class="band ivory" id="wedding"><div class="wrap">
-  <div class="reveal"><p class="lab">The Wedding</p><h2 data-i="wTitle"></h2><p class="lead" data-i="wLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="nWedding"></p><h2 data-i="wTitle"></h2><p class="lead" data-i="wLead"></p></div>
   <div class="pic reveal hb">
     <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Hacienda los Molinillos">
       <defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dccbb4"/><stop offset="1" stop-color="#f4ebdd"/></linearGradient></defs>
@@ -401,10 +403,10 @@ nav.top{padding-top:env(safe-area-inset-top)}
     </svg>
   </div>
   <div class="facts">
-    <div><span class="lab">Venue</span><p>Hacienda los Molinillos</p></div>
-    <div><span class="lab">Date</span><p data-i="dateLong"></p></div>
-    <div><span class="lab">Starting time</span><p>19:30</p></div>
-    <div><span class="lab">Location</span><p data-i="location"></p></div>
+    <div><span class="lab" data-i="fVenue"></span><p>Hacienda los Molinillos</p></div>
+    <div><span class="lab" data-i="fDate"></span><p data-i="dateLong"></p></div>
+    <div><span class="lab" data-i="fTime"></span><p>19:30</p></div>
+    <div><span class="lab" data-i="fLoc"></span><p data-i="location"></p></div>
   </div>
   <div class="two">
     <div class="info reveal">
@@ -427,12 +429,12 @@ nav.top{padding-top:env(safe-area-inset-top)}
 </div></section>
 
 <section class="band" id="schedule"><div class="wrap">
-  <div class="reveal"><p class="lab">The Schedule</p><h2 data-i="sTitle"></h2><p class="lead" data-i="sLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="nSchedule"></p><h2 data-i="sTitle"></h2><p class="lead" data-i="sLead"></p></div>
   <ol class="tl" id="tl"><li class="state" data-i="loading"></li></ol>
 </div></section>
 
 <section class="band dark" id="getting-there"><div class="wrap">
-  <div class="reveal"><p class="lab">Getting There</p><h2 data-i="gTitle"></h2><p class="lead" data-i="gLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="nThere"></p><h2 data-i="gTitle"></h2><p class="lead" data-i="gLead"></p></div>
   <div class="tgrid">
     <div class="tcard reveal">
       <p class="lab" data-i="pickup"></p>
@@ -464,7 +466,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 </div></section>
 
 <section class="band" id="stay"><div class="wrap">
-  <div class="reveal"><p class="lab">Where to Stay</p><h2 data-i="hTitle"></h2><p class="lead" data-i="hLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="nStay"></p><h2 data-i="hTitle"></h2><p class="lead" data-i="hLead"></p></div>
   <article class="hotel reveal">
     <div class="pic"><svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Meliá Sevilla"><rect width="1600" height="1000" fill="#ebe3d6"/><rect x="260" y="160" width="1080" height="840" fill="#f7f3ec"/><rect id="w" x="310" y="210" width="70" height="70" rx="4" fill="#d9cdb9"/><g id="wr"><use href="#w"/><use href="#w" x="115"/><use href="#w" x="230"/><use href="#w" x="345"/><use href="#w" x="460"/><use href="#w" x="575"/><use href="#w" x="690"/><use href="#w" x="805"/><use href="#w" x="920"/></g><use href="#wr" y="110"/><use href="#wr" y="220"/><use href="#wr" y="330"/><use href="#wr" y="440"/><use href="#wr" y="550"/><rect x="180" y="560" width="14" height="440" fill="#5e5747"/><path fill="#747b61" d="M187 560q-130-30-170 40 90-40 170-40-100-100-40-160 30 90 40 160 40-110 150-120-90 50-150 120 130-40 190 40-110-40-190-40z"/><rect x="1410" y="600" width="14" height="400" fill="#5e5747"/><path fill="#747b61" d="M1417 600q-130-30-170 40 90-40 170-40-100-100-40-160 30 90 40 160 40-110 150-120-90 50-150 120 130-40 190 40-110-40-190-40z"/></svg></div>
     <div class="body">
@@ -482,14 +484,14 @@ nav.top{padding-top:env(safe-area-inset-top)}
 </div></section>
 
 <section class="band ivory" id="seville"><div class="wrap">
-  <div class="reveal"><p class="lab">Discover Seville</p><h2 data-i="svTitle"></h2><p class="lead" data-i="svLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="lSeville"></p><h2 data-i="svTitle"></h2><p class="lead" data-i="svLead"></p></div>
   <div class="tabs" role="tablist" id="svTabs"></div>
   <div id="svBody"></div>
   <p class="small muted" style="margin-top:40px"><span data-i="svNote"></span> <a href="https://visitasevilla.es" target="_blank" rel="noopener noreferrer">visitasevilla.es</a></p>
 </div></section>
 
 <section class="band dark"><div class="wrap">
-  <div class="reveal"><p class="lab">Stay Longer</p><h2 data-i="itTitle"></h2><p class="lead" data-i="itLead"></p></div>
+  <div class="reveal"><p class="lab" data-i="lLonger"></p><h2 data-i="itTitle"></h2><p class="lead" data-i="itLead"></p></div>
   <div class="tabs" role="tablist" id="itTabs"></div>
   <div id="itBody"></div>
 </div></section>
@@ -501,7 +503,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 
 <section class="band ivory" id="gifts"><div class="wrap gift">
   <div class="reveal">
-    <p class="lab">Gifts</p><h2 data-i="giftTitle"></h2><p class="lead" data-i="giftLead"></p>
+    <p class="lab" data-i="nGifts"></p><h2 data-i="giftTitle"></h2><p class="lead" data-i="giftLead"></p>
     <div class="iban">
       <span class="lab" data-i="giftAcc"></span>
       <p class="num" id="ibanNum"></p>
@@ -562,7 +564,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 </div></section>
 
 <section class="band" id="faq"><div class="wrap faqg">
-  <div class="reveal"><p class="lab">FAQ</p><h2 data-i="faqTitle"></h2></div>
+  <div class="reveal"><p class="lab" data-i="nFaq"></p><h2 data-i="faqTitle"></h2></div>
   <div class="faq" id="faqList"><p class="state" data-i="loading"></p></div>
 </div></section>
 </div>
@@ -573,7 +575,7 @@ nav.top{padding-top:env(safe-area-inset-top)}
 <svg class="azu-band" aria-hidden="true"><rect width="100%" height="100%" fill="url(#azu)"/></svg>
 <footer><div class="wrap">
   <div class="n">Inés <span class="amp" style="color:var(--sand)">&amp;</span> Rui</div>
-  <div class="row"><span>SEPTEMBER 3, 2027 — SEVILLA</span><span><a href="#rsvp">RSVP</a><a href="#seville">Discover Seville</a><a href="#privacy" data-i="privacyL"></a></span></div>
+  <div class="row"><span data-i="footDate" style="text-transform:uppercase"></span><span><a href="#rsvp">RSVP</a><a href="#seville" data-i="lSeville"></a><a href="#privacy" data-i="privacyL"></a></span></div>
   <p id="privacy" class="small" style="color:#9c988e;max-width:760px;margin:28px 0 0" data-i="privacyP"></p>
 </div></footer>
 
@@ -613,7 +615,7 @@ es:{
  svTitle:"Sevilla, <span class='amp'>despacio.</span>", svLead:"Sevilla se descubre despacio: a la sombra de un naranjo, entre azulejos y a la orilla del Guadalquivir. Esta es nuestra selección para que aprovechéis el viaje.",
  svNote:"Recomendaciones verificadas en noviembre de 2026. Horarios y disponibilidad pueden cambiar. Más información en", map:"Mapa ↗", web:"Web oficial ↗", info:"Más info ↗",
  itTitle:"Si os quedáis más días.", itLead:"Tres rutas para aprovechar Sevilla antes o después de la boda.", day:"día", days:"días", dayL:"Día",
- ctaH:"¿Vienes?", ctaP:"Confirma tu asistencia con el código que encontrarás en tu invitación.", deadline:"Confirma antes del <b>31 de mayo de 2027</b>", ctaB:"Confirmar asistencia →",
+ ctaH:"¿Vienes?", ctaP:"Confirma tu asistencia con el código que encontrarás en tu invitación.", deadline:"Confirma antes del <b>31 de mayo de 2027</b>", nStory:"Nuestra historia", nWedding:"La boda", nSchedule:"Programa", nThere:"Cómo llegar", nStay:"Alojamiento", nSeville:"Sevilla", nGifts:"Regalos", nFaq:"Preguntas", lSeville:"Descubre Sevilla", lLonger:"Más días en Sevilla", fVenue:"Lugar", fDate:"Fecha", fTime:"Hora de inicio", fLoc:"Ubicación", heroDate:"3 de septiembre de 2027 <span style=\"opacity:.4;margin:0 8px\">·</span> Sevilla, España", heroBtn:"Descubre la boda →", footDate:"3 de septiembre de 2027 — Sevilla", ctaB:"Confirmar asistencia →",
  giftTitle:"Vuestra presencia es nuestro mejor regalo.", giftLead:"El mejor regalo es poder contar contigo. Pero, si quieres hacer una aportación a nuestra luna de miel en Japón, ¡nos encantará!", giftAcc:"Cuenta bancaria · IBAN", giftPend:"Añadiremos el número de cuenta muy pronto.", giftCopy:"Copiar IBAN", giftCopied:"IBAN copiado", giftThanks:"Gracias de corazón · Arigatō.",
  faqTitle:"Preguntas frecuentes.", faqEmpty:"Pronto publicaremos las preguntas frecuentes.",
  privacyL:"Privacidad", privacyP:"Privacidad: tus respuestas (incluidas alergias e intolerancias, que son datos de salud) se usan sólo para organizar la boda, las ven únicamente Inés y Rui y se eliminarán tras el evento. Puedes modificarlas cuando quieras con tu código.",
@@ -665,7 +667,7 @@ en:{
  svTitle:"Seville, <span class='amp'>slowly.</span>", svLead:"Seville is best discovered slowly: in the shade of an orange tree, among tiles and along the Guadalquivir. Here is our selection to make the most of your trip.",
  svNote:"Recommendations checked in November 2026. Opening hours and availability may change. More information at", map:"Map ↗", web:"Official website ↗", info:"More info ↗",
  itTitle:"If you stay longer.", itLead:"Three routes to enjoy Seville before or after the wedding.", day:"day", days:"days", dayL:"Day",
- ctaH:"Coming?", ctaP:"Confirm your attendance with the code you’ll find on your invitation.", deadline:"Please RSVP by <b>31 May 2027</b>", ctaB:"Confirm attendance →",
+ ctaH:"Coming?", ctaP:"Confirm your attendance with the code you’ll find on your invitation.", deadline:"Please RSVP by <b>31 May 2027</b>", nStory:"Our Story", nWedding:"The Wedding", nSchedule:"Schedule", nThere:"Getting There", nStay:"Where to Stay", nSeville:"Seville", nGifts:"Gifts", nFaq:"FAQ", lSeville:"Discover Seville", lLonger:"Stay Longer", fVenue:"Venue", fDate:"Date", fTime:"Starting time", fLoc:"Location", heroDate:"September 3, 2027 <span style=\"opacity:.4;margin:0 8px\">·</span> Seville, Spain", heroBtn:"Discover the Wedding →", footDate:"September 3, 2027 — Seville", ctaB:"Confirm attendance →",
  giftTitle:"Your presence is our greatest gift.", giftLead:"The best gift is having you with us. But if you’d like to contribute to our honeymoon in Japan, we’d love it!", giftAcc:"Bank account · IBAN", giftPend:"We’ll add the account number very soon.", giftCopy:"Copy IBAN", giftCopied:"IBAN copied", giftThanks:"Thank you from the heart · Arigatō.",
  faqTitle:"Frequently asked questions.", faqEmpty:"We’ll publish the FAQ soon.",
  privacyL:"Privacy", privacyP:"Privacy: your answers (including allergies and intolerances, which are health data) are used only to organise the wedding, are seen only by Inés and Rui, and will be deleted after the event. You can change them any time with your code.",
@@ -717,7 +719,7 @@ pt:{
  svTitle:"Sevilha, <span class='amp'>devagar.</span>", svLead:"Sevilha descobre-se devagar: à sombra de uma laranjeira, entre azulejos e à beira do Guadalquivir. Esta é a nossa seleção para aproveitarem a viagem.",
  svNote:"Recomendações verificadas em novembro de 2026. Horários e disponibilidade podem mudar. Mais informação em", map:"Mapa ↗", web:"Site oficial ↗", info:"Mais info ↗",
  itTitle:"Se ficarem mais dias.", itLead:"Três roteiros para aproveitar Sevilha antes ou depois do casamento.", day:"dia", days:"dias", dayL:"Dia",
- ctaH:"Vens?", ctaP:"Confirme a sua presença com o código que encontra no seu convite.", deadline:"Confirme até <b>31 de maio de 2027</b>", ctaB:"Confirmar presença →",
+ ctaH:"Vens?", ctaP:"Confirme a sua presença com o código que encontra no seu convite.", deadline:"Confirme até <b>31 de maio de 2027</b>", nStory:"A nossa história", nWedding:"O casamento", nSchedule:"Programa", nThere:"Como chegar", nStay:"Alojamento", nSeville:"Sevilha", nGifts:"Presentes", nFaq:"Perguntas", lSeville:"Descobrir Sevilha", lLonger:"Mais dias em Sevilha", fVenue:"Local", fDate:"Data", fTime:"Hora de início", fLoc:"Localização", heroDate:"3 de setembro de 2027 <span style=\"opacity:.4;margin:0 8px\">·</span> Sevilha, Espanha", heroBtn:"Descobrir o casamento →", footDate:"3 de setembro de 2027 — Sevilha", ctaB:"Confirmar presença →",
  giftTitle:"A vossa presença é o nosso melhor presente.", giftLead:"O melhor presente é poder contar convosco. Mas, se quiserem contribuir para a nossa lua de mel no Japão, vamos adorar!", giftAcc:"Conta bancária · IBAN", giftPend:"Vamos adicionar o número da conta muito em breve.", giftCopy:"Copiar IBAN", giftCopied:"IBAN copiado", giftThanks:"Obrigado de coração · Arigatō.",
  faqTitle:"Perguntas frequentes.", faqEmpty:"Em breve publicaremos as perguntas frequentes.",
  privacyL:"Privacidade", privacyP:"Privacidade: as suas respostas (incluindo alergias e intolerâncias, que são dados de saúde) são usadas apenas para organizar o casamento, só a Inés e o Rui as veem e serão eliminadas após o evento. Pode alterá-las sempre que quiser com o seu código.",
@@ -815,7 +817,7 @@ const START = new Date("2027-09-03T19:30:00+02:00").getTime();
 const M = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
 const x3 = (es, en, pt) => ({es, en, pt});
 const SEV = [
- {id:"must", t:x3("Must See","Must See","Must See"), items:[
+ {id:"must", t:x3("Imprescindibles","Must See","Imprescindíveis"), items:[
   {n:"Real Alcázar", a:x3("Santa Cruz","Santa Cruz","Santa Cruz"), b:x3("Palacio real con patios mudéjares, azulejería y jardines infinitos. Reservad entrada con antelación.","Royal palace with Mudéjar courtyards, tilework and endless gardens. Book tickets in advance.","Palácio real com pátios mudéjares, azulejaria e jardins infinitos. Reservem bilhete com antecedência."), q:"Real Alcázar de Sevilla", w:"https://www.alcazarsevilla.org", tag:x3("Reserva previa","Book ahead","Reserva prévia"), art:"patio"},
   {n:x3("Catedral y Giralda","Cathedral & Giralda","Catedral e Giralda"), a:x3("Centro","Centre","Centro"), b:x3("La mayor catedral gótica del mundo y su torre, antiguo alminar almohade. Se sube por rampas.","The world’s largest Gothic cathedral and its tower, a former Almohad minaret. You climb it by ramps, not stairs.","A maior catedral gótica do mundo e a sua torre, antigo minarete almóada. Sobe-se por rampas."), q:"Catedral de Sevilla", w:"https://www.catedraldesevilla.es", tag:x3("Vistas","Views","Vistas"), art:"tower"},
   {n:"Plaza de España", a:x3("Parque de María Luisa","María Luisa Park","Parque de María Luisa"), b:x3("La gran plaza de 1929 con bancos de azulejo por provincias. Mejor a primera o última hora.","The grand 1929 square with tiled benches for each Spanish province. Best early or late in the day.","A grande praça de 1929 com bancos de azulejo por província. Melhor logo cedo ou ao fim do dia."), q:"Plaza de España, Sevilla", tag:x3("Al atardecer","At sunset","Ao pôr do sol"), art:"plaza"},
@@ -823,7 +825,7 @@ const SEV = [
   {n:x3("Barrio de Santa Cruz","Santa Cruz quarter","Bairro de Santa Cruz"), a:x3("Centro","Centre","Centro"), b:x3("La antigua judería: callejones estrechos, plazas con naranjos y el Callejón del Agua.","The old Jewish quarter: narrow lanes, squares with orange trees and the Callejón del Agua.","A antiga judiaria: ruelas estreitas, praças com laranjeiras e o Callejón del Agua."), q:"Barrio de Santa Cruz, Sevilla", art:"patio"},
   {n:"Triana", a:x3("Otra orilla","Across the river","Outra margem"), b:x3("Barrio de ceramistas y flamenco. Cruzad el Puente de Isabel II y recorred la calle Betis.","The neighbourhood of potters and flamenco. Cross the Isabel II bridge and stroll along Calle Betis.","Bairro de ceramistas e flamenco. Atravessem a Ponte de Isabel II e percorram a calle Betis."), q:"Barrio de Triana, Sevilla", art:"river"},
   {n:x3("Las Setas","Las Setas","Las Setas"), a:x3("Encarnación","Encarnación","Encarnación"), b:x3("Metropol Parasol: su pasarela es un mirador espectacular al caer el sol.","Metropol Parasol: its rooftop walkway is a spectacular viewpoint at sunset.","Metropol Parasol: o seu passadiço é um miradouro espetacular ao pôr do sol."), q:"Setas de Sevilla, Metropol Parasol", w:"https://setasdesevilla.com", tag:x3("Mirador","Viewpoint","Miradouro"), art:"night"}]},
- {id:"eat", eat:true, t:x3("Where to Eat","Where to Eat","Where to Eat"), items:[
+ {id:"eat", eat:true, t:x3("Dónde comer","Where to Eat","Onde comer"), items:[
   {n:"Abantal", a:x3("Restaurantes especiales","Special restaurants","Restaurantes especiais"), b:x3("Estrella Michelin (Guía 2026). Cocina andaluza de autor en menú degustación.","Michelin star (2026 Guide). Signature Andalusian cooking as a tasting menu.","Estrela Michelin (Guia 2026). Cozinha andaluza de autor em menu de degustação."), q:"Restaurante Abantal, Sevilla"},
   {n:"Cañabota", a:x3("Restaurantes especiales","Special restaurants","Restaurantes especiais"), b:x3("Estrella Michelin (Guía 2026) dedicada al producto del mar.","Michelin star (2026 Guide) devoted to seafood.","Estrela Michelin (Guia 2026) dedicada ao produto do mar."), q:"Cañabota, Sevilla"},
   {n:"El Rinconcillo", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Abierto desde 1670; la cuenta todavía se apunta con tiza en la barra.","Open since 1670; your bill is still chalked on the bar.","Aberto desde 1670; a conta ainda é escrita a giz no balcão."), q:"El Rinconcillo, Calle Gerona 40, Sevilla"},
@@ -841,7 +843,7 @@ const SEV = [
   {n:"Salsamento", a:x3("Bares con encanto","Bars with charm","Bares com encanto"), b:x3("Bar y tienda de ultramarinos sin cocina: conservas, chacinas, montaditos y vinos de España y Portugal.","A bar-cum-grocery with no kitchen: tinned seafood, cured meats, montaditos and wines from Spain and Portugal.","Bar e mercearia sem cozinha: conservas, enchidos, montaditos e vinhos de Espanha e Portugal."), q:"Salsamento, Calle Jerónimo Hernández 19, Sevilla", w:"https://salsamento.com"},
   {n:"Las Golondrinas", a:x3("Bares con encanto","Bars with charm","Bares com encanto"), b:x3("Taberna trianera de azulejos; pedid las puntas de solomillo.","A tiled Triana tavern; order the pork tenderloin tips.","Taberna de Triana com azulejos; peçam as puntas de solomillo."), q:"Las Golondrinas, Calle Antillano Campos 26, Sevilla"},
   {n:"Bodeguita Antonio Romero", a:x3("Tapas tradicionales","Traditional tapas","Tapas tradicionais"), b:x3("Bodeguita clásica del centro, famosa por sus montaditos.","A classic city-centre bodeguita, famous for its montaditos.","Bodeguita clássica do centro, famosa pelos seus montaditos."), q:"Bodeguitas Antonio Romero, Sevilla", w:"https://www.bodeguitasantonioromero.com/reyes/"}]},
- {id:"exp", t:x3("Experiences","Experiences","Experiences"), items:[
+ {id:"exp", t:x3("Experiencias","Experiences","Experiências"), items:[
   {n:x3("Flamenco en la Casa de la Memoria","Flamenco at Casa de la Memoria","Flamenco na Casa de la Memoria"), a:x3("Flamenco","Flamenco","Flamenco"), b:x3("Espectáculo íntimo en el patio de unas caballerizas del siglo XVI.","An intimate show in the courtyard of 16th-century stables.","Espetáculo intimista no pátio de umas cavalariças do século XVI."), q:"Casa de la Memoria, Calle Cuna 6, Sevilla", art:"night"},
   {n:x3("Museo del Baile Flamenco","Flamenco Dance Museum","Museu do Baile Flamenco"), a:x3("Flamenco","Flamenco","Flamenco"), b:x3("Impulsado por Cristina Hoyos, con espectáculos en su patio.","Founded by dancer Cristina Hoyos, with shows in its courtyard.","Criado por Cristina Hoyos, com espetáculos no seu pátio."), q:"Museo del Baile Flamenco, Sevilla", art:"night"},
   {n:x3("Paseo por el Guadalquivir","Walk along the Guadalquivir","Passeio pelo Guadalquivir"), a:x3("Río","River","Rio"), b:x3("Del Paseo Colón a la Torre del Oro y la calle Betis; cruceros desde el embarcadero.","From Paseo Colón to the Torre del Oro and Calle Betis; river cruises leave from the pier.","Do Paseo Colón à Torre del Oro e à calle Betis; cruzeiros a partir do cais."), q:"Torre del Oro, Sevilla", art:"river"},
@@ -850,7 +852,7 @@ const SEV = [
   {n:x3("Atardecer en Las Setas","Sunset at Las Setas","Pôr do sol em Las Setas"), a:x3("Terrazas al atardecer","Sunset terraces","Terraços ao pôr do sol"), b:x3("Subid a la pasarela cuando cae el sol sobre los tejados.","Go up to the walkway as the sun sets over the rooftops.","Subam ao passadiço quando o sol se põe sobre os telhados."), q:"Setas de Sevilla, Metropol Parasol", art:"tower"},
   {n:"Casa de Pilatos", a:x3("Patios históricos","Historic courtyards","Pátios históricos"), b:x3("Palacio mudéjar y renacentista, uno de los patios más bellos.","A Mudéjar and Renaissance palace with one of the loveliest courtyards.","Palácio mudéjar e renascentista, com um dos pátios mais bonitos."), q:"Casa de Pilatos, Sevilla", art:"patio"},
   {n:"Palacio de las Dueñas", a:x3("Patios históricos","Historic courtyards","Pátios históricos"), b:x3("Casa palacio con jardines y patios de azulejo.","A palace house with gardens and tiled courtyards.","Casa-palácio com jardins e pátios de azulejo."), q:"Palacio de las Dueñas, Sevilla", art:"patio"}]},
- {id:"hair", hair:true, t:x3("Hair & Beauty","Hair & Beauty","Hair & Beauty"),
+ {id:"hair", hair:true, t:x3("Peluquería y belleza","Hair & Beauty","Cabeleireiro e beleza"),
   intro:x3("Para quienes queráis peinaros o arreglaros para la boda, estas son nuestras peluquerías recomendadas en Sevilla. En septiembre conviene reservar con tiempo.","If you’d like your hair done for the wedding, these are our recommended hairdressers in Seville. Book well ahead for September.","Para quem quiser arranjar o cabelo para o casamento, estes são os cabeleireiros que recomendamos em Sevilha. Em setembro convém reservar com antecedência."),
   items:[
   {n:"Víctor del Valle", q:"Víctor del Valle peluquería, Sevilla", w:"https://victordelvalle.com/"},
